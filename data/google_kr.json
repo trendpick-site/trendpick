@@ -1,215 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-07T14:13:06+00:00",
+  "fetched_at": "2026-12-08T03:33:14+00:00",
   "items": [
     {
-      "title": "대학수학능력시험",
-      "approx_traffic": "1000+",
-      "published": "Mon, 7 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "‘AI 커닝’ 속출에도 국내 시험규정엔 ‘AI 금지’ 없어",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261207/135155021/1"
-        },
-        {
-          "title": "“이빨 이어폰·요도 카메라… 부정행위, 전파로 무조건 잡는다”",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60422"
-        },
-        {
-          "title": "[국제칼럼] 평가의 종말, 교육의 변화",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261208.22019002015"
-        }
-      ]
-    },
-    {
-      "title": "맥도날드 치이 카와",
+      "title": "박인비",
       "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 05:00:00 -0800",
+      "published": "Mon, 7 Dec 2026 18:30:00 -0800",
       "news": [
         {
-          "title": "'323만 관객' 치이카와 맥도날드에 온다…10일부터 해피밀 출시",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261207_0003898683"
-        },
-        {
-          "title": "[단독] 동심 아닌 팬심 저격…맥도날드, 10일부터 치이카와 해피밀 8종 나온다",
-          "source": "쿠키뉴스",
-          "url": "https://www.kukinews.com/article/view/kuk202612070097"
-        },
-        {
-          "title": "치이카와 파워,맥도날드에서도 입증될까...해피밀 출시설에 '들썩'",
-          "source": "월요신문",
-          "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321643"
-        }
-      ]
-    },
-    {
-      "title": "간호사",
-      "approx_traffic": "500+",
-      "published": "Mon, 7 Dec 2026 04:50:00 -0800",
-      "news": [
-        {
-          "title": "병원계 vs 간호계 ‘PA 자격시험’ 정면 충돌",
-          "source": "데일리메디",
-          "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943416"
-        },
-        {
-          "title": "\"진료지원 인력이 간호사뿐인가\"… 간호법 개정안에 병원계 반발",
+          "title": "박인비, 세계 골프 명예의 전당 헌액… 박세리 이어 한국 선수 두 번째",
           "source": "조선일보",
-          "url": "https://www.chosun.com/national/welfare-medical/2026/12/07/UQSRIXUZU5FIRNHEXRSVX4YOSE/"
+          "url": "https://www.chosun.com/national/people/2026/12/08/QLXTBLPSIJCI3BNMYJJ4QWSESY/"
         },
         {
-          "title": "전담간호사 자격시험 놓고 충돌…병원 \"보류\" 간호사 \"즉각 의결\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/bio/general/6378046"
-        }
-      ]
-    },
-    {
-      "title": "연구개발",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 04:50:00 -0800",
-      "news": [
-        {
-          "title": "[농담] 농업의 미래산업화 외치는 송미령…AX·푸드테크 투자는 뒷걸음질",
+          "title": "'골프여제' 박인비, 세계 골프 명예의 전당 입성... 박세리 이어 2번째 쾌거",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/economy/2026/12/05/2026120517180422177"
-        }
-      ]
-    },
-    {
-      "title": "ban vs sa",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 04:50:00 -0800",
-      "news": [
-        {
-          "title": "RSA vs BAN, 3rd ODI, Bangladesh tour of South Africa, 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/148001/ban-vs-rsa-3rd-odi-bangladesh-tour-of-south-africa-2026"
+          "url": "https://www.mt.co.kr/culture/2026/12/08/2026120810055128203"
         },
         {
-          "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview"
-        },
-        {
-          "title": "England A Women Tour of India Unofficial ODIs: India A Women vs England A Women",
-          "source": "Decrypt",
-          "url": "https://decrypt.co/predict/england-a-women-tour-of-india-unofficial-odis-india-a-women-vs-england-a-women--pw9e8"
-        }
-      ]
-    },
-    {
-      "title": "일본 u-17 대 프랑스 u-17",
-      "approx_traffic": "2000+",
-      "published": "Mon, 7 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "이제 8강전이다! 일본, 프랑스와 한판승부…이탈리아 vs 브라질, 스페인 vs 아르헨티나 '빅매치'[U17월드컵]",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2026120710574682294"
-        },
-        {
-          "title": "2026 U17 월드컵 8강전 일정: 명승부",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/lich-thi-dau-tu-ket-u17-world-cup-2026-nhung-man-so-tai-kinh-dien"
-        },
-        {
-          "title": "일본 U-17 vs 프랑스 U-17 중계 – FIFA U-17 월드컵 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4675890"
-        }
-      ]
-    },
-    {
-      "title": "시그널2",
-      "approx_traffic": "2000+",
-      "published": "Mon, 7 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "조진웅, 오늘 TV 복귀… 정의로운 형사로 ‘두번째 시그널’ 시청자 만난다",
-          "source": "TWIG",
-          "url": "https://www.twig24.com/news/entertainments/2026/12/07/20261207500102"
-        },
-        {
-          "title": "안재홍, '두번째 시그널'의 새 얼굴…새로운 무전 파트너 된다",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202612071004201129"
-        },
-        {
-          "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
+          "title": "'골든 커리어 그랜드슬램' 박인비, 세계 골프 명예의 전당 입회",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207019300005"
+          "url": "https://www.yna.co.kr/view/AKR20261208095400007"
         }
       ]
     },
     {
-      "title": "은행",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 04:20:00 -0800",
+      "title": "이혜영",
+      "approx_traffic": "10000+",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "산업은행 해킹에 216명 정보 유출‥주민번호·계좌번호 포함",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6871569_36932.html"
-        },
-        {
-          "title": "연쇄 해킹, 국책은행까지 뚫었다…산은 보안인력 시중은행 5분의 1 '정원 족쇄'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261207000149"
-        },
-        {
-          "title": "산업은행 해킹으로 고객 주민번호·계좌번호·퇴직연금계약번호 등 털렸다",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261207_0003898299"
-        }
-      ]
-    },
-    {
-      "title": "테슬라 주가",
-      "approx_traffic": "200+",
-      "published": "Mon, 7 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "[속보] 테슬라-스페이스X 합병 논의 중단…테슬라 “기업가치 평가 합의 안 돼”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12228232"
-        },
-        {
-          "title": "[속보] 테슬라·스페이스X '3.6조달러 합병' 무산",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612075148i"
-        },
-        {
-          "title": "테슬라, SpaceX와의 사업 결합 협상 종료",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/sec-filings/article-93CH-2201244"
-        }
-      ]
-    },
-    {
-      "title": "김세의",
-      "approx_traffic": "2000+",
-      "published": "Mon, 7 Dec 2026 04:10:00 -0800",
-      "news": [
-        {
-          "title": "공소청, 김세의 보석 석방 당일 ‘쯔양 명예훼손’ 사건으로 구속영장 발부 요청",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612071715011"
-        },
-        {
-          "title": "\"1천만 원까지?\" 슈퍼챗 켠 김세의‥다시 구속되나",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871609_37004.html"
-        },
-        {
-          "title": "김세의, 보석 후 재판 출석… 故 김새론 유족 증인으로",
+          "title": "이혜영, 전남편 이상민에 눈물의 영상편지…\"미안하다 한마디면 돼\"",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/12/07/2026120710445194906"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120808063214735"
+        },
+        {
+          "title": "이혜영, '누드화보 고소' 이상민에 의미심장..\"미안하다' 한마디면 친구되는데\" 눈물 [Oh!쎈 이슈]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GA4TEYLDGE3TEZLEGY4GCZRRMM/"
+        },
+        {
+          "title": "이혜영, 전남편 이상민에 눈물의 영상편지 \"미안하단 한마디면 좋은 친구 될 것\"",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612080740011212"
+        }
+      ]
+    },
+    {
+      "title": "복권",
+      "approx_traffic": "10000+",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
+      "news": [
+        {
+          "title": "승객에게 로또 건넨 택시 기사, 1등 당첨 시 부탁한 '한마디' 뭉클",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/society/general-society/6378961"
+        },
+        {
+          "title": "\"로또 1등 되면…\" 승객에게 복권 건넨 택시 기사 한마디",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/08/2026120808401595320"
+        },
+        {
+          "title": "\"1등 되면 20%는 보육원에\"…택시 기사가 승객에게 '로또' 건네며 한 말 [따뜻했슈]",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612080827113869"
+        }
+      ]
+    },
+    {
+      "title": "사관학교",
+      "approx_traffic": "1000+",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
+      "news": [
+        {
+          "title": "\"강신철은 진짜 나쁜 사람\"... 분노하는 軍 원로들",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/2026/12/06/YWPCXL4CS5BXLDN6OGNEZCBZUE/"
+        },
+        {
+          "title": "[기고]지도자의 무책임한 말, 젊은이들은 무엇을 배우는가?",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11636907"
+        },
+        {
+          "title": "느닷없는 국군사관학교 창설 숨은 목적은? … 선거용? 거대 토건 판 이권용?",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/07/2026120750194.html"
+        }
+      ]
+    },
+    {
+      "title": "최준희",
+      "approx_traffic": "100+",
+      "published": "Mon, 7 Dec 2026 17:50:00 -0800",
+      "news": [
+        {
+          "title": "'故최진실 딸' 최준희 \"왼쪽 다리 50% 이상 사용 못해\"...걱정 산 근황",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/07/2026120720183138396"
+        },
+        {
+          "title": "'故최진실 딸' 최준희, 고관절 괴사 수술 \"왼쪽 다리 50% 사용 못해\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261207_0003899360"
+        },
+        {
+          "title": "\"왼쪽 다리 50% 이상 사용 못 해\" 최준희, 수술대 오르는 이유",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612081011125422"
+        }
+      ]
+    },
+    {
+      "title": "초과 근무",
+      "approx_traffic": "1000+",
+      "published": "Mon, 7 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "초과근무 허위 작성해 수당 최대 600만원 ‘꿀꺽’…중·고교 교직원 10명 송치",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261208/135159546/2"
+        },
+        {
+          "title": "초과근무수당 부정 수령한 중학교 교직원 10명 송치",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207150600054"
+        },
+        {
+          "title": "수기 대장 꾸며 초과근무수당 부정 수령…목포 사립학교 교직원 10명 송치",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500022"
+        }
+      ]
+    },
+    {
+      "title": "전병우",
+      "approx_traffic": "500+",
+      "published": "Mon, 7 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "프로야구 삼성, 내야수 전병우와 4년 총액 14억 원 FA 계약",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/6871750_36946.html"
+        },
+        {
+          "title": "구자욱이 원태인에게 \"좋아하는 동생, 계약 잘 돼 너무 기쁘다\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/08/2026120810074478656"
+        },
+        {
+          "title": "\"FA 계약 생각도 못했는데\" 2차 드래프트로 인생 역전! 롯데→키움→삼성, 어떻게 14억 3루수로 거듭났나",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/08/GQZDMYJVMI2GMNTFHBSDKZRVGA/"
+        }
+      ]
+    },
+    {
+      "title": "대한민국 국세청",
+      "approx_traffic": "200+",
+      "published": "Mon, 7 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "국세청 직원 절반이 여성인데…고위직 40명 중 단 1명",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206018100002"
+        },
+        {
+          "title": "OECD \"국세청 고위직 40명 중 여성 단 1명\"…전세계 최하위권",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261207.99099001888"
+        },
+        {
+          "title": "국세청, 여성과장 3년새 5배 늘었지만…고위직은 1명뿐",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026120709375480400"
+        }
+      ]
+    },
+    {
+      "title": "수학",
+      "approx_traffic": "500+",
+      "published": "Mon, 7 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "[단독] '원광보건대 학력 누락' 한준호 고발사건 서울중수청 반부패국 배당",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6871763_36918.html"
+        },
+        {
+          "title": "국힘, '공격수' 주진우 행안위 전격 투입…'한준호 낙마'에 당력 집중",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/politics/2026/12/08/2026120810122079310"
+        },
+        {
+          "title": "한준호 ‘수학경시대회·투포환 1위’ 이력? 기록엔 없었다",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331843"
+        }
+      ]
+    },
+    {
+      "title": "용리단길",
+      "approx_traffic": "200+",
+      "published": "Mon, 7 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "“생산 7일 이내 생맥주만”…하이트진로, 용리단길서 '테라 리얼펍' 운영",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261207000204"
+        },
+        {
+          "title": "주류업계, 브랜드 체험·사회공헌·수출 확대…연말 행보 다각화",
+          "source": "세계일보",
+          "url": "https://m.segye.com/view/20261207504394"
+        },
+        {
+          "title": "의자 없는 맥줏집이 뜬다…테라 맥주도 가세한 '타치노미' 바람",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/industry/distribution/6378668"
         }
       ]
     }
