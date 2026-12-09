@@ -1,211 +1,206 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-09T01:16:51+00:00",
+  "fetched_at": "2026-12-09T13:37:48+00:00",
   "items": [
     {
-      "title": "국시원",
+      "title": "김주형",
       "approx_traffic": "500+",
-      "published": "Tue, 8 Dec 2026 15:50:00 -0800",
+      "published": "Wed, 9 Dec 2026 04:30:00 -0800",
       "news": [
         {
-          "title": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261208134900530"
-        },
-        {
-          "title": "'부정행위 꼼짝마'…국시원, 국가시험 현장 점검 실시",
+          "title": "외신도 주목한 김주형의 반등…올해 골프 뉴스메이커 24위",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261208_0003900553"
+          "url": "https://www.newsis.com/view/NISX20261209_0003902306"
         },
         {
-          "title": "한지아 의원, 보건의료 국가시험 공정성 강화법 대표발의",
-          "source": "일간투데이",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=809101"
-        }
-      ]
-    },
-    {
-      "title": "교수",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 15:50:00 -0800",
-      "news": [
-        {
-          "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612071106001"
+          "title": "김주형, 골프다이제스트 선정 ‘올해의 뉴스메이커 25명’…연초 세계랭킹 100위 밖에서 30위 이내 진입",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612091332003"
         },
         {
-          "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/"
-        },
-        {
-          "title": "[송신용의 세종속살이] 돌아온 靑, ‘무치지치’ 끊어낼 공간으로",
-          "source": "www.dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12099596"
-        }
-      ]
-    },
-    {
-      "title": "위원장",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 15:50:00 -0800",
-      "news": [
-        {
-          "title": "K-자본시장특별위원회",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261208_0021559903"
-        },
-        {
-          "title": "민주당, 일반주주 권익 강화…주총 제도 손질",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261208580522"
-        },
-        {
-          "title": "與 자본시장특위 \"내년 주총 시즌 전 개혁 법안 처리\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261208071600001"
-        }
-      ]
-    },
-    {
-      "title": "렛츠런파크 영천",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "‘말 산업 1번지’ 고삐 당기는 지자체들",
-          "source": "서울Pn",
-          "url": "https://go.seoul.co.kr/news/newsView.php?id=20261209019004"
-        },
-        {
-          "title": "경마공원 넘어 말산업 중심지로…영천, 마사회 유치 총력",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261207070657642"
-        },
-        {
-          "title": "전북대·남원시, 전북권 말산업 발전 위해 맞손",
-          "source": "전북금강일보",
-          "url": "https://m.gkg.co.kr/a.html?uid=197043"
-        }
-      ]
-    },
-    {
-      "title": "메이저 리그 사커",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 15:40:00 -0800",
-      "news": [
-        {
-          "title": "충격 \"손흥민과 동행 글쎄\" 흥부 듀오 '해체 위기' 있었다! LAFC, 부앙가 이적 타진... \"재계약 후회했나\" 美 보도",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/08/2026120815245179726"
-        },
-        {
-          "title": "'손흥민, 이제 MLS에서도 안 통하나' 763명 중 756위 굴욕→\"리그 속도 못 따라가는 노쇠한 선수\" 혹평... 새 감독 전술 적응에도 '물음표'",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/08/HBRTSZBYMVSWEOBVHEYDIZDFMU/"
-        },
-        {
-          "title": "손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감독 부임→美 언론의 뜻밖의 우려 \"34세 SON, 충분한 활동량 보여줄 수 있을까\"",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024366"
-        }
-      ]
-    },
-    {
-      "title": "청송군",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 15:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "아성다이소",
-      "approx_traffic": "500+",
-      "published": "Tue, 8 Dec 2026 15:20:00 -0800",
-      "news": [
-        {
-          "title": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60526"
-        },
-        {
-          "title": "재입고 기다려 산 것만 129만건…다이소몰서 뭐가 잘 팔렸나",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261208/135163941/2"
-        },
-        {
-          "title": "“1인당 2개 제한” 돈 있어도 못 산다더니...다이소서 올해 가장 많이 팔린 ‘5000원 대란템’",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20124275"
-        }
-      ]
-    },
-    {
-      "title": "5세대 이동 통신",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 15:20:00 -0800",
-      "news": [
-        {
-          "title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261208152554"
-        },
-        {
-          "title": "통신서비스 | 5G SA 전국망 상용화, 2027년 성장은 AI 데이터센터와 보안이 관건",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261208165534197ww"
-        },
-        {
-          "title": "LG유플러스 5G 슬라이싱, 경기장 넘어 산업 현장으로···기업용 시장 안착 과제",
-          "source": "폴리뉴스 Polinews",
-          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750246"
-        }
-      ]
-    },
-    {
-      "title": "러블리즈",
-      "approx_traffic": "500+",
-      "published": "Tue, 8 Dec 2026 15:10:00 -0800",
-      "news": [
-        {
-          "title": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003901079"
-        },
-        {
-          "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120819475972384"
-        },
-        {
-          "title": "러블리즈 진, 결혼 발표 4일 만에 갑자기 사과문…카리나 언급 논란 의식",
+          "title": "152위→29위…부활한 김주형, 골프계 '올해의 뉴스메이커' 24위",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6380463"
+          "url": "https://www.news1.kr/sports/golf/6381346"
         }
       ]
     },
     {
-      "title": "manchester united f.c. vs rb leipzig standings",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 15:10:00 -0800",
+      "title": "아파트",
+      "approx_traffic": "2000+",
+      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
       "news": [
         {
-          "title": "Man Utd 1-1 RB Leipzig: Mauricio Pochettino's side held in Champions League despite Mason Mount goal",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cm36g8z0reg1t"
+          "title": "[부동산 현장탐방] 학군 성수기도 안 통했다…대치동 9억 낮춘 급매도 '유찰'",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448690"
         },
         {
-          "title": "Manchester United draw with Leipzig as defensive struggles continue",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/09/TADVHWBXMNDSHBRUSA25D42IJI/"
+          "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/realestate/12229228"
         },
         {
-          "title": "Training update before RB Leipzig",
-          "source": "Manchester United Website",
-          "url": "https://www.manutd.com/en/news/training-update-before-rb-leipzig"
+          "title": "서울 매물 40% 증가… 강남 매물 소진에 최대 8년 걸려 [서울 아파트 매물 양극화]",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612091813027214"
         }
       ]
+    },
+    {
+      "title": "해킹",
+      "approx_traffic": "200+",
+      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
+      "news": [
+        {
+          "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
+          "source": "보안뉴스",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147887"
+        },
+        {
+          "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209109051017"
+        }
+      ]
+    },
+    {
+      "title": "이규한",
+      "approx_traffic": "200+",
+      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
+      "news": [
+        {
+          "title": "솔비·이규한, 일본서 웨딩화보 찍었다…애정 가득 입맞춤",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12228809"
+        },
+        {
+          "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130"
+        },
+        {
+          "title": "솔비♥이규한, 처음 공개되는 바닷가 키스 웨딩화보..이보다 로맨틱 할 순 없다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GE2TSZBRG5SDMNRXMEYTONTBMQ/"
+        }
+      ]
+    },
+    {
+      "title": "남승민",
+      "approx_traffic": "500+",
+      "published": "Wed, 9 Dec 2026 04:10:00 -0800",
+      "news": [
+        {
+          "title": "’미스터트롯’ 남승민, 25살에 부모님께 집 선물…“낮엔 알바, 저녁엔 노래“",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209173502kpc"
+        },
+        {
+          "title": "'미스터트롯 톱7' 남승민, 25세에 부모에 집 선물…\"알바해서 번 돈\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6381085"
+        },
+        {
+          "title": "'미스터트롯' 남승민, 25살에 부모님께 아파트 선물..\"7년 번 돈 다 써\" 뭉클한 효심",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-09/202612090100057080004349"
+        }
+      ]
+    },
+    {
+      "title": "홍준표",
+      "approx_traffic": "200+",
+      "published": "Wed, 9 Dec 2026 04:10:00 -0800",
+      "news": [
+        {
+          "title": "홍준표 “검사 했다는 게 부끄러운 세상···경찰 지게꾼으로 전락”",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612091743001"
+        },
+        {
+          "title": "홍준표 “탄핵으로 흥한 자, 탄핵으로 망하리라”…검찰에도 쓴소리",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261209515576"
+        },
+        {
+          "title": "홍준표 \"판사들은 일치단결하는데…검사 했다는 게 부끄러워\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261209_0003901745"
+        }
+      ]
+    },
+    {
+      "title": "내일 날씨",
+      "approx_traffic": "500000+",
+      "published": "Wed, 9 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "설국으로 변한 강원…모레까지 50cm 더 내려",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261209170625Ttu"
+        },
+        {
+          "title": "강원 산간 '눈 폭탄' 최고 70cm 더 온다...추위도 비상",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0108_202612091212446708_005.html"
+        },
+        {
+          "title": "12월 기록 다시 썼다…‘때아닌 긴 비에 초겨울 대설까지’",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734575"
+        }
+      ]
+    },
+    {
+      "title": "明天的天氣",
+      "approx_traffic": "100+",
+      "published": "Wed, 9 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "揮別「熱如夏」北台高溫降！ 華南雲雨區東移、週四各地雨增",
+          "source": "鏡新聞",
+          "url": "https://www.mnews.tw/story/20261209sot1952001"
+        },
+        {
+          "title": "天氣/趕走夏日感明濕涼｢22度｣ 兩波冷空氣下週探1字頭｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "source": "TVBS新聞",
+          "url": "https://news.tvbs.com.tw/videos/eGve0whjPas"
+        },
+        {
+          "title": "天氣預報/好天氣沒了變天濕冷！冷空氣發威「氣溫驟降到16度」大雨狂下， 本周氣象一次看",
+          "source": "風傳媒",
+          "url": "https://www.storm.mg/lifestyle/11189006"
+        }
+      ]
+    },
+    {
+      "title": "진에어",
+      "approx_traffic": "5000+",
+      "published": "Wed, 9 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "진에어, 에어버스 A321네오 첫 운항…내년까지 10대 도입",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209143000003"
+        },
+        {
+          "title": "진에어, 차세대 여객기 'A321neo' 1호기 도입…\"내년부터 스타링크 무료 와이파이도 적용\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261209_0003902272"
+        },
+        {
+          "title": "진에어, 차세대 항공기 A321네오 첫 운항… 내년까지 10대 도입",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/industry/company/2026/12/09/KNLEBOWLUNGFFKIS75JZ5SX27I/"
+        }
+      ]
+    },
+    {
+      "title": "погода завтра",
+      "approx_traffic": "2000+",
+      "published": "Wed, 9 Dec 2026 03:40:00 -0800",
+      "news": []
     }
   ]
 }
