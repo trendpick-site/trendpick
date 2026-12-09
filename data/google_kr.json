@@ -1,215 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-08T14:53:54+00:00",
+  "fetched_at": "2026-12-09T01:16:51+00:00",
   "items": [
     {
-      "title": "로키",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 05:10:00 -0800",
-      "news": [
-        {
-          "title": "Steve Rogers at the TVA? New Avengers: Doomsday Still Shows Chris Evans in a Green-Lit Room",
-          "source": "Around Prague",
-          "url": "https://aroundprague.cz/en/news/curious/steve-rogers-at-the-tva-new-avengers-doomsday-still-shows-chris-evans-in-a"
-        },
-        {
-          "title": "Chris Evans' Steve Rogers Arrives At Loki's Time Variance Authority In New 'Avengers: Doomsday' Photograph",
-          "source": "The Direct",
-          "url": "https://thedirect.com/article/chris-evans-steve-rogers-loki-time-variance-authority-avengers-doomsday"
-        },
-        {
-          "title": "Marvel Television, Disney+ Era: ‘WandaVision,’ ‘Loki’ & More",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66143256/?ref_=nwc_art_perm"
-        }
-      ]
-    },
-    {
-      "title": "김민재",
-      "approx_traffic": "2000+",
-      "published": "Tue, 8 Dec 2026 05:00:00 -0800",
-      "news": [
-        {
-          "title": "김민재와 작별→또 韓 국가대표와 한솥밥?...'日 국대' 이토 뮌헨 탈출 가능성 급부상, 분데스리가에 '일본인 5명+한국인 1명' 조합 탄생하나",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024242"
-        },
-        {
-          "title": "'대반전' 방출 후보였던 김민재, 이제는 본격 재계약 논의…獨 대서특필 \"크리스마스 지나 새해에 다시 논의\" 뮌헨 잔류 청신호",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2026-12-07/202612070100040520002925"
-        },
-        {
-          "title": "선제 결승 골 넣는 마이클 올리세",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261205_0002311492"
-        }
-      ]
-    },
-    {
-      "title": "조창조",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 04:50:00 -0800",
-      "news": [
-        {
-          "title": "‘주먹계 큰형님’ 조창조씨 대구서 사망···경찰, 빈소에 형사 3~4개팀 투입",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612081942001"
-        },
-        {
-          "title": "1970년대 조직폭력배 조창조 씨 사망…경찰, 형사팀 투입",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8733480"
-        },
-        {
-          "title": "‘맨손싸움 1인자’ 조창조 사망…생전 “좋은 길 아니다” 후회한 주먹계 원로",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261208/135165149/1"
-        }
-      ]
-    },
-    {
-      "title": "커피빈",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 04:30:00 -0800",
-      "news": [
-        {
-          "title": "‘콩다방’ 역사속으로…커피빈 ‘커피서울’로 바뀐다",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612082248001"
-        },
-        {
-          "title": "커피빈, '커피서울'로 매장 상호 변경…로고 사용 계약 종료",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261208185500030"
-        },
-        {
-          "title": "커피빈, ‘커피서울’로 상호 바꾼다…멤버십·쿠폰 그대로",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261208/135165302/1"
-        }
-      ]
-    },
-    {
-      "title": "수수료",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 04:30:00 -0800",
-      "news": [
-        {
-          "title": "배달비 아끼려 포장했는데…'이중 가격'에 또 눈속임?",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881892&plink=RSSLINK&cooper=GSTAND"
-        },
-        {
-          "title": "‘클릭 한 번으로’ 주문 간편해지고 플랫폼은 커졌지만…끝없는 자영업자의 비용 부담",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20123208"
-        }
-      ]
-    },
-    {
-      "title": "종합병원",
+      "title": "국시원",
       "approx_traffic": "500+",
-      "published": "Tue, 8 Dec 2026 04:10:00 -0800",
+      "published": "Tue, 8 Dec 2026 15:50:00 -0800",
       "news": [
         {
-          "title": "[단독] 제6기 상급종합병원 지정평가 결과 병원별 통보…의료계 촉각",
-          "source": "후생신보",
-          "url": "https://www.whosaeng.com/175997"
-        },
-        {
-          "title": "화순전남대·일산백·공단일산·세종충남대 탈락",
-          "source": "데일리메디",
-          "url": "https://dailymedi.com/news/news_view.php?wr_id=943468"
-        },
-        {
-          "title": "3년간 400~500억원 지원받는 상급종합병원 주인공은?",
-          "source": "메디칼타임즈",
-          "url": "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1172359"
-        }
-      ]
-    },
-    {
-      "title": "明天的天氣",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "寒流要來了嗎？今天天氣12/8午後變天，北台灣雨下到週六、下週低溫探16度",
-          "source": "ELLE",
-          "url": "https://www.elle.com/tw/life/hot-news/g74636095/taiwan-weather-1208/"
-        },
-        {
-          "title": "天氣》變天了！明起降溫連雨4天 下周冷空氣探1字頭",
-          "source": "Yahoo新聞",
-          "url": "https://tw.news.yahoo.com/%E5%A4%A9%E6%B0%A3-%E8%AE%8A%E5%A4%A9%E4%BA%86-%E6%98%8E%E8%B5%B7%E9%99%8D%E6%BA%AB%E9%80%A3%E9%9B%A84%E5%A4%A9-%E4%B8%8B%E5%91%A8%E5%86%B7%E7%A9%BA%E6%B0%A3%E6%8E%A21%E5%AD%97%E9%A0%AD-130017209.html"
-        }
-      ]
-    },
-    {
-      "title": "영덕군",
-      "approx_traffic": "200+",
-      "published": "Tue, 8 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "\"평생 없던 일\" 겨울 폭우가 ‘물 먹은 눈’으로…최대 30cm 비상",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331951"
-        },
-        {
-          "title": "120mm 폭우에 영덕 저수지 둑 유실…포항에선 하천 범람",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261208221339Ti4"
-        },
-        {
-          "title": "\"겨울 맞아?\"‥제방 유실되고 하천 범람 '긴급 대피'",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871886_37004.html"
-        }
-      ]
-    },
-    {
-      "title": "김용대",
-      "approx_traffic": "100+",
-      "published": "Tue, 8 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6871766_36918.html"
-        },
-        {
-          "title": "'北무인기 투입' 여인형·김용대도 상고…尹 등 전원 대법 판단",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261208_0003900132"
-        },
-        {
-          "title": "'평양 무인기' 윤석열·김용현 징역 23년 불복…대법으로",
+          "title": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261208089400004"
+          "url": "https://www.yna.co.kr/view/AKR20261208134900530"
+        },
+        {
+          "title": "'부정행위 꼼짝마'…국시원, 국가시험 현장 점검 실시",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900553"
+        },
+        {
+          "title": "한지아 의원, 보건의료 국가시험 공정성 강화법 대표발의",
+          "source": "일간투데이",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=809101"
         }
       ]
     },
     {
-      "title": "장현승",
-      "approx_traffic": "5000+",
-      "published": "Tue, 8 Dec 2026 03:40:00 -0800",
+      "title": "교수",
+      "approx_traffic": "200+",
+      "published": "Tue, 8 Dec 2026 15:50:00 -0800",
       "news": [
         {
-          "title": "“가수? 알바 뛰고 올게”…장현승, 전재산 주식투자 실패 고백",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11637197"
+          "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612071106001"
         },
         {
-          "title": "\"알바 뛰고 오겠다\"…전재산 주식에 쏟아부은 아이돌 근황",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612086122H"
-        },
-        {
-          "title": "장현승, 주식 손실 토로…가수로 돈 벌자는 팬에게 \"앨범 제작비는 조상님이 내주니?\"",
+          "title": "교수들이 뽑은 올해의 사자성어 ‘무치지치(無恥之恥)’",
           "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MQYTCYZUGZSGCMRTGU4TSYTCGA/"
+          "url": "https://www.chosun.com/national/education/2026/12/07/3A7Z5NKQHRBA5EHPW6UKAJFRBA/"
+        },
+        {
+          "title": "[송신용의 세종속살이] 돌아온 靑, ‘무치지치’ 끊어낼 공간으로",
+          "source": "www.dt.co.kr",
+          "url": "https://www.dt.co.kr/article/12099596"
+        }
+      ]
+    },
+    {
+      "title": "위원장",
+      "approx_traffic": "100+",
+      "published": "Tue, 8 Dec 2026 15:50:00 -0800",
+      "news": [
+        {
+          "title": "K-자본시장특별위원회",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261208_0021559903"
+        },
+        {
+          "title": "민주당, 일반주주 권익 강화…주총 제도 손질",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261208580522"
+        },
+        {
+          "title": "與 자본시장특위 \"내년 주총 시즌 전 개혁 법안 처리\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208071600001"
+        }
+      ]
+    },
+    {
+      "title": "렛츠런파크 영천",
+      "approx_traffic": "100+",
+      "published": "Tue, 8 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "‘말 산업 1번지’ 고삐 당기는 지자체들",
+          "source": "서울Pn",
+          "url": "https://go.seoul.co.kr/news/newsView.php?id=20261209019004"
+        },
+        {
+          "title": "경마공원 넘어 말산업 중심지로…영천, 마사회 유치 총력",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261207070657642"
+        },
+        {
+          "title": "전북대·남원시, 전북권 말산업 발전 위해 맞손",
+          "source": "전북금강일보",
+          "url": "https://m.gkg.co.kr/a.html?uid=197043"
+        }
+      ]
+    },
+    {
+      "title": "메이저 리그 사커",
+      "approx_traffic": "100+",
+      "published": "Tue, 8 Dec 2026 15:40:00 -0800",
+      "news": [
+        {
+          "title": "충격 \"손흥민과 동행 글쎄\" 흥부 듀오 '해체 위기' 있었다! LAFC, 부앙가 이적 타진... \"재계약 후회했나\" 美 보도",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/08/2026120815245179726"
+        },
+        {
+          "title": "'손흥민, 이제 MLS에서도 안 통하나' 763명 중 756위 굴욕→\"리그 속도 못 따라가는 노쇠한 선수\" 혹평... 새 감독 전술 적응에도 '물음표'",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/08/HBRTSZBYMVSWEOBVHEYDIZDFMU/"
+        },
+        {
+          "title": "손흥민 대반전 신호탄 떴는데…'공격수 커리어 하이 제조기' MLS 우승 감독 부임→美 언론의 뜻밖의 우려 \"34세 SON, 충분한 활동량 보여줄 수 있을까\"",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024366"
+        }
+      ]
+    },
+    {
+      "title": "청송군",
+      "approx_traffic": "200+",
+      "published": "Tue, 8 Dec 2026 15:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "아성다이소",
+      "approx_traffic": "500+",
+      "published": "Tue, 8 Dec 2026 15:20:00 -0800",
+      "news": [
+        {
+          "title": "160만개 팔린 다이소 '대란템'의 정체…올해 가장 많이 팔린 화장품",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60526"
+        },
+        {
+          "title": "재입고 기다려 산 것만 129만건…다이소몰서 뭐가 잘 팔렸나",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261208/135163941/2"
+        },
+        {
+          "title": "“1인당 2개 제한” 돈 있어도 못 산다더니...다이소서 올해 가장 많이 팔린 ‘5000원 대란템’",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20124275"
+        }
+      ]
+    },
+    {
+      "title": "5세대 이동 통신",
+      "approx_traffic": "100+",
+      "published": "Tue, 8 Dec 2026 15:20:00 -0800",
+      "news": [
+        {
+          "title": "\"LTE 섞어 쓰던 5G 안녕\"…5G 단독모드, 오해와 진실",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261208152554"
+        },
+        {
+          "title": "통신서비스 | 5G SA 전국망 상용화, 2027년 성장은 AI 데이터센터와 보안이 관건",
+          "source": "네이버 프리미엄콘텐츠",
+          "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261208165534197ww"
+        },
+        {
+          "title": "LG유플러스 5G 슬라이싱, 경기장 넘어 산업 현장으로···기업용 시장 안착 과제",
+          "source": "폴리뉴스 Polinews",
+          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750246"
+        }
+      ]
+    },
+    {
+      "title": "러블리즈",
+      "approx_traffic": "500+",
+      "published": "Tue, 8 Dec 2026 15:10:00 -0800",
+      "news": [
+        {
+          "title": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261209_0003901079"
+        },
+        {
+          "title": "러블리즈 진, 결혼 발표 나흘 만에 사과…카리나 언급 때문?",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120819475972384"
+        },
+        {
+          "title": "러블리즈 진, 결혼 발표 4일 만에 갑자기 사과문…카리나 언급 논란 의식",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6380463"
+        }
+      ]
+    },
+    {
+      "title": "manchester united f.c. vs rb leipzig standings",
+      "approx_traffic": "200+",
+      "published": "Tue, 8 Dec 2026 15:10:00 -0800",
+      "news": [
+        {
+          "title": "Man Utd 1-1 RB Leipzig: Mauricio Pochettino's side held in Champions League despite Mason Mount goal",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm36g8z0reg1t"
+        },
+        {
+          "title": "Manchester United draw with Leipzig as defensive struggles continue",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/09/TADVHWBXMNDSHBRUSA25D42IJI/"
+        },
+        {
+          "title": "Training update before RB Leipzig",
+          "source": "Manchester United Website",
+          "url": "https://www.manutd.com/en/news/training-update-before-rb-leipzig"
         }
       ]
     }
