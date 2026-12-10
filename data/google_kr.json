@@ -1,206 +1,227 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-09T13:37:48+00:00",
+  "fetched_at": "2026-12-10T04:35:08+00:00",
   "items": [
     {
-      "title": "김주형",
-      "approx_traffic": "500+",
-      "published": "Wed, 9 Dec 2026 04:30:00 -0800",
-      "news": [
-        {
-          "title": "외신도 주목한 김주형의 반등…올해 골프 뉴스메이커 24위",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003902306"
-        },
-        {
-          "title": "김주형, 골프다이제스트 선정 ‘올해의 뉴스메이커 25명’…연초 세계랭킹 100위 밖에서 30위 이내 진입",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612091332003"
-        },
-        {
-          "title": "152위→29위…부활한 김주형, 골프계 '올해의 뉴스메이커' 24위",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/sports/golf/6381346"
-        }
-      ]
-    },
-    {
-      "title": "아파트",
-      "approx_traffic": "2000+",
-      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "[부동산 현장탐방] 학군 성수기도 안 통했다…대치동 9억 낮춘 급매도 '유찰'",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448690"
-        },
-        {
-          "title": "압구정 18억 ‘뚝’ 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/realestate/12229228"
-        },
-        {
-          "title": "서울 매물 40% 증가… 강남 매물 소진에 최대 8년 걸려 [서울 아파트 매물 양극화]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612091813027214"
-        }
-      ]
-    },
-    {
-      "title": "해킹",
-      "approx_traffic": "200+",
-      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "SOOP, 해킹으로 개인정보 유출... SQL인젝션에 당했다",
-          "source": "보안뉴스",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147887"
-        },
-        {
-          "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261209109051017"
-        }
-      ]
-    },
-    {
-      "title": "이규한",
-      "approx_traffic": "200+",
-      "published": "Wed, 9 Dec 2026 04:20:00 -0800",
-      "news": [
-        {
-          "title": "솔비·이규한, 일본서 웨딩화보 찍었다…애정 가득 입맞춤",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12228809"
-        },
-        {
-          "title": "'4월 결혼' 솔비♥이규한 웨딩화보 첫 공개...달달 입맞춤",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810021957130"
-        },
-        {
-          "title": "솔비♥이규한, 처음 공개되는 바닷가 키스 웨딩화보..이보다 로맨틱 할 순 없다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/08/GE2TSZBRG5SDMNRXMEYTONTBMQ/"
-        }
-      ]
-    },
-    {
-      "title": "남승민",
-      "approx_traffic": "500+",
-      "published": "Wed, 9 Dec 2026 04:10:00 -0800",
-      "news": [
-        {
-          "title": "’미스터트롯’ 남승민, 25살에 부모님께 집 선물…“낮엔 알바, 저녁엔 노래“",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261209173502kpc"
-        },
-        {
-          "title": "'미스터트롯 톱7' 남승민, 25세에 부모에 집 선물…\"알바해서 번 돈\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6381085"
-        },
-        {
-          "title": "'미스터트롯' 남승민, 25살에 부모님께 아파트 선물..\"7년 번 돈 다 써\" 뭉클한 효심",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-09/202612090100057080004349"
-        }
-      ]
-    },
-    {
-      "title": "홍준표",
-      "approx_traffic": "200+",
-      "published": "Wed, 9 Dec 2026 04:10:00 -0800",
-      "news": [
-        {
-          "title": "홍준표 “검사 했다는 게 부끄러운 세상···경찰 지게꾼으로 전락”",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612091743001"
-        },
-        {
-          "title": "홍준표 “탄핵으로 흥한 자, 탄핵으로 망하리라”…검찰에도 쓴소리",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261209515576"
-        },
-        {
-          "title": "홍준표 \"판사들은 일치단결하는데…검사 했다는 게 부끄러워\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003901745"
-        }
-      ]
-    },
-    {
-      "title": "내일 날씨",
-      "approx_traffic": "500000+",
-      "published": "Wed, 9 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "설국으로 변한 강원…모레까지 50cm 더 내려",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261209170625Ttu"
-        },
-        {
-          "title": "강원 산간 '눈 폭탄' 최고 70cm 더 온다...추위도 비상",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0108_202612091212446708_005.html"
-        },
-        {
-          "title": "12월 기록 다시 썼다…‘때아닌 긴 비에 초겨울 대설까지’",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8734575"
-        }
-      ]
-    },
-    {
-      "title": "明天的天氣",
+      "title": "록히드 마틴",
       "approx_traffic": "100+",
-      "published": "Wed, 9 Dec 2026 03:50:00 -0800",
+      "published": "Wed, 9 Dec 2026 19:30:00 -0800",
       "news": [
         {
-          "title": "揮別「熱如夏」北台高溫降！ 華南雲雨區東移、週四各地雨增",
-          "source": "鏡新聞",
-          "url": "https://www.mnews.tw/story/20261209sot1952001"
+          "title": "‘방산 메가기업’ 경쟁… “우주 아우르는 한국형 록히드마틴 필요”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261210/135173037/2"
         },
         {
-          "title": "天氣/趕走夏日感明濕涼｢22度｣ 兩波冷空氣下週探1字頭｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-          "source": "TVBS新聞",
-          "url": "https://news.tvbs.com.tw/videos/eGve0whjPas"
+          "title": "세계 100대 방산업체 무기 매출 사상 최대... 한화 국내 최고 KAI만 뒷걸음질",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261207512898"
         },
         {
-          "title": "天氣預報/好天氣沒了變天濕冷！冷空氣發威「氣溫驟降到16度」大雨狂下， 本周氣象一次看",
-          "source": "風傳媒",
-          "url": "https://www.storm.mg/lifestyle/11189006"
+          "title": "세계 방산 매출 첫 1000조 돌파…AI 방산 안두릴·팔란티어 첫 진입",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03257046645676224"
         }
       ]
     },
     {
-      "title": "진에어",
-      "approx_traffic": "5000+",
-      "published": "Wed, 9 Dec 2026 03:40:00 -0800",
+      "title": "리벤지 드레스",
+      "approx_traffic": "500+",
+      "published": "Wed, 9 Dec 2026 19:10:00 -0800",
       "news": [
         {
-          "title": "진에어, 에어버스 A321네오 첫 운항…내년까지 10대 도입",
+          "title": "다이애나비의 ‘리벤지 드레스’ 95억 낙찰…“경매 기록 경신” [잇슈 SNS]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8734879"
+        },
+        {
+          "title": "남편 불륜 폭로 날 입었던 드레스…다이애나비 ‘복수 드레스’ 95억에 낙찰",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261210/135174059/2"
+        },
+        {
+          "title": "찰스 왕세자 향한 英다이애나비 '복수의 드레스' 95억원에 낙찰",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0104_202612100914385001"
+        }
+      ]
+    },
+    {
+      "title": "구제역",
+      "approx_traffic": "200+",
+      "published": "Wed, 9 Dec 2026 19:10:00 -0800",
+      "news": [
+        {
+          "title": "[속보] 경기 안성서 구제역 추가 발생…양돈장 2곳 동시 확진",
+          "source": "돼지와사람",
+          "url": "https://www.pigpeople.net/news/article.html?no=20472"
+        },
+        {
+          "title": "경기 안성 돼지농장 2곳서 구제역 추가 발생",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261209143000003"
+          "url": "https://www.yna.co.kr/view/AKR20261210103200030"
         },
         {
-          "title": "진에어, 차세대 여객기 'A321neo' 1호기 도입…\"내년부터 스타링크 무료 와이파이도 적용\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261209_0003902272"
-        },
-        {
-          "title": "진에어, 차세대 항공기 A321네오 첫 운항… 내년까지 10대 도입",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/industry/company/2026/12/09/KNLEBOWLUNGFFKIS75JZ5SX27I/"
+          "title": "경기 안성 돼지 농장서 또 구제역 확인…방역 강화",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8735215"
         }
       ]
     },
     {
-      "title": "погода завтра",
+      "title": "과천시의회",
+      "approx_traffic": "100+",
+      "published": "Wed, 9 Dec 2026 19:10:00 -0800",
+      "news": [
+        {
+          "title": "과천시의회, 제4회 추경안 등 18개 안건 의결…내년도 예산안 심사 돌입",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261209580140"
+        },
+        {
+          "title": "넥스트 과천 \"추가 주택 공급 불가\"... 내년 예산 5677억 편성",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292659"
+        },
+        {
+          "title": "[패트롤] 과천시의회-군포시의회-부천시의회-안양시의회",
+          "source": "에너지경제신문",
+          "url": "https://m.ekn.kr/view.php?key=20261209021540560"
+        }
+      ]
+    },
+    {
+      "title": "모기",
       "approx_traffic": "2000+",
-      "published": "Wed, 9 Dec 2026 03:40:00 -0800",
-      "news": []
+      "published": "Wed, 9 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "12월에 벌어지는 '기현상'...\"굉장히 위험\" [Y녹취록]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0134_202612091410323550"
+        },
+        {
+          "title": "12월에도 ‘앵앵’… 서울 때아닌 모기 전쟁",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261210/135172597/2"
+        },
+        {
+          "title": "\"겨울인데 왜 아직…\" 서울 곳곳 뒤덮은 '불청객' 정체",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885834"
+        }
+      ]
+    },
+    {
+      "title": "상급종합병원",
+      "approx_traffic": "1000+",
+      "published": "Wed, 9 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "[단독] 제주대·의정부성모·순천향대천안 상급종합병원 진입 유력",
+          "source": "후생신보",
+          "url": "https://www.whosaeng.com/176020"
+        },
+        {
+          "title": "화순전남대·일산백·공단일산·세종충남대 탈락",
+          "source": "데일리메디",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943468"
+        },
+        {
+          "title": "화순전남대병원 상급종합병원 탈락…서남권 국가병원 설립 영향은",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/gwangju-jeonnam/6380688"
+        }
+      ]
+    },
+    {
+      "title": "코오롱티슈진",
+      "approx_traffic": "1000+",
+      "published": "Wed, 9 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "\"임상 실패에 상장 좌절\"…K-바이오 '우울한 연말'",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261210_0003903550"
+        },
+        {
+          "title": "[심층] 이웅열 27년 인보사 뚝심의 역설…티슈진 수혈에 멍드는 코오롱그룹 By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2205436"
+        },
+        {
+          "title": "식염수 대비 효과 입증 못한 'TG-C'…염증 바이오마커로 재도전",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209124000017"
+        }
+      ]
+    },
+    {
+      "title": "케빈 워시",
+      "approx_traffic": "1000+",
+      "published": "Wed, 9 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "“미 FOMC 예상보다 매파적”…내년 1월 추가 인상 가능성 커져",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/economy/economy_general/1291341.html"
+        },
+        {
+          "title": "트럼프 “연준이 미국 경제 죽이려 해” 금리 인상에 맹폭",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612101242001"
+        },
+        {
+          "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4179"
+        }
+      ]
+    },
+    {
+      "title": "australia vs new zealand",
+      "approx_traffic": "200+",
+      "published": "Wed, 9 Dec 2026 19:00:00 -0800",
+      "news": [
+        {
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+        },
+        {
+          "title": "Clayton hits ton on debut as Australia reach 294-6: first men’s Test, day one – as it happened",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/09/australia-v-new-zealand-first-test-day-one-cricket-optus-stadium-perth-live-updates"
+        },
+        {
+          "title": "Cummins brings up his 50 but falls the very next ball…",
+          "source": "NT News",
+          "url": "https://www.ntnews.com.au/sport/cricket/cummins-brings-up-his-50-but-falls-the-very-next-ball/video/6a8c556b87666d1baf4c32454a35e3fd"
+        }
+      ]
+    },
+    {
+      "title": "이상민",
+      "approx_traffic": "2000+",
+      "published": "Wed, 9 Dec 2026 18:40:00 -0800",
+      "news": [
+        {
+          "title": "[속보] 대법원, 이상민 전 장관 내란 사건 14일 오전 11시 선고",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6872347_36918.html"
+        },
+        {
+          "title": "[속보] 대법, 이상민 ‘내란 중요임무’ 혐의 14일 선고…구속 만료 나흘 전",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/society_general/1291358.html"
+        },
+        {
+          "title": "구속만료 앞둔 이상민…대법원, '언론사 단전·단수' 14일 선고",
+          "source": "노컷뉴스",
+          "url": "https://www.nocutnews.co.kr/news/6619865"
+        }
+      ]
     }
   ]
 }
