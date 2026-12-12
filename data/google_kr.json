@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-12T03:44:10+00:00",
+  "fetched_at": "2026-12-12T19:33:58+00:00",
   "items": [
     {
-      "title": "fifa u-17 월드컵",
-      "approx_traffic": "2000+",
-      "published": "Fri, 11 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "이탈리아, 프랑스 완파하고 U-17 월드컵 결승행",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261211_0002317082"
-        },
-        {
-          "title": "사상 첫 우승 놓고 격돌…스페인·이탈리아, U-17 월드컵 결승 대진 성사",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612110903003"
-        },
-        {
-          "title": "자코포 란디, 프랑스전 승리 뒤 팀 동료들과 기쁨 나눠…도하 준결승",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778853"
-        }
-      ]
-    },
-    {
-      "title": "현대모비스",
-      "approx_traffic": "500+",
-      "published": "Fri, 11 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "정의선 '아틀라스' 숨은 주역…\"주가 2배 뛴다\" 파격 전망 [강경주의 테크X]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121144446"
-        },
-        {
-          "title": "역대 최대 규모 모빌리티 전시… 자율주행·SDV 상용화 시험대 [미리보는 CES 2027④]",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905773"
-        },
-        {
-          "title": "현대모비스, '이제는 전동화 회복과 로보틱스 확장이 부각될 시점' 증권사 발표에 강세",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1215657"
-        }
-      ]
-    },
-    {
-      "title": "nep vs jer",
-      "approx_traffic": "200+",
-      "published": "Fri, 11 Dec 2026 18:40:00 -0800",
-      "news": [
-        {
-          "title": "Jersey out to take Nepal scalp at CWC27 Qualifier Play-off",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/news/jersey-out-to-take-nepal-scalp-at-cwc27-qualifier-play-off"
-        },
-        {
-          "title": "NEP vs JER, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/178301/jer-vs-nep-13th-match-icc-cricket-world-cup-qualifier-play-off-2026"
-        },
-        {
-          "title": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
-          "source": "The Kathmandu Post",
-          "url": "https://kathmandupost.com/sports/2026/12/11/sixteen-years-after-division-5-nepal-and-jersey-face-off-in-kirtipur"
-        }
-      ]
-    },
-    {
-      "title": "국가교육위원회",
+      "title": "แมนซิตี พบ เชลซี",
       "approx_traffic": "100+",
-      "published": "Fri, 11 Dec 2026 18:30:00 -0800",
+      "published": "Sat, 12 Dec 2026 10:30:00 -0800",
       "news": [
         {
-          "title": "[사설]교원 92% “국교위 해체해야”… 4년째 국민 혈세만 축냈으니",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Opinion/article/all/20261211/135187298/2"
+          "title": "เออร์ลิง ฮาลันด์ ยิงประตูใน 5 เกมติดต่อกันทุกรายการ",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/th/article/100088042"
         },
         {
-          "title": "한국교총 \"국가교육위원회 해체해 정책 수립 기능 교육부로 되돌려야\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6872466_36918.html"
+          "title": "พรีวิวการแข่งขันพรีเมียร์ลีก นัดที่ 15: จุดสนใจอยู่ที่เอติฮัด สเตเดียม การต่อสู้หนีตกชั้นสุดดุเดือด",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/th/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang"
         },
         {
-          "title": "교총 \"학교내 AI 사용 금지를\"",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1215246"
+          "title": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 13 ธ.ค.69",
+          "source": "Thansettakij",
+          "url": "https://www.thansettakij.com/sport/675748"
         }
       ]
     },
     {
-      "title": "k리그1",
+      "title": "엄지성",
       "approx_traffic": "200+",
-      "published": "Fri, 11 Dec 2026 18:20:00 -0800",
+      "published": "Sat, 12 Dec 2026 10:00:00 -0800",
       "news": [
         {
-          "title": "3전4기 첫 승격 도전 이랜드, 오늘 운명의 일전",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261211/135187309/2"
+          "title": "손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환상 감아차기→新 감독 부임 후 3경기 3골+스완지 6위",
+          "source": "www.xportsnews.com",
+          "url": "https://www.xportsnews.com/article/2228548"
         },
         {
-          "title": "1부 막차 티켓 잡아라…광주-서울E ’단두대 매치’ 승자는?",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261211201806nuL"
-        },
-        {
-          "title": "'2026 K리그 마지막 혈전' 광주의 생존이냐, 서울E의 창단 첫 승격이냐…운명의 '창과 방패' 맞대결[오!쎈 프리뷰]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/12/12/GA4TSZRQGJRWENZUGIZWINBQMY/"
+          "title": "[ec.review] 엄지성 PL로 달려간다...시즌 5호골 폭발! 스완지, 찰턴과 1-1 무승부→승격 PO권 6위",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102203"
         }
       ]
     },
     {
-      "title": "산업 재해",
-      "approx_traffic": "200+",
-      "published": "Fri, 11 Dec 2026 18:20:00 -0800",
-      "news": [
-        {
-          "title": "특정 질병 걸리면 '자동 산재'…비상 걸린 기업들",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121151001"
-        },
-        {
-          "title": "(설명) 연합뉴스, \"경총, '업무상 질병 추정제' 국회 상임위 소위 통과 우려\" 기사 등 관련",
-          "source": "정책브리핑",
-          "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148977568"
-        },
-        {
-          "title": "“산재 발생 수치만 공개… 큰 기업에 과한 비난”",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261209515666"
-        }
-      ]
-    },
-    {
-      "title": "동국제강(포항공장)",
+      "title": "seoul weather",
       "approx_traffic": "100+",
-      "published": "Fri, 11 Dec 2026 18:00:00 -0800",
+      "published": "Sat, 12 Dec 2026 09:40:00 -0800",
       "news": [
         {
-          "title": "동국제강 포항공장서 불…1시간여 만에 완진",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8736423"
+          "title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
+          "source": "Bioengineer.org",
+          "url": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/"
         },
         {
-          "title": "포항 대송면 동국제강 공장서 보수작업 중 불…1시간 8분 만에 진화",
-          "source": "경북매일",
-          "url": "https://www.kbmaeil.com/article/20261211500086"
+          "title": "Seoul dips below freezing for first time in 13 days, more winter rain ahead",
+          "source": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10967448"
         },
         {
-          "title": "포항 철강공단 제강공장 냉각탑에 불…1시간여 만에 진화(종합2보)",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6383834"
+          "title": "Clear skies for now, but rain, snow coming to parts of Korea over the weekend",
+          "source": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/clear-skies-for-now-but-rain-snow-coming-to-parts-of-korea-over-the-weekend/13019582"
         }
       ]
     },
     {
-      "title": "집",
+      "title": "첼시",
       "approx_traffic": "1000+",
-      "published": "Fri, 11 Dec 2026 17:40:00 -0800",
+      "published": "Sat, 12 Dec 2026 09:30:00 -0800",
       "news": [
         {
-          "title": "\"강남보다 여기를 보세요\"…전문가가 말한 무주택자 내 집 마련 전략",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261210_0003904030"
+          "title": "마레스카, \"첼시, 최근 결과로 상승세를 타고 있다\"",
+          "source": "Manchester City FC",
+          "url": "https://kr.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932606"
         },
         {
-          "title": "\"돈 부족하면 평수 줄여서라도 여기 사세요\"…전문가의 내 집 마련 조언",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612070000597973"
+          "title": "프리미어 리그 15라운드 프리뷰: 에티하드 스타디움에 집중, 치열한 강등권 싸움.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang"
         },
         {
-          "title": "\"강남보다 여기를 보세요\"…전문가가 말한 무주택자 내 집 마련 전략",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612120002535334"
+          "title": "맨체스터 시티, 첼시와 홈 맞대결…12골 홀란 앞세워 격돌",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1160918"
         }
       ]
     },
     {
-      "title": "김상식",
+      "title": "al nassr",
       "approx_traffic": "200+",
-      "published": "Fri, 11 Dec 2026 17:30:00 -0800",
+      "published": "Sat, 12 Dec 2026 09:30:00 -0800",
       "news": [
         {
-          "title": "김상식 감독, 베트남과 동행 이어간다... 재계약 기본 합의 공식 발표, 계약 체결 행사도 예정",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/12/2026121211203631008"
+          "title": "Al Nassr vs Al Shabab: Saudi Pro League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/ck1wr4xv4yjdt"
         },
         {
-          "title": "김상식 감독, 베트남 축구대표팀과 동행 이어간다…재계약 합의",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/sports/overseas-soccer/6384547"
+          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFRJSk8"
         },
         {
-          "title": "김상식 감독, 베트남 대표팀과 동행 이어간다…“베트남 축구협회와 기본적 합의 도달”",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/sports/article/all/20261211/135187134/1"
+          "title": "Ronaldo Targets Al-Shabab Scoring Record With Al-Nassr",
+          "source": "Demokratis.co.id",
+          "url": "https://demokratis.co.id/en/ronaldo-al-shabab-scoring-record"
         }
       ]
     },
     {
-      "title": "창고",
-      "approx_traffic": "100+",
-      "published": "Fri, 11 Dec 2026 17:30:00 -0800",
+      "title": "man city vs chelsea",
+      "approx_traffic": "500+",
+      "published": "Sat, 12 Dec 2026 09:00:00 -0800",
       "news": [
         {
-          "title": "인천 창고서 난로 쓰다 불…작업자 1명 중상",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261212580064"
+          "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more"
         },
         {
-          "title": "인천 계양구 농산물 창고서 화목난로 쓰다 불‥20대 중상",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10000035_36918.html"
+          "title": "Licensable picture: Manchester City v Chelsea FC - Premier League 2026/27",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/manchester-city-v-chelsea-fc-premier-league-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEhZRTgwNQ"
         },
         {
-          "title": "인천 농작물 창고서 화목난로 부주의 화재…20대 남성 중상",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/incheon/6384630"
+          "title": "Alan Shearer Premier League predictions: Man City tipped to edge Chelsea as Hull backed to beat Spurs",
+          "source": "Dave.Sport",
+          "url": "https://dave.sport/news/alan-shearer-premier-league-predictions-matchweek-15/"
+        }
+      ]
+    },
+    {
+      "title": "málaga vs barcelona",
+      "approx_traffic": "500+",
+      "published": "Sat, 12 Dec 2026 09:00:00 -0800",
+      "news": [
+        {
+          "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Adeyemi anota el sexto de los azulgrana en el choque",
+          "source": "EL PAÍS",
+          "url": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html"
+        },
+        {
+          "title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html"
+        },
+        {
+          "title": "VIDEO: Así fue el doblete de Fermín López ante Malaga",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/es/news/video-anoto-fermin-lopez-barca-malaga/"
+        }
+      ]
+    },
+    {
+      "title": "psg vs paris fc",
+      "approx_traffic": "200+",
+      "published": "Sat, 12 Dec 2026 08:50:00 -0800",
+      "news": [
+        {
+          "title": "Paris Saint Germain injury list: Players out and return dates",
+          "source": "rdcsport.cd",
+          "url": "https://rdcsport.cd/news/paris-saint-germain-injury-list-players-out-return-dates"
+        },
+        {
+          "title": "Le PSG privé de Kvaratskhelia et Doué, Luis Enrique sort son joker Quentin Ndjantou : buteur dans le derby face au Paris FC",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/fr/news/le-psg-prive-de-kvaratskhelia-et-doue-luis-enrique-sort-son-joker-quentin-ndjantou-buteur-dans-le-derby-face-au-paris-fc/blt0b7e72919f6a372b"
+        },
+        {
+          "title": "PSG - Paris FC : Le « Titi » Quentin Ndjantou frappe fort pour sa première",
+          "source": "20 Minuten",
+          "url": "https://www.20min.ch/fr/story/football-un-titi-a-pris-sa-chance-dans-le-derby-parisien-103684099"
+        }
+      ]
+    },
+    {
+      "title": "웨스트 햄 대 브리스틀 시티",
+      "approx_traffic": "100+",
+      "published": "Sat, 12 Dec 2026 08:40:00 -0800",
+      "news": [
+        {
+          "title": "West Ham United 2-0 Bristol City: Hammers get rare win against managerless Robins",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6ewv79ezwret"
+        },
+        {
+          "title": "Parker | The players stuck to the process and kept knocking on the door",
+          "source": "West Ham United",
+          "url": "https://www.whufc.com/en/news/parker-or-the-players-stuck-to-the-process-and-kept-knocking-on-the-door"
+        },
+        {
+          "title": "Licensable picture: West Ham United v Bristol City - Sky Bet Championship 2026/27.",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/west-ham-united-v-bristol-city-sky-bet-championship-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFUxQzRNOA"
+        }
+      ]
+    },
+    {
+      "title": "고아성",
+      "approx_traffic": "100+",
+      "published": "Sat, 12 Dec 2026 08:30:00 -0800",
+      "news": [
+        {
+          "title": "고아성 “결혼이 인생 목표인 사람과 안 맞아…친한 친구 될 수 없어”",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612120853003"
+        },
+        {
+          "title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586"
+        },
+        {
+          "title": "김수민, 고아성 결혼 소신에 복잡한 심경 \"이른 결혼, 자격미달\"",
+          "source": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2228520"
         }
       ]
     }
