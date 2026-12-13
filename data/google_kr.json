@@ -1,220 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-12T19:33:58+00:00",
+  "fetched_at": "2026-12-13T08:10:46+00:00",
   "items": [
     {
-      "title": "แมนซิตี พบ เชลซี",
-      "approx_traffic": "100+",
-      "published": "Sat, 12 Dec 2026 10:30:00 -0800",
-      "news": [
-        {
-          "title": "เออร์ลิง ฮาลันด์ ยิงประตูใน 5 เกมติดต่อกันทุกรายการ",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100088042"
-        },
-        {
-          "title": "พรีวิวการแข่งขันพรีเมียร์ลีก นัดที่ 15: จุดสนใจอยู่ที่เอติฮัด สเตเดียม การต่อสู้หนีตกชั้นสุดดุเดือด",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/th/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang"
-        },
-        {
-          "title": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 13 ธ.ค.69",
-          "source": "Thansettakij",
-          "url": "https://www.thansettakij.com/sport/675748"
-        }
-      ]
-    },
-    {
-      "title": "엄지성",
+      "title": "홍준표",
       "approx_traffic": "200+",
-      "published": "Sat, 12 Dec 2026 10:00:00 -0800",
+      "published": "Sat, 12 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "손흥민 존경하고, 이름은 지성!…엄지성 EPL 입성 보인다…'SON 닮은' 환상 감아차기→新 감독 부임 후 3경기 3골+스완지 6위",
-          "source": "www.xportsnews.com",
-          "url": "https://www.xportsnews.com/article/2228548"
+          "title": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html"
         },
         {
-          "title": "[ec.review] 엄지성 PL로 달려간다...시즌 5호골 폭발! 스완지, 찰턴과 1-1 무승부→승격 PO권 6위",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102203"
+          "title": "홍준표 \"대학생 일어나면 체제 무너져…이승만·박근혜·윤석열 때도 그랬다\"",
+          "source": "KBC광주방송",
+          "url": "https://www.ikbc.co.kr/article/view/kbc202612120033"
+        },
+        {
+          "title": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261213580007"
         }
       ]
     },
     {
-      "title": "seoul weather",
+      "title": "아파트",
+      "approx_traffic": "5000+",
+      "published": "Sat, 12 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "李대통령 언급한 일본 부동산, 지금은 어떤 모습일까[손바닥부동산]",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257"
+        },
+        {
+          "title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261213_0003906725"
+        },
+        {
+          "title": "서울 평균 하락에 월세 부담까지, 교통망 확충은 어디로 향하나 (12월 1주 부동산)",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/4196_24_C10"
+        }
+      ]
+    },
+    {
+      "title": "동국제강(포항공장)",
+      "approx_traffic": "200+",
+      "published": "Sat, 12 Dec 2026 22:30:00 -0800",
+      "news": [
+        {
+          "title": "포항 동국제강 공장 화재…1시간 만에 진화",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8736670"
+        },
+        {
+          "title": "동국제강 포항공장서 불…소방 당국 \"진화 중\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211069900053"
+        },
+        {
+          "title": "동국제강 포항제강소 CS공장 화재…생산 중단 결정",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/industry/general-industry/6384349"
+        }
+      ]
+    },
+    {
+      "title": "상장지수 펀드",
       "approx_traffic": "100+",
-      "published": "Sat, 12 Dec 2026 09:40:00 -0800",
+      "published": "Sat, 12 Dec 2026 22:30:00 -0800",
       "news": [
         {
-          "title": "MatÃ©rn Model Scores 99.87% at 3°C for Seoul Maximum Temperatures",
-          "source": "Bioengineer.org",
-          "url": "https://bioengineer.org/matarn-model-scores-99-87-at-3c-for-seoul-maximum-temperatures/"
+          "title": "코스피 신규 ETF 4종, 15일 상장…AI 광통신·커버드콜·회사채 포함",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=851567"
         },
         {
-          "title": "Seoul dips below freezing for first time in 13 days, more winter rain ahead",
-          "source": "The Korea Herald",
-          "url": "https://www.koreaherald.com/article/10967448"
+          "title": "[이주의 상장ETF] 코스피·커버드콜·회사채·AI광통신",
+          "source": "IT조선",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003203"
         },
         {
-          "title": "Clear skies for now, but rain, snow coming to parts of Korea over the weekend",
-          "source": "Korea JoongAng Daily",
-          "url": "https://www.koreajoongangdaily.com/korea/clear-skies-for-now-but-rain-snow-coming-to-parts-of-korea-over-the-weekend/13019582"
+          "title": "코스피부터 美 AI 광통신까지…ETF 4종 신규 상장",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261211000935"
         }
       ]
     },
     {
-      "title": "첼시",
+      "title": "올림피아드",
+      "approx_traffic": "200+",
+      "published": "Sat, 12 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "올림피아드 '세계 1등'한 중학생…\"AI 쓰냐\" 물었더니",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211178500017"
+        },
+        {
+          "title": "'국제중등과학올림피아드' 한국대표단 전원 금메달",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612111102179913"
+        },
+        {
+          "title": "올림피아드 ‘세계 1위’ 오른 13세 김주하… “AI보단 스스로 생각”",
+          "source": "천지일보",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3457080"
+        }
+      ]
+    },
+    {
+      "title": "송가인",
+      "approx_traffic": "100+",
+      "published": "Sat, 12 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "송가인 “배는 없어야 예쁘다”…공복 다이어트 효과는",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261212/135188512/1"
+        },
+        {
+          "title": "송가인, 생일 맞아 부모님께 직접 끓여드리는 미역국과 동치미 준비",
+          "source": "팸타임스 FAM Times",
+          "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706389"
+        },
+        {
+          "title": "송가인, 촬영 후 녹초…지친 모습에 팬들 응원 물결",
+          "source": "전남일보|진일보",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091402"
+        }
+      ]
+    },
+    {
+      "title": "투수",
+      "approx_traffic": "2000+",
+      "published": "Sat, 12 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "SS급 강속구! '기프트' 한시현, 덕천고 히든카드 출격",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261213000080"
+        },
+        {
+          "title": "'기프트' 김우빈, 새로 영입한 아이들 배신에 리빌딩 실패…시청률 하락 5.8% [종합]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121308327228730"
+        },
+        {
+          "title": "‘모짜르트 vs 살리에리’ 야구판, tvN ‘기프트’ 선발투수 누구?",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261213/135190344/1"
+        }
+      ]
+    },
+    {
+      "title": "스미싱",
+      "approx_traffic": "500+",
+      "published": "Sat, 12 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "4천 원 결제하려다 270만 원 날벼락…금감원, ‘스미싱 사기’ 소비자경보",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8737313"
+        },
+        {
+          "title": "택배 배송비 4000원 냈는데 270만원 결제…금감원, 택배·범칙금 사칭 스미싱에 소비자경보",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/13/GR73NZFNQJA37L5SW6QU7K5GGA/"
+        },
+        {
+          "title": "“택배 재배송비, 교통범칙금 결제창 함부로 열지 마세요”…스미싱 주의보",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612131443001"
+        }
+      ]
+    },
+    {
+      "title": "김범석",
+      "approx_traffic": "500+",
+      "published": "Sat, 12 Dec 2026 21:30:00 -0800",
+      "news": [
+        {
+          "title": "“김범석 지시라 하면 난리났다” 쿠팡 휘두른 은밀한 회의",
+          "source": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/25487006"
+        },
+        {
+          "title": "해커는 못 잡고 기업만 때리나…'과징금 만능주의'의 함정 [김현아의 IT세상읽기]",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01134886645678192&mediaCodeNo=257"
+        },
+        {
+          "title": "보안도 '체급' 싸움…중소 이커머스는 '속수무책' [쿠팡 정보유출 일 년] ②",
+          "source": "MTN 머니투데이방송",
+          "url": "https://news.mtn.co.kr/video/2026121116151968900"
+        }
+      ]
+    },
+    {
+      "title": "테슬라",
       "approx_traffic": "1000+",
-      "published": "Sat, 12 Dec 2026 09:30:00 -0800",
+      "published": "Sat, 12 Dec 2026 21:30:00 -0800",
       "news": [
         {
-          "title": "마레스카, \"첼시, 최근 결과로 상승세를 타고 있다\"",
-          "source": "Manchester City FC",
-          "url": "https://kr.mancity.com/news/mens/enzo-maresca-chelsea-preview-december-2026-63932606"
+          "title": "국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/business/12232786"
         },
         {
-          "title": "프리미어 리그 15라운드 프리뷰: 에티하드 스타디움에 집중, 치열한 강등권 싸움.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-vong-15-premier-league-tam-diem-tai-etihad-nong-bong-cuoc-dua-tru-hang"
+          "title": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여부 촉각",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=851328"
         },
         {
-          "title": "맨체스터 시티, 첼시와 홈 맞대결…12골 홀란 앞세워 격돌",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1160918"
-        }
-      ]
-    },
-    {
-      "title": "al nassr",
-      "approx_traffic": "200+",
-      "published": "Sat, 12 Dec 2026 09:30:00 -0800",
-      "news": [
-        {
-          "title": "Al Nassr vs Al Shabab: Saudi Pro League stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ck1wr4xv4yjdt"
-        },
-        {
-          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Shabab",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-shabab/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxRFRJSk8"
-        },
-        {
-          "title": "Ronaldo Targets Al-Shabab Scoring Record With Al-Nassr",
-          "source": "Demokratis.co.id",
-          "url": "https://demokratis.co.id/en/ronaldo-al-shabab-scoring-record"
-        }
-      ]
-    },
-    {
-      "title": "man city vs chelsea",
-      "approx_traffic": "500+",
-      "published": "Sat, 12 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13621754/premier-league-predictions-and-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more"
-        },
-        {
-          "title": "Licensable picture: Manchester City v Chelsea FC - Premier League 2026/27",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/manchester-city-v-chelsea-fc-premier-league-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEhZRTgwNQ"
-        },
-        {
-          "title": "Alan Shearer Premier League predictions: Man City tipped to edge Chelsea as Hull backed to beat Spurs",
-          "source": "Dave.Sport",
-          "url": "https://dave.sport/news/alan-shearer-premier-league-predictions-matchweek-15/"
-        }
-      ]
-    },
-    {
-      "title": "málaga vs barcelona",
-      "approx_traffic": "500+",
-      "published": "Sat, 12 Dec 2026 09:00:00 -0800",
-      "news": [
-        {
-          "title": "Málaga - Barcelona, en vivo, el partido de LaLiga en directo |Adeyemi anota el sexto de los azulgrana en el choque",
-          "source": "EL PAÍS",
-          "url": "https://elpais.com/deportes/futbol/2026-12-12/malaga-barcelona-en-vivo-el-partido-de-laliga-en-directo.html"
-        },
-        {
-          "title": "Sin cambios: Hansi Flick no se guarda nada en La Rosaleda",
-          "source": "Yahoo",
-          "url": "https://es-us.noticias.yahoo.com/deportes/cambios-hansi-flick-guarda-rosaleda-165400675.html"
-        },
-        {
-          "title": "VIDEO: Así fue el doblete de Fermín López ante Malaga",
-          "source": "365Scores",
-          "url": "https://www.365scores.com/es/news/video-anoto-fermin-lopez-barca-malaga/"
-        }
-      ]
-    },
-    {
-      "title": "psg vs paris fc",
-      "approx_traffic": "200+",
-      "published": "Sat, 12 Dec 2026 08:50:00 -0800",
-      "news": [
-        {
-          "title": "Paris Saint Germain injury list: Players out and return dates",
-          "source": "rdcsport.cd",
-          "url": "https://rdcsport.cd/news/paris-saint-germain-injury-list-players-out-return-dates"
-        },
-        {
-          "title": "Le PSG privé de Kvaratskhelia et Doué, Luis Enrique sort son joker Quentin Ndjantou : buteur dans le derby face au Paris FC",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/fr/news/le-psg-prive-de-kvaratskhelia-et-doue-luis-enrique-sort-son-joker-quentin-ndjantou-buteur-dans-le-derby-face-au-paris-fc/blt0b7e72919f6a372b"
-        },
-        {
-          "title": "PSG - Paris FC : Le « Titi » Quentin Ndjantou frappe fort pour sa première",
-          "source": "20 Minuten",
-          "url": "https://www.20min.ch/fr/story/football-un-titi-a-pris-sa-chance-dans-le-derby-parisien-103684099"
-        }
-      ]
-    },
-    {
-      "title": "웨스트 햄 대 브리스틀 시티",
-      "approx_traffic": "100+",
-      "published": "Sat, 12 Dec 2026 08:40:00 -0800",
-      "news": [
-        {
-          "title": "West Ham United 2-0 Bristol City: Hammers get rare win against managerless Robins",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c6ewv79ezwret"
-        },
-        {
-          "title": "Parker | The players stuck to the process and kept knocking on the door",
-          "source": "West Ham United",
-          "url": "https://www.whufc.com/en/news/parker-or-the-players-stuck-to-the-process-and-kept-knocking-on-the-door"
-        },
-        {
-          "title": "Licensable picture: West Ham United v Bristol City - Sky Bet Championship 2026/27.",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/west-ham-united-v-bristol-city-sky-bet-championship-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFUxQzRNOA"
-        }
-      ]
-    },
-    {
-      "title": "고아성",
-      "approx_traffic": "100+",
-      "published": "Sat, 12 Dec 2026 08:30:00 -0800",
-      "news": [
-        {
-          "title": "고아성 “결혼이 인생 목표인 사람과 안 맞아…친한 친구 될 수 없어”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612120853003"
-        },
-        {
-          "title": "고아성 \"배우 '쓴다'는 말에 긁혀, 우리가 이용당하는 사람이냐\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100072390005586"
-        },
-        {
-          "title": "김수민, 고아성 결혼 소신에 복잡한 심경 \"이른 결혼, 자격미달\"",
-          "source": "엑스포츠뉴스",
-          "url": "https://www.xportsnews.com/article/2228520"
+          "title": "[쇼츠] 시속 116km 야간 고속도로서 사슴 출몰… 테슬라 FSD, 즉각 감속·회피",
+          "source": "천지일보",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3456734"
         }
       ]
     }
