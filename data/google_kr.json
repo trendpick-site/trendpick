@@ -1,225 +1,199 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-13T08:10:46+00:00",
+  "fetched_at": "2026-12-13T23:47:23+00:00",
   "items": [
     {
-      "title": "홍준표",
-      "approx_traffic": "200+",
-      "published": "Sat, 12 Dec 2026 23:00:00 -0800",
-      "news": [
-        {
-          "title": "홍준표 “조희대 탄핵, 가짜인생 한준호…청년 분노 들불처럼 번질 것”",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html"
-        },
-        {
-          "title": "홍준표 \"대학생 일어나면 체제 무너져…이승만·박근혜·윤석열 때도 그랬다\"",
-          "source": "KBC광주방송",
-          "url": "https://www.ikbc.co.kr/article/view/kbc202612120033"
-        },
-        {
-          "title": "홍준표, 조국 겨냥 “사법시험 출신 아닌 콤플렉스로 사법 시스템 파괴 주장”",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261213580007"
-        }
-      ]
-    },
-    {
-      "title": "아파트",
-      "approx_traffic": "5000+",
-      "published": "Sat, 12 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "李대통령 언급한 일본 부동산, 지금은 어떤 모습일까[손바닥부동산]",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257"
-        },
-        {
-          "title": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261213_0003906725"
-        },
-        {
-          "title": "서울 평균 하락에 월세 부담까지, 교통망 확충은 어디로 향하나 (12월 1주 부동산)",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/4196_24_C10"
-        }
-      ]
-    },
-    {
-      "title": "동국제강(포항공장)",
-      "approx_traffic": "200+",
-      "published": "Sat, 12 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "포항 동국제강 공장 화재…1시간 만에 진화",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8736670"
-        },
-        {
-          "title": "동국제강 포항공장서 불…소방 당국 \"진화 중\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211069900053"
-        },
-        {
-          "title": "동국제강 포항제강소 CS공장 화재…생산 중단 결정",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/industry/general-industry/6384349"
-        }
-      ]
-    },
-    {
-      "title": "상장지수 펀드",
+      "title": "klasemen crystal palace vs manchester united f.c.",
       "approx_traffic": "100+",
-      "published": "Sat, 12 Dec 2026 22:30:00 -0800",
-      "news": [
-        {
-          "title": "코스피 신규 ETF 4종, 15일 상장…AI 광통신·커버드콜·회사채 포함",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=851567"
-        },
-        {
-          "title": "[이주의 상장ETF] 코스피·커버드콜·회사채·AI광통신",
-          "source": "IT조선",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003203"
-        },
-        {
-          "title": "코스피부터 美 AI 광통신까지…ETF 4종 신규 상장",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261211000935"
-        }
-      ]
+      "published": "Sun, 13 Dec 2026 14:40:00 -0800",
+      "news": []
     },
     {
-      "title": "올림피아드",
-      "approx_traffic": "200+",
-      "published": "Sat, 12 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "올림피아드 '세계 1등'한 중학생…\"AI 쓰냐\" 물었더니",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211178500017"
-        },
-        {
-          "title": "'국제중등과학올림피아드' 한국대표단 전원 금메달",
-          "source": "YTN 사이언스",
-          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612111102179913"
-        },
-        {
-          "title": "올림피아드 ‘세계 1위’ 오른 13세 김주하… “AI보단 스스로 생각”",
-          "source": "천지일보",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3457080"
-        }
-      ]
-    },
-    {
-      "title": "송가인",
-      "approx_traffic": "100+",
-      "published": "Sat, 12 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "송가인 “배는 없어야 예쁘다”…공복 다이어트 효과는",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261212/135188512/1"
-        },
-        {
-          "title": "송가인, 생일 맞아 부모님께 직접 끓여드리는 미역국과 동치미 준비",
-          "source": "팸타임스 FAM Times",
-          "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=706389"
-        },
-        {
-          "title": "송가인, 촬영 후 녹초…지친 모습에 팬들 응원 물결",
-          "source": "전남일보|진일보",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091402"
-        }
-      ]
-    },
-    {
-      "title": "투수",
-      "approx_traffic": "2000+",
-      "published": "Sat, 12 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "SS급 강속구! '기프트' 한시현, 덕천고 히든카드 출격",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261213000080"
-        },
-        {
-          "title": "'기프트' 김우빈, 새로 영입한 아이들 배신에 리빌딩 실패…시청률 하락 5.8% [종합]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/13/2026121308327228730"
-        },
-        {
-          "title": "‘모짜르트 vs 살리에리’ 야구판, tvN ‘기프트’ 선발투수 누구?",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261213/135190344/1"
-        }
-      ]
-    },
-    {
-      "title": "스미싱",
+      "title": "버거킹",
       "approx_traffic": "500+",
-      "published": "Sat, 12 Dec 2026 21:40:00 -0800",
+      "published": "Sun, 13 Dec 2026 14:30:00 -0800",
       "news": [
         {
-          "title": "4천 원 결제하려다 270만 원 날벼락…금감원, ‘스미싱 사기’ 소비자경보",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8737313"
+          "title": "[해외 크리에이티브] 버거킹이 인공 색소 없는 메뉴를 알리는 법… 광고에서 색을 빼다",
+          "source": "매드타임스",
+          "url": "https://www.madtimes.co.kr/news/articleView.html?idxno=30033"
         },
         {
-          "title": "택배 배송비 4000원 냈는데 270만원 결제…금감원, 택배·범칙금 사칭 스미싱에 소비자경보",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/economy_general/2026/12/13/GR73NZFNQJA37L5SW6QU7K5GGA/"
-        },
+          "title": "버거킹, 인기 폭발 ‘스누피 모자’ 10만개 무료로 푼다 > 시애틀 뉴스/핫이슈",
+          "source": "SeattleN",
+          "url": "https://www.seattlen.com/hot/71766"
+        }
+      ]
+    },
+    {
+      "title": "초음속",
+      "approx_traffic": "500+",
+      "published": "Sun, 13 Dec 2026 14:30:00 -0800",
+      "news": [
         {
-          "title": "“택배 재배송비, 교통범칙금 결제창 함부로 열지 마세요”…스미싱 주의보",
+          "title": "콩코드 이후 민간 여객기 첫 ‘초음속’ 비행",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612131443001"
+          "url": "https://www.khan.co.kr/article/202612132026015"
+        },
+        {
+          "title": "투자자들이 봄바르디어(TSX:BBD.B)의 첫 비스타 제트기 인도에 어떻게 반응할 것인가",
+          "source": "Simply Wall St",
+          "url": "https://simplywall.st/ko/stocks/ca/capital-goods/tsx-bbd.b/bombardier-shares/news/2e558a346a1cc154"
+        },
+        {
+          "title": "日, 핵추진잠수함 논의 확산…\"가장 효과적인 선택인지 따져야\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2026/12/13/2026121115340223181"
         }
       ]
     },
     {
-      "title": "김범석",
-      "approx_traffic": "500+",
-      "published": "Sat, 12 Dec 2026 21:30:00 -0800",
+      "title": "교황",
+      "approx_traffic": "200+",
+      "published": "Sun, 13 Dec 2026 14:20:00 -0800",
       "news": [
         {
-          "title": "“김범석 지시라 하면 난리났다” 쿠팡 휘두른 은밀한 회의",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/article/25487006"
+          "title": "레오 14세, 새 추기경 7명 발표···한국인 추기경 임명 불발",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612132235001"
         },
         {
-          "title": "해커는 못 잡고 기업만 때리나…'과징금 만능주의'의 함정 [김현아의 IT세상읽기]",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01134886645678192&mediaCodeNo=257"
+          "title": "교황, 즉위 후 첫 추기경 임명…뉴욕 대주교 등 포함",
+          "source": "VOA 한국어 홈페이지",
+          "url": "https://www.voakorea.com/a/8234505.html"
         },
         {
-          "title": "보안도 '체급' 싸움…중소 이커머스는 '속수무책' [쿠팡 정보유출 일 년] ②",
-          "source": "MTN 머니투데이방송",
-          "url": "https://news.mtn.co.kr/video/2026121116151968900"
+          "title": "교황, 즉위 후 첫 추기경 7명 임명…한국인은 제외",
+          "source": "톱뉴스",
+          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=100566"
         }
       ]
     },
     {
-      "title": "테슬라",
-      "approx_traffic": "1000+",
-      "published": "Sat, 12 Dec 2026 21:30:00 -0800",
+      "title": "모두의 ai",
+      "approx_traffic": "200+",
+      "published": "Sun, 13 Dec 2026 14:20:00 -0800",
       "news": [
         {
-          "title": "국토장관 “테슬라 중국산 FSD 허용?…핵심자료 요구해도 안준다”",
+          "title": "\"내가 놓친 복지 있어?\"… 질문만 하면 지원금 신청 뚝딱",
           "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12232786"
+          "url": "https://www.mk.co.kr/news/it/12233048"
         },
         {
-          "title": "테슬라 FSD 유럽 시장 확대 분수령…자율주행 소프트웨어 공동 승인 여부 촉각",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=851328"
+          "title": "세계 AI 석학도 지지한 '모두의 AI'…성공 열쇠는",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261210092031"
+        }
+      ]
+    },
+    {
+      "title": "베르더 대 레버쿠젠",
+      "approx_traffic": "100+",
+      "published": "Sun, 13 Dec 2026 14:20:00 -0800",
+      "news": [
+        {
+          "title": "베르더 브레멘 vs 바이어 레버쿠젠 예측: 선두 자리를 노릴 기회",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-werder-bremen-vs-bayer-leverkusen-co-hoi-bam-duoi-ngoi-dau"
         },
         {
-          "title": "[쇼츠] 시속 116km 야간 고속도로서 사슴 출몰… 테슬라 FSD, 즉각 감속·회피",
-          "source": "천지일보",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3456734"
+          "title": "베르더 브레멘 대 레버쿠젠 경기 결과 (0-3): 선발 라인업·순위·통계 – 분데스리가 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/match/54494467"
+        },
+        {
+          "title": "다니엘 티우네: 19시 30분 킥오프는 팬 친화적이지 않지만, 경기는 흥미진진할 것",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100086213"
+        }
+      ]
+    },
+    {
+      "title": "thứ hạng của crystal palace gặp man utd",
+      "approx_traffic": "500+",
+      "published": "Sun, 13 Dec 2026 14:10:00 -0800",
+      "news": [
+        {
+          "title": "Kết quả bóng đá Crystal Palace - MU: Kết cục bẽ bàng (Ngoại hạng Anh)",
+          "source": "Tin tức 24h",
+          "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-crystal-palace-mu-ket-cuc-be-bang-ngoai-hang-anh-c48a1818921.html"
+        },
+        {
+          "title": "Man Utd thua đội bét bảng Ngoại hạng Anh",
+          "source": "VnExpress",
+          "url": "https://vnexpress.net/man-utd-thua-doi-bet-bang-ngoai-hang-anh-5155716.html"
+        },
+        {
+          "title": "Trước áp lực sa thải, Pochettino vẫn muốn INEOS mua cả đội hình mới",
+          "source": "Tạp chí Bóng đá",
+          "url": "https://bongdaplus.vn/ngoai-hang-anh/pochettino-muon-mu-mua-ca-doi-hinh-moi-5317482612.html"
+        }
+      ]
+    },
+    {
+      "title": "약",
+      "approx_traffic": "500+",
+      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
+      "news": [
+        {
+          "title": "먹는 임신중지약 비급여 땐 최대 100만원…영국·프랑스는 무료",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212042900530"
+        },
+        {
+          "title": "“먹는 임신중지약, 건보 없으면 최대 100만원”…수술비 수준",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/13/VOKWA57QBVDWPJCHHIAHFRCIBY/"
+        },
+        {
+          "title": "[사설] 임신중지약 건강보험 적용해 접근성 높여야",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/opinion/editorial/1291813.html"
+        }
+      ]
+    },
+    {
+      "title": "미국 대 자메이카",
+      "approx_traffic": "200+",
+      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
+      "news": [
+        {
+          "title": "미국 vs 자메이카 생중계: 선발 라인업",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/truc-tieptruc-tiep-my-vs-jamaica-doi-hinh-xuat-phat"
+        },
+        {
+          "title": "미국과 자메이카의 맞대결…3골 기록한 줄리안 홀 출격",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1163026"
+        },
+        {
+          "title": "미국, 자메이카 4-0 완파…캐번 설리번 2골·줄리언 홀 1골 1도움",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1163506"
+        }
+      ]
+    },
+    {
+      "title": "포르투 대 이스트렐라 아마도라",
+      "approx_traffic": "200+",
+      "published": "Sun, 13 Dec 2026 13:50:00 -0800",
+      "news": [
+        {
+          "title": "Estrela without four players for the FC Porto clash",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/estrela-without-four-players-for-the-fc-porto-clash-ec6213"
+        },
+        {
+          "title": "Porto 3-2 Estrela da Amadora - Dragons Leave it Late in Liga Portugal",
+          "source": "portugoal.net",
+          "url": "https://portugoal.net/club-news/6374-porto-3-2-estrela-da-amadora-report-highlights"
+        },
+        {
+          "title": "Froholdt Scores Twice as Porto Defeat Estrela 3-2",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/froholdt-brace-porto-estrela"
         }
       ]
     }
