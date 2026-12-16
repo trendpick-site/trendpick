@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-16T05:13:09+00:00",
+  "fetched_at": "2026-12-16T16:00:05+00:00",
   "items": [
     {
-      "title": "아시아나항공",
-      "approx_traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
+      "title": "양현종",
+      "approx_traffic": "100+",
+      "published": "Wed, 16 Dec 2026 06:50:00 -0800",
       "news": [
         {
-          "title": "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305"
+          "title": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12234487"
         },
         {
-          "title": "'통합 출범 D-1' 대한항공, 국토부 운항증명 승인",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449900"
+          "title": "'라디오스타' 오늘(16일) 야구 특집⋯류현진ㆍ윤석민ㆍ황재균ㆍ양현종 출연",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2661844"
         },
         {
-          "title": "델타항공, 통합 대한항공 출범 축하 메시지… “태평양 횡단 파트너십 강화”",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261216500196"
+          "title": "결혼 11년 차 양현종, 아내 정라헬 향한 사랑꾼 면모",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784231"
         }
       ]
     },
     {
-      "title": "대한민국의 합동참모의장",
-      "approx_traffic": "100+",
-      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "은마아파트",
+      "title": "대학",
       "approx_traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261216024100004"
+          "title": "대학생 구독료 부담 없이 생성형 AI 이용··· ‘대학생 AI 공동구독 지원사업’ 추진 : 네이버 블로그",
+          "source": "Naver Blog",
+          "url": "https://blog.naver.com/PostView.naver?blogId=mcst_pr&logNo=224517255192&redirect=Dlog"
         },
         {
-          "title": "은마 이주기간 10개월로…강남구, '이주 쏠림' 막는다",
-          "source": "아시아경제",
-          "url": "https://view.asiae.co.kr/article/2026121612403683254"
+          "title": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852231"
         },
         {
-          "title": "강남구 \"은마 이주, 내년 5월부터 10개월간…기존대비 2배로\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/estate/2026/12/16/2026121608490497781"
+          "title": "동국대 WISE캠퍼스 교양서 전공까지 'AI 활용 전공학습' 수기 공모전",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/daegu-gyeongbuk/6387186"
         }
       ]
     },
     {
-      "title": "버스",
-      "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
-      "news": [
-        {
-          "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000810_37004.html"
-        },
-        {
-          "title": "경찰, 영등포 ‘8중 추돌사고’ 버스기사 입건",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/16/KBNKL33YDVDJZJY5C52QDOLIRI/"
-        },
-        {
-          "title": "[단독] 차량 블랙박스에 잡힌 영등포 사고 순간...영상 입수",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612161020053863_005.html"
-        }
-      ]
-    },
-    {
-      "title": "김민수",
-      "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
-      "news": [
-        {
-          "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G"
-        },
-        {
-          "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261215_0003909906"
-        },
-        {
-          "title": "'1골 1도움' 원맨쇼로 우승컵‥라커 룸에서도 \"김민수!\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000513_37004.html"
-        }
-      ]
-    },
-    {
-      "title": "ces",
-      "approx_traffic": "200+",
-      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
-      "news": [
-        {
-          "title": "ASUS Promises \"Next-Generation Graphics Cards\" for CES 2027",
-          "source": "TechPowerUp",
-          "url": "https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027"
-        },
-        {
-          "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
-          "source": "ASUS Pressroom",
-          "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
-        },
-        {
-          "title": "[ENG] ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027",
-          "source": "Mynewsdesk",
-          "url": "https://www.mynewsdesk.com/de/asus-dach/pressreleases/eng-asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-3488113"
-        }
-      ]
-    },
-    {
-      "title": "버드",
+      "title": "진중권",
       "approx_traffic": "100+",
-      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
+      "published": "Wed, 16 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "네이버 API로 '일사천리'·PC 버전은 언제?…AI 에이전트 '버드' 써보니",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/tech/2026/12/16/2026121610211537043"
+          "title": "진중권 “李정권은 진보 아니고 양아치들”",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11639028"
         },
         {
-          "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218501"
+          "title": "‘대북송금 수사’ 박상용, 대통령 명의 면직 통지서 받아 “끝까지 싸울 것”",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60796"
         },
         {
-          "title": "메타 AI 비서 '뮤즈', 카카오페이로 결제한다",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261216_0003910488"
+          "title": "박상용, 면직 당일 조작기소특검법 헌법소원…\"평등권 위반\"(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216168851004"
         }
       ]
     },
     {
-      "title": "투수",
-      "approx_traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 19:20:00 -0800",
+      "title": "비야디",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "'페덱 떠난' 삼성, 日 경험 160km 괴물 외인이 온다…전격 한국行 \"계약 임박, 메디컬 테스트만 남았다\"",
+          "title": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215146700009"
+        },
+        {
+          "title": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/economy/2401438.htm"
+        },
+        {
+          "title": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261215000694"
+        }
+      ]
+    },
+    {
+      "title": "정유미",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
           "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/15/GY2DGOJXMJTDOZTFGU3WEMBRHE/"
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/"
         },
         {
-          "title": "'최고 164㎞' 보스턴 특급 유망주, 한국 KBO 온다! \"메디컬 위해 이동 중, KBO 계약 마무리 전망\"",
+          "title": "\"강타와 결혼해?\" 정유미 왼손 약지에 반지가…소속사 \"예전부터 착용\"",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/16/2026121517313079289"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/16/2026121620242566837"
         },
         {
-          "title": "'160㎞' 투수 마타, 한국서 뛰나…\"KBO 구단과 계약할 듯\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261216_0003910688"
-        }
-      ]
-    },
-    {
-      "title": "삼전닉스",
-      "approx_traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 19:20:00 -0800",
-      "news": [
-        {
-          "title": "500대 기업 올해 3분기까지 법인세 71조 납부…삼전닉스가 41조",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215153600003"
-        },
-        {
-          "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw"
-        },
-        {
-          "title": "대기업 법인세 3분기까지 71조원…삼전닉스가 58% 차지",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612160734001"
-        }
-      ]
-    },
-    {
-      "title": "종합운동장",
-      "approx_traffic": "200+",
-      "published": "Tue, 15 Dec 2026 19:20:00 -0800",
-      "news": [
-        {
-          "title": "따뜻한동행·YG엔터, 고양종합운동장·구름아래소극장 장애인 관람 시설 개선",
+          "title": "‘7년째 장기 연애’ 정유미-강타, 또 결혼설 불거져",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261215/135205738/1"
+          "url": "https://www.donga.com/news/Culture/article/all/20261216/135214009/2"
+        }
+      ]
+    },
+    {
+      "title": "이재명",
+      "approx_traffic": "500+",
+      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001097_37004.html"
         },
         {
-          "title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
-          "source": "서울신문",
-          "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028"
+          "title": "[양상훈 칼럼] 尹과 점점 같아지는 李",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/opinion/column/2026/12/16/KLM2BCIATZA53FTJNF265UNXYQ/"
         },
         {
-          "title": "공연 즐길 권리, 객석에서 시작된다...따뜻한동행·YG, 장애인 관람 환경 개선",
-          "source": "뉴스컬처",
-          "url": "https://www.nc.press/news/articleView.html?idxno=633413"
+          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612161755001"
+        }
+      ]
+    },
+    {
+      "title": "압구정 현대 3 차 아파트",
+      "approx_traffic": "2000+",
+      "published": "Wed, 16 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "[장혜원의 부동산현장] 압구정 38억·아리팍 48억…강남 부촌 덮친 ‘급급매’",
+          "source": "에너지경제신문",
+          "url": "https://m.ekn.kr/view.php?key=20261215020163445"
+        },
+        {
+          "title": "60억 하던 아파트가 40억…마음 상한 집주인들 급기야 [현장+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121141226"
+        },
+        {
+          "title": "63억 찍었던 반포 '아리팍'이 45억…세금 부담에 호가 뚝",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261214_0003908438"
+        }
+      ]
+    },
+    {
+      "title": "서유정",
+      "approx_traffic": "500+",
+      "published": "Wed, 16 Dec 2026 04:50:00 -0800",
+      "news": [
+        {
+          "title": "‘50세 싱글맘’ 서유정 눈물 “홀로 육아…힘들다 버겁다”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261216/135209982/1"
+        },
+        {
+          "title": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069"
+        },
+        {
+          "title": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/MIYDMMBTGVSTMODEHA2DSMJXMY/"
+        }
+      ]
+    },
+    {
+      "title": "배두나",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:50:00 -0800",
+      "news": [
+        {
+          "title": "배두나 \"한물 갔으니 시집이나 가라\" 막말에 충격... \"내 안목 의심해\"(유퀴즈)",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/"
+        },
+        {
+          "title": "“배우로 한물 갔으니 시집이나 가라” 배두나, 할리우드 진출 전 상처 고백",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12236090"
+        },
+        {
+          "title": "배두나, “한물갔으니 결혼이나 해라” 상처 고백",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784172"
+        }
+      ]
+    },
+    {
+      "title": "너구리",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "너구리 중성화시키고 유해동물 지정 건의?",
+          "source": "기후에너지데이터뱅크",
+          "url": "https://edata.ekn.kr/article/view/ekn202612090013"
+        },
+        {
+          "title": "‘너구리 비상’ 송도… 공원-아파트 곳곳 출몰",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261214/135199235/2"
+        },
+        {
+          "title": "양산 도심 너구리 출몰 잇따라…개선충 감염 주의",
+          "source": "양산신문",
+          "url": "https://www.yangsanilbo.com/news/articleView.html?idxno=129532"
         }
       ]
     }
