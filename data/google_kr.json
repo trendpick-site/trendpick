@@ -1,209 +1,209 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-15T11:24:04+00:00",
+  "fetched_at": "2026-12-16T05:13:09+00:00",
   "items": [
     {
-      "title": "울릉도",
-      "approx_traffic": "100+",
-      "published": "Tue, 15 Dec 2026 02:20:00 -0800",
+      "title": "아시아나항공",
+      "approx_traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
       "news": [
         {
-          "title": "울릉크루즈 대형여객선 정박 중 너울로 파손…대체여객선 투입",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215176300053"
+          "title": "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740305"
         },
         {
-          "title": "울릉도 뱃길 끊기면서 주민 9000여 명 전면 고립 위기",
-          "source": "경북매일",
-          "url": "https://www.kbmaeil.com/article/20261215500395"
+          "title": "'통합 출범 D-1' 대한항공, 국토부 운항증명 승인",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449900"
         },
         {
-          "title": "울릉~포항 여객선 2척 동시 운항 중단…대체선박 투입",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261215_0003910316"
+          "title": "델타항공, 통합 대한항공 출범 축하 메시지… “태평양 횡단 파트너십 강화”",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261216500196"
         }
       ]
     },
     {
-      "title": "sll",
-      "approx_traffic": "200+",
-      "published": "Tue, 15 Dec 2026 02:20:00 -0800",
+      "title": "대한민국의 합동참모의장",
+      "approx_traffic": "100+",
+      "published": "Tue, 15 Dec 2026 20:10:00 -0800",
       "news": []
     },
     {
-      "title": "한동훈 봉변",
+      "title": "은마아파트",
       "approx_traffic": "1000+",
-      "published": "Tue, 15 Dec 2026 02:10:00 -0800",
+      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
       "news": [
         {
-          "title": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/"
-        },
-        {
-          "title": "한동훈, 시민이 던진 물체에 봉변…70대 여성 조사중",
-          "source": "경인일보",
-          "url": "https://www.kyeongin.com/article/1776797"
-        },
-        {
-          "title": "한동훈, 영남대 ‘탄핵 규탄’ 집회 참석 중 핫팩 추정 물체 맞아",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261215/135206904/1"
-        }
-      ]
-    },
-    {
-      "title": "서울 sk 대 수원 kt",
-      "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 01:50:00 -0800",
-      "news": [
-        {
-          "title": "◇오늘의 경기(15일)",
+          "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261214171700007"
+          "url": "https://www.yna.co.kr/view/AKR20261216024100004"
         },
         {
-          "title": "[사진]김낙현, '넘어져도'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/sports/sports_photo/2026/12/15/HEYTSNBVHA4TCNLEGUZGCM3GGE/"
+          "title": "은마 이주기간 10개월로…강남구, '이주 쏠림' 막는다",
+          "source": "아시아경제",
+          "url": "https://view.asiae.co.kr/article/2026121612403683254"
         },
         {
-          "title": "'장기 부상 복귀' 김선형이 경계 1순위... 전희철 감독 \"오래 쉬었는데 컨디션 좋아 보여\" [잠실 현장]",
+          "title": "강남구 \"은마 이주, 내년 5월부터 10개월간…기존대비 2배로\"",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/15/2026121517200493371"
+          "url": "https://www.mt.co.kr/estate/2026/12/16/2026121608490497781"
         }
       ]
     },
     {
-      "title": "용인반도체클러스터",
+      "title": "버스",
       "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 01:50:00 -0800",
+      "published": "Tue, 15 Dec 2026 19:50:00 -0800",
       "news": [
         {
-          "title": "SK하이닉스 용인 반도체 현장서 1년 만에 또 정전",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12234670"
-        },
-        {
-          "title": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중”",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/topics/topics_social/2026/12/15/7G2T5MVVYZAYNO6ADCMH2AXBS4/"
-        },
-        {
-          "title": "용인 SK하이닉스 반도체클러스터 현장 정전…근로자 8명 구조",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215156300061"
-        }
-      ]
-    },
-    {
-      "title": "김동아",
-      "approx_traffic": "100+",
-      "published": "Tue, 15 Dec 2026 01:20:00 -0800",
-      "news": [
-        {
-          "title": "與, '조희대·한준호 정국' 돌파구 고심…당내 \"민심 살벌\" 우려(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215096151001"
-        },
-        {
-          "title": "대학가 시국선언에 \"복붙 막 퍼져\"…입단속 나선 민주당",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894483"
-        },
-        {
-          "title": "김민석 “曺탄핵, 내란 청산 최후 수단이자 시대적 책무”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261215/135204556/2"
-        }
-      ]
-    },
-    {
-      "title": "삼성 갤럭시 z 시리즈",
-      "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/it/12233770"
-        },
-        {
-          "title": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121501881"
-        },
-        {
-          "title": "“비싸도 너무 비싸” 10명 중 7명은 200만원 미만 원하는데…몸값 더 뛸 수도 있는 ‘접는 스마트폰’",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20126168"
-        }
-      ]
-    },
-    {
-      "title": "상여금",
-      "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 01:00:00 -0800",
-      "news": [
-        {
-          "title": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
-          "source": "참여와혁신",
-          "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009"
-        },
-        {
-          "title": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215076000002"
-        },
-        {
-          "title": "한은 10월 M2 집계…기타금융기관 증가 폭, 한 달 새 13조 2,000억원 확대",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=851987"
-        }
-      ]
-    },
-    {
-      "title": "천무 다연장로켓",
-      "approx_traffic": "500+",
-      "published": "Tue, 15 Dec 2026 00:30:00 -0800",
-      "news": [
-        {
-          "title": "韓 FA-50 18대 산 말레이…이번엔 천무·K2까지 눈여겨본 이유 [밀리터리+]",
-          "source": "나우뉴스",
-          "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261214601015"
-        },
-        {
-          "title": "방산진흥회, 경남중기청과 말레이 바이어 초청 방산 수출상담회",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/press/press-release/6385535"
-        },
-        {
-          "title": "방진회, 말레이시아 방산협회와 공급망·현지화 협력 추진",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11638614"
-        }
-      ]
-    },
-    {
-      "title": "한덕수",
-      "approx_traffic": "2000+",
-      "published": "Tue, 15 Dec 2026 00:20:00 -0800",
-      "news": [
-        {
-          "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612151715001"
-        },
-        {
-          "title": "특검, 한덕수 파기환송심에 尹 \"유신 당시 美 지지 필요\" 진술 증거 신청",
+          "title": "\"버스가 날아갔다니까!\" 초토화‥'돌진' 또 중국산 전기버스",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/10000658_36918.html"
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000810_37004.html"
         },
         {
-          "title": "한덕수 파기환송 범위 두고 공방…\"계엄 전후 모두 심리\"",
+          "title": "경찰, 영등포 ‘8중 추돌사고’ 버스기사 입건",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/topics/topics_social/2026/12/16/KBNKL33YDVDJZJY5C52QDOLIRI/"
+        },
+        {
+          "title": "[단독] 차량 블랙박스에 잡힌 영등포 사고 순간...영상 입수",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0103_202612161020053863_005.html"
+        }
+      ]
+    },
+    {
+      "title": "김민수",
+      "approx_traffic": "500+",
+      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "’물오른’ 김민수·엄지성·오현규…대표팀 경쟁 후끈",
           "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215180219xMj"
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185942u0G"
+        },
+        {
+          "title": "김민수의 레인저스, 관중석 홍염 사용·종교 차별 응원 '징계 가능성'",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261215_0003909906"
+        },
+        {
+          "title": "'1골 1도움' 원맨쇼로 우승컵‥라커 룸에서도 \"김민수!\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000513_37004.html"
+        }
+      ]
+    },
+    {
+      "title": "ces",
+      "approx_traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "ASUS Promises \"Next-Generation Graphics Cards\" for CES 2027",
+          "source": "TechPowerUp",
+          "url": "https://www.techpowerup.com/355806/asus-promises-next-generation-graphics-cards-for-ces-2027"
+        },
+        {
+          "title": "ASUS Republic of Gamers Announces Explore the ROG Lab Virtual Launch Event for CES 2027",
+          "source": "ASUS Pressroom",
+          "url": "https://press.asus.com/news/press-releases/rog-explore-the-rog-lab-virtual-launch-event-ces-2027/"
+        },
+        {
+          "title": "[ENG] ASUS to Showcase Its Vision for an Agentic AI Future at CES 2027",
+          "source": "Mynewsdesk",
+          "url": "https://www.mynewsdesk.com/de/asus-dach/pressreleases/eng-asus-to-showcase-its-vision-for-an-agentic-ai-future-at-ces-2027-3488113"
+        }
+      ]
+    },
+    {
+      "title": "버드",
+      "approx_traffic": "100+",
+      "published": "Tue, 15 Dec 2026 19:30:00 -0800",
+      "news": [
+        {
+          "title": "네이버 API로 '일사천리'·PC 버전은 언제?…AI 에이전트 '버드' 써보니",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/tech/2026/12/16/2026121610211537043"
+        },
+        {
+          "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
+          "source": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218501"
+        },
+        {
+          "title": "메타 AI 비서 '뮤즈', 카카오페이로 결제한다",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261216_0003910488"
+        }
+      ]
+    },
+    {
+      "title": "투수",
+      "approx_traffic": "2000+",
+      "published": "Tue, 15 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "'페덱 떠난' 삼성, 日 경험 160km 괴물 외인이 온다…전격 한국行 \"계약 임박, 메디컬 테스트만 남았다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/15/GY2DGOJXMJTDOZTFGU3WEMBRHE/"
+        },
+        {
+          "title": "'최고 164㎞' 보스턴 특급 유망주, 한국 KBO 온다! \"메디컬 위해 이동 중, KBO 계약 마무리 전망\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/16/2026121517313079289"
+        },
+        {
+          "title": "'160㎞' 투수 마타, 한국서 뛰나…\"KBO 구단과 계약할 듯\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261216_0003910688"
+        }
+      ]
+    },
+    {
+      "title": "삼전닉스",
+      "approx_traffic": "1000+",
+      "published": "Tue, 15 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "500대 기업 올해 3분기까지 법인세 71조 납부…삼전닉스가 41조",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215153600003"
+        },
+        {
+          "title": "반도체 호황에 법인세도 ’껑충’…삼성·SK하이닉스가 절반↑",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261216080054Fvw"
+        },
+        {
+          "title": "대기업 법인세 3분기까지 71조원…삼전닉스가 58% 차지",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612160734001"
+        }
+      ]
+    },
+    {
+      "title": "종합운동장",
+      "approx_traffic": "200+",
+      "published": "Tue, 15 Dec 2026 19:20:00 -0800",
+      "news": [
+        {
+          "title": "따뜻한동행·YG엔터, 고양종합운동장·구름아래소극장 장애인 관람 시설 개선",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261215/135205738/1"
+        },
+        {
+          "title": "따뜻한동행·YG엔터테인먼트, 장애인 공연 관람 위한 배리어프리 환경 구축",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216500028"
+        },
+        {
+          "title": "공연 즐길 권리, 객석에서 시작된다...따뜻한동행·YG, 장애인 관람 환경 개선",
+          "source": "뉴스컬처",
+          "url": "https://www.nc.press/news/articleView.html?idxno=633413"
         }
       ]
     }
