@@ -1,209 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-16T23:01:32+00:00",
+  "fetched_at": "2026-12-17T03:13:25+00:00",
   "items": [
     {
-      "title": "weather",
-      "approx_traffic": "2000+",
-      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
+      "title": "보스턴다이내믹스",
+      "approx_traffic": "100+",
+      "published": "Wed, 16 Dec 2026 18:10:00 -0800",
       "news": [
         {
-          "title": "AccuWeather Alert for more snow moving into Chicago area overnight",
-          "source": "ABC7 Chicago",
-          "url": "https://abc7chicago.com/videoClip/20169700/"
+          "title": "아틀라스, 부품 작업 98% 해냈지만…20분에 한 번은 ‘사람 도움’",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612170859001"
         },
         {
-          "title": "Chicagoans to shiver through the coldest morning in 9 months",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/weather-news/articles/tonight-chilliest-temps-nine-months-015306352.html"
-        },
-        {
-          "title": "MORNING BUZZ:Chicago Zoo shares photos of zebras and lions playing in first snow of season",
-          "source": "WCIV",
-          "url": "https://abcnews4.com/news/local/morning-buzzchicago-zoo-shares-photos-of-zebras-and-lions-playing-in-first-snow-of-season"
-        }
-      ]
-    },
-    {
-      "title": "변호사",
-      "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 13:50:00 -0800",
-      "news": [
-        {
-          "title": "변호사 없이 AI로 소송 준비…대형 보험사 상대 1심 승소",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215171600065"
-        },
-        {
-          "title": "[이슈 톡톡] 변호사 없이 챗GPT로 소송‥보험사 상대 1심 승소",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001197_37012.html"
-        },
-        {
-          "title": "'큰 가슴 아파 수술했는데'…챗GPT 믿은 남편, 결과는 '깜짝'",
+          "title": "'이 정도면 사람 아니야?'…현대차 로봇의 놀라운 진화 [영상]",
           "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121633747"
+          "url": "https://www.hankyung.com/article/202612175424g"
+        },
+        {
+          "title": "부품 실수로 바닥에 쿵…로봇 '아틀라스', 돌발 상황 이렇게 수습",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/industry/2026/12/17/2026121708450395276"
         }
       ]
     },
     {
-      "title": "arosa vs atlético",
+      "title": "안랩",
+      "approx_traffic": "100+",
+      "published": "Wed, 16 Dec 2026 18:00:00 -0800",
+      "news": [
+        {
+          "title": "'안철수 재산 어마어마하네'…1년 새 4200억 늘었다는데 [종목+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121754466"
+        },
+        {
+          "title": "안랩, 보안 수요 확대 기대에 13%대 급등",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912719"
+        },
+        {
+          "title": "안철수 자산 1년 새 4000억 불어났다…비결은 바로 ‘안랩’",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638960"
+        }
+      ]
+    },
+    {
+      "title": "대동",
+      "approx_traffic": "500+",
+      "published": "Wed, 16 Dec 2026 17:50:00 -0800",
+      "news": [
+        {
+          "title": "대동, 조성우·유용규도 떠난다…부사장단 5명 전원 퇴진",
+          "source": "딜사이트",
+          "url": "https://dealsite.co.kr/articles/174810"
+        },
+        {
+          "title": "잘나가던 '농슬라' 대동은 어쩌다…TYM·두산밥캣과 달랐던 이유",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449601"
+        },
+        {
+          "title": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215181600030"
+        }
+      ]
+    },
+    {
+      "title": "패스 오브 엑자일 2",
       "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 13:40:00 -0800",
+      "published": "Wed, 16 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "Directo: Arosa 0-4 Atlético de Madrid",
-          "source": "Página oficial del Atlético de Madrid",
-          "url": "https://www.atleticodemadrid.com/directos/arosa-atletico-de-madrid-15-12-2026-21-00"
+          "title": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시",
+          "source": "NVIDIA",
+          "url": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/"
         },
         {
-          "title": "Simeone alinea un once con rotaciones condicionado por las bajas",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/"
+          "title": "‘패스 오브 엑자일2’, 무료 전환 후 스팀 동접 68만명…자체 최고치 경신",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261214083042"
         },
         {
-          "title": "Tensión y problemas de acceso en A Lomba por sobreaforo",
-          "source": "Diario AS",
-          "url": "https://as.com/futbol/copa_del_rey/problemas-de-acceso-en-a-lomba-por-sobreaforo-f202612-n/"
+          "title": "카카오게임즈, 정식 출시한 ‘패스 오브 엑자일 2’ 동시 접속자 100만 명 육박",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=357443"
         }
       ]
     },
     {
-      "title": "al-fayha vs al-nassr standings",
-      "approx_traffic": "500+",
-      "published": "Wed, 16 Dec 2026 13:40:00 -0800",
+      "title": "공공기관 지방이전",
+      "approx_traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "Cristiano Ronaldo scores twice to reach 991 career goals but has a record ‘stolen’",
-          "source": "Mundo Deportivo",
-          "url": "https://www.mundodeportivo.com/en/20261216/1004263935/cristiano-ronaldo-scores-twice-to-reach-991-career-goals-but-has-record-stolen.html"
+          "title": "정부, 23일 2차 공공기관 지방 이전 계획 발표",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/estate/2026/12/16/2026121618431180934"
         },
         {
-          "title": "🚨 991 goals: CR7 needs fewer than 10 more to reach 1,000",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/991-goals-cr7-needs-fewer-than-10-more-to-reach-1000-43973271"
+          "title": "홍지선 국토장관, 공공기관 이전 명단 확산에 “수사 의뢰 검토”",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02630566645679504"
         },
         {
-          "title": "Video: Al-Fayha star hails \"brother\" Cristiano as \"the greatest in history\" after unforgettable night",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-za/news/video-al-fayha-star-hails-brother-cristiano-as-the-greatest-in-history-after-unforgettable-night/blt1c46d26581fa0634"
+          "title": "정부, 23일 ‘지방 이전’ 공공기관 발표...한은-금감원 등 포함 여부 주목",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/LOAO2SX4JJALBPW3LAB4LNWL5A/"
         }
       ]
     },
     {
-      "title": "คริสตัลพาเลซ พบ ซันเดอร์แลนด์",
-      "approx_traffic": "100+",
-      "published": "Wed, 16 Dec 2026 13:30:00 -0800",
-      "news": [
-        {
-          "title": "ดูบอลสด วิเคราะห์บอลคาราบาว คัพ คริสตัล พาเลซ พบ ซันเดอร์แลนด์ 16 ธ.ค.26",
-          "source": "pptvhd36",
-          "url": "https://www.pptvhd36.com/sport/news/288773"
-        },
-        {
-          "title": "วิเคราะห์บอล คริสตัล พาเลซ พบ ซันเดอร์แลนด์ 16 ธ.ค. 69 อีเกิลส์วัดแมวดำแย่งตั๋วตัดเชือก",
-          "source": "Siamsport",
-          "url": "https://www.siamsport.co.th/football-international/league-cup/113366/"
-        },
-        {
-          "title": "รายชื่อผู้เล่น คริสตัล พาเลซ พบ ซันเดอร์แลนด์: 11 ตัวจริง แผนการเล่น & นักเตะบาดเจ็บ",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/lineups/54639051"
-        }
-      ]
-    },
-    {
-      "title": "트레킹",
-      "approx_traffic": "100+",
-      "published": "Wed, 16 Dec 2026 13:20:00 -0800",
-      "news": [
-        {
-          "title": "[사색의향기] 송년 트레킹",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612161333186609e250e8e188_1"
-        },
-        {
-          "title": "와이너리부터 F1 크루즈까지…여기어때, 내년 테마 크루즈 선공개",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261216000032"
-        },
-        {
-          "title": "여기어때, 2027~2028년 테마 크루즈 상품 라인업 공개",
-          "source": "로이슈",
-          "url": "https://www.lawissue.co.kr/view.php?ud=202612161123317375204ead0791_12"
-        }
-      ]
-    },
-    {
-      "title": "tving",
-      "approx_traffic": "100+",
-      "published": "Wed, 16 Dec 2026 13:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "산트 안드레우 대 발렌시아",
-      "approx_traffic": "500+",
-      "published": "Wed, 16 Dec 2026 13:00:00 -0800",
-      "news": [
-        {
-          "title": "Sant Andreu vs Valencia: Copa del Rey stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ckvg2l8p1q88t"
-        },
-        {
-          "title": "Sant Andreu vs Valencia – prediction, preview & betting tips – 16/12/2026",
-          "source": "Football Whispers",
-          "url": "https://footballwhispers.com/blog/sant-andreu-vs-valencia-prediction-16-12-2026/"
-        },
-        {
-          "title": "Aguirre: “We’re on the right path, but need to keep growing”",
-          "source": "Valencia CF",
-          "url": "https://www.valenciacf.com/aguirre-we-are-on-the-right-path-but-need-to-keep-growing"
-        }
-      ]
-    },
-    {
-      "title": "맨체스터 유나이티드 fc",
+      "title": "펄어비스",
       "approx_traffic": "200+",
-      "published": "Wed, 16 Dec 2026 13:00:00 -0800",
+      "published": "Wed, 16 Dec 2026 17:50:00 -0800",
       "news": [
         {
-          "title": "맨유·첼시가 탐내고 리버풀은 ‘1,016억 원’ 바이백 카드까지… 레버쿠젠, 콴사 영입 문의 전부 거절",
-          "source": "베스트일레븐",
-          "url": "https://www.besteleven.com/news/articleView.html?idxno=314943"
+          "title": "[특징주] 차기작 업데이트 영상 공개한 펄어비스, 장초반 11% 하락",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217047400008"
         },
         {
-          "title": "수비 호러쇼+유리몸 전락...더 리흐트, 결국 맨유 떠날 듯! \"대체자 확보 시 무조건 방출! 이적료로 500억 요구\"",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700722"
+          "title": "펄어비스, ‘도깨비’ 개발 현황 공개…2028년 출시 목표",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/17/WGPFMTVVVRFPDKZ7YR4SFEJ3OI/"
         },
         {
-          "title": "맨유, 수비 강화 위해 전 리버풀 선수 영입 추진.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/mu-nham-mua-cuu-cau-thu-liverpool-de-va-hang-thu"
+          "title": "'도깨비' 플레이영상 프레임 단위 분석! 이보다 더 한국적일 순 없다",
+          "source": "디스이즈게임",
+          "url": "https://www.thisisgame.com/articles/434425"
         }
       ]
     },
     {
-      "title": "liverpool vs bournemouth",
-      "approx_traffic": "500+",
-      "published": "Wed, 16 Dec 2026 12:50:00 -0800",
+      "title": "텍사스",
+      "approx_traffic": "100+",
+      "published": "Wed, 16 Dec 2026 17:40:00 -0800",
       "news": [
         {
-          "title": "EFL Cup: Liverpool hit four past Bournemouth to reach semi-finals, while Palace win",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cmj4r5ex5r2yt"
+          "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\"",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261217022111"
         },
         {
-          "title": "Liverpool vs Bournemouth: Lineups, Prediction & Odds",
-          "source": "WhoScored.com",
-          "url": "https://www.whoscored.com/articles/44uGZiS2RE2G8ZTXkd9Diw/show/cng111-20261216-liverpool-vs-bournemouth-prediction-1797422753"
+          "title": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217086000003?section=industry/electronics"
         },
         {
-          "title": "James McConnell: my 1st goal was a beautiful moment; the boss told us to show what we could do",
-          "source": "AllFootball",
-          "url": "https://www.allfootballapp.com/articles/6211981-james-mcconnell-my-1st-goal-beautiful"
+          "title": "삼성전자, 美에 181조원 베팅⋯테일러에 2나노 팹 3곳 더 짓는다",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261217500057"
+        }
+      ]
+    },
+    {
+      "title": "mbk 파트너스",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216106200008"
+        },
+        {
+          "title": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261217580156"
+        },
+        {
+          "title": "홈플러스 노조, 공소청에 김병주 회장 기소 의견 촉구…\"피해자 목소리 살펴야\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/industry/distribution/6389867"
+        }
+      ]
+    },
+    {
+      "title": "지방이전",
+      "approx_traffic": "200+",
+      "published": "Wed, 16 Dec 2026 17:30:00 -0800",
+      "news": [
+        {
+          "title": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/"
+        },
+        {
+          "title": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html"
+        },
+        {
+          "title": "한국은행에서 열린 지방 이전 반대 집회",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/PYH20261217041000013"
+        }
+      ]
+    },
+    {
+      "title": "손새은",
+      "approx_traffic": "1000+",
+      "published": "Wed, 16 Dec 2026 17:20:00 -0800",
+      "news": [
+        {
+          "title": "임찬규♥손새은, 5년 열애 끝 19일 결혼…손나은 제부 된다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12236432"
+        },
+        {
+          "title": "손나은이 시집 가는 줄..임찬규♥손새은 웨딩화보, 얼굴 똑같은 손자매",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MFRGGNTBMFTGMMLCGU4TKNTEHA/"
+        },
+        {
+          "title": "손나은, 부케 들고 미소… 동생 손새은 웨딩 화보 촬영 동행",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026121510200001772"
         }
       ]
     }
