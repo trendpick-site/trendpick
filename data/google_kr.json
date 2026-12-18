@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-18T00:34:27+00:00",
+  "fetched_at": "2026-12-18T05:54:49+00:00",
   "items": [
     {
-      "title": "노소영",
-      "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 15:30:00 -0800",
-      "news": [
-        {
-          "title": "'죽을 때까지 못 쓸 돈' 노소영 1조3800억 기부설, 사실은?",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60806"
-        },
-        {
-          "title": "\"죽을 때까지 못 쓸 돈, 1조3800억 기부 선언한 노소영 관장\"…사실은?",
-          "source": "매일신문",
-          "url": "https://www.imaeil.com/page/view/2026121718190423595"
-        },
-        {
-          "title": "\"복수는 이렇게 하는 것\" 찬사 쏟아진 노소영 '1조 3800억' 기부 글 진짜 진실은?",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612162010557105"
-        }
-      ]
-    },
-    {
-      "title": "자화전자",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:30:00 -0800",
-      "news": [
-        {
-          "title": "자화전자, '글로벌 휴머노이드 TOP 3' 동시 입성 '임박'…\"시각·구동에 로봇 핸드까지\"",
-          "source": "프라임경제",
-          "url": "https://m.newsprime.co.kr/section_view.html?no=759601&menu=1"
-        },
-        {
-          "title": "삼기, 휴머노이드 로봇 상체 프레임 6배 규모 추가 수주",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1218926"
-        },
-        {
-          "title": "자화전자, 로봇 부품 기대에 상한가 [종목 NOW]",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612171115299902"
-        }
-      ]
-    },
-    {
-      "title": "멧돼지",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 15:20:00 -0800",
-      "news": [
-        {
-          "title": "[어떻게 생각하십니까] ‘국립공원’ 금정산의 딜레마…산악마라톤 허용 어디까지",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261217.22006005449"
-        },
-        {
-          "title": "한라산은 달려도, 북한산은 못 달린다···전국 국립공원, 2곳 빼곤 산악 마라톤 금지",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612141537011"
-        },
-        {
-          "title": "'시민 안전' 명분으로 산악대회 10년 막은 국립공원공단 … 정작 멧돼지 위협엔 뒷짐",
-          "source": "뉴데일리 경제",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750138.html"
-        }
-      ]
-    },
-    {
-      "title": "마이크론 테크놀로지",
+      "title": "잠수함",
       "approx_traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
       "news": [
         {
-          "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+          "title": "이 대통령 \"한-페루 방산 협력, 조선 등 전략산업 전반으로 확대\"",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978249"
+        },
+        {
+          "title": "해군기지 방문한 한-페루 정상",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISI20261218_0002323885"
+        },
+        {
+          "title": "전세계서 대박 터져도 '꼴찌'…주가 추락한 K조선 '깜짝 전망' [종목+]",
           "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612187634i"
-        },
-        {
-          "title": "美 마이크론, AI 특수에 분기 영업이익 70조 ‘사상 최대’",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/tech_it/2026/12/18/I5XIUSIQBZH4HPO4QIXNEMYPOE/"
-        },
-        {
-          "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218016700009"
+          "url": "https://www.hankyung.com/article/2026121881786"
         }
       ]
     },
     {
-      "title": "규탄",
-      "approx_traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "title": "부채비율",
+      "approx_traffic": "100+",
+      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
       "news": [
         {
-          "title": "고려대 '조희대 탄핵 규탄' 결의‥\"과도한 국회 권한\"",
+          "title": "작년 정부 부채 1400조 원 돌파‥GDP 대비 53%",
           "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001454_37012.html"
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10001571_36932.html"
         },
         {
-          "title": "고대 학생총회 소식에 야권 “대한민국 가슴 뛰게했다”",
-          "source": "경인일보",
-          "url": "https://www.kyeongin.com/article/1777052"
+          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218058600011"
         },
         {
-          "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12333586"
+          "title": "나랏빚 1년 새 156조 불었다 … 역대 최대 증가폭, 부채비율 53.3% '사상 최고'",
+          "source": "뉴데일리 경제",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850088.html"
         }
       ]
     },
     {
-      "title": "김병주",
+      "title": "이규한",
       "approx_traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+      "published": "Thu, 17 Dec 2026 20:40:00 -0800",
       "news": [
         {
-          "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217188400004"
+          "title": "47세 이규한, 솔비 어머니와 첫 만남에 대뜸 \"책임지고 싶다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GNQWENLBGVRTONBUG5RDGZDGGQ/"
         },
         {
-          "title": "해 넘기는 MBK 제재…홈플러스 사태 악화가 영향 줄까",
+          "title": "솔비 “♥이규한, 돌아가신 父가 보내준 사람”..숨소리마저 비슷 (‘끼리끼리2’)",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261217142224756"
+        },
+        {
+          "title": "4월 결혼 솔비 \"이규한과 돌아가신 아빠와 너무 닮았다\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003913795"
-        },
-        {
-          "title": "공소청 사건심의위, MBK 김병주 기소 권고…피해자 측 \"신속한 처분을\"(종합)",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612172230251116"
+          "url": "https://www.newsis.com/view/NISX20261218_0003914209"
         }
       ]
     },
     {
-      "title": "가상자산",
+      "title": "중동신도시",
+      "approx_traffic": "200+",
+      "published": "Thu, 17 Dec 2026 20:30:00 -0800",
+      "news": [
+        {
+          "title": "[부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다",
+          "source": "비즈한국",
+          "url": "https://bizhankook.com/articles/bucheon-new-apartments-future.html"
+        },
+        {
+          "title": "[1기 신도시, 다시 뛴다 | 중동] 중동신도시 내년 초까지 6곳 특별구역 지정… 2만570세대 규모",
+          "source": "한국주택경제신문",
+          "url": "https://www.arunews.com/news/articleView.html?idxno=70893"
+        },
+        {
+          "title": "상동 한아름마을 통합재건축…예비사업시행자 지정 신청",
+          "source": "부천신문",
+          "url": "https://www.bucheonnews.net/news/articleView.html?idxno=50376"
+        }
+      ]
+    },
+    {
+      "title": "리노베이션",
+      "approx_traffic": "200+",
+      "published": "Thu, 17 Dec 2026 20:20:00 -0800",
+      "news": [
+        {
+          "title": "Columbus city leaders host hearing on courthouse renovations, workers demand accountability",
+          "source": "10TV",
+          "url": "https://www.10tv.com/article/news/local/columbus-city-council-host-hearing-courthouse-renovations/530-f8909281-9c45-4971-acbc-bdd4ffdff0ad"
+        },
+        {
+          "title": "Inside Franklin County's aging courthouse: $260M renovation receives pushback",
+          "source": "WSYX",
+          "url": "https://abc6onyourside.com/news/local/inside-franklin-countys-aging-courthouse-260m-renovation-receives-pushback-municipal-building-emergency-maintenance-domestic-relations-juvenile-court-columbus-city-council-tiara-ross-mayor-andrew-ginther"
+        },
+        {
+          "title": "Columbus facing pushback on courthouse plans",
+          "source": "NBC4 WCMH-TV",
+          "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-facing-pushback-on-courthouse-plans/"
+        }
+      ]
+    },
+    {
+      "title": "농협은행",
       "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 14:50:00 -0800",
+      "published": "Thu, 17 Dec 2026 20:20:00 -0800",
       "news": [
         {
-          "title": "북한 먹잇감…올해 가상화폐 도둑질 사상 최대 13조원",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218025400009"
+          "title": "농협은행, 취약계층 지원 성금 5000만 원 기탁",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20128348"
         },
         {
-          "title": "“올해 가상화폐 최대 13조원 도난…86%가 북한 소행”",
+          "title": "추운 겨울 이웃에게 전하는 따뜻한 마음… NH농협은행 대전본부 5000만원 기부",
+          "source": "충청시사신문",
+          "url": "https://www.csnnews.co.kr/news/articleView.html?idxno=35271"
+        },
+        {
+          "title": "[포토] NH농협은행 대전본부, 대전시에 취약계층 지원 성금 기탁",
+          "source": "충남일보",
+          "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=927741"
+        }
+      ]
+    },
+    {
+      "title": "이재명",
+      "approx_traffic": "500+",
+      "published": "Thu, 17 Dec 2026 20:10:00 -0800",
+      "news": [
+        {
+          "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/"
+        },
+        {
+          "title": "박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 포착해나갈 것”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612180834001"
+        },
+        {
+          "title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
           "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261218/135223460/1"
-        },
-        {
-          "title": "2026년 가상자산 탈취 100억 달러 '사상 최대'…북한 연계 세력이 86%",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852624"
+          "url": "https://www.donga.com/news/Politics/article/all/20261218/135224026/1"
         }
       ]
     },
     {
-      "title": "환희",
+      "title": "kbo",
       "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 14:50:00 -0800",
+      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
       "news": [
         {
-          "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
+          "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html"
         },
         {
-          "title": "환희母, 아들과 궁합 보다가 눈물 “같이 살면 안 돼” (살림남)",
+          "title": "MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/sports-en/2026/12/18/WJWJZOGZRRGJJKBDOFY5DAXMW4/"
+        },
+        {
+          "title": "Hilliard and Daniel re-sign with KT after career turnarounds in Korea",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/18/LGG5AFM62VENNDEOIK6FDYXRHQ/"
+        }
+      ]
+    },
+    {
+      "title": "인천광역시",
+      "approx_traffic": "100+",
+      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
+      "news": [
+        {
+          "title": "인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증",
+          "source": "뉴스타운",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726106"
+        },
+        {
+          "title": "인천시, 침수·보행안전·의료공백에 기술 입힌다…‘군·구 맞춤형 스마트서비스’ 확대",
           "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261217/135218838/1"
-        },
-        {
-          "title": "환희, 브라이언과 '열애설' 해명했는데…무속인 \"남녀 부부 궁합, 이혼도 못 해\"",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025564"
+          "url": "https://sports.donga.com/region/article/all/20261218/135224003/1"
         }
       ]
     },
     {
-      "title": "한화그룹",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 14:50:00 -0800",
-      "news": [
-        {
-          "title": "한화그룹, 10억원 지역화폐로 경남 '골목상권 살리기'",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003913038"
-        },
-        {
-          "title": "한화, 경남에 지역 화폐 10억 지원",
-          "source": "경남매일",
-          "url": "https://www.gnmaeil.com/news/articleView.html?idxno=601179"
-        },
-        {
-          "title": "한화그룹, 경남 취약계층에 지역화폐 10억 지원…골목상권도 활성화",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/local/busan-gyeongnam/6389754"
-        }
-      ]
-    },
-    {
-      "title": "임금",
+      "title": "차정원",
       "approx_traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 14:40:00 -0800",
+      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
       "news": [
         {
-          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217114800530"
+          "title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261218/135223653/1"
         },
         {
-          "title": "조선 숙련공엔 수당, IT 직원은 직접 승급 신청…임금체계 바꾸는 기업들",
-          "source": "아시아투데이",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007486"
+          "title": "[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1"
         },
         {
-          "title": "'연공' 대신 '직무·성과' 보상…임금체계 개선 6곳 우수기업",
+          "title": "[엔터, 지금 뉴시스]차정원 결혼 소감, 빠니보틀 프러포즈…핑크빛 연말",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261217_0003912503"
+          "url": "https://www.newsis.com/view/NISX20261218_0003914768"
         }
       ]
     }
