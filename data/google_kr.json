@@ -1,220 +1,183 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-18T05:54:49+00:00",
+  "fetched_at": "2026-12-18T12:35:06+00:00",
   "items": [
     {
-      "title": "잠수함",
-      "approx_traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "이 대통령 \"한-페루 방산 협력, 조선 등 전략산업 전반으로 확대\"",
-          "source": "대한민국 정책브리핑",
-          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978249"
-        },
-        {
-          "title": "해군기지 방문한 한-페루 정상",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261218_0002323885"
-        },
-        {
-          "title": "전세계서 대박 터져도 '꼴찌'…주가 추락한 K조선 '깜짝 전망' [종목+]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121881786"
-        }
-      ]
-    },
-    {
-      "title": "부채비율",
-      "approx_traffic": "100+",
-      "published": "Thu, 17 Dec 2026 20:50:00 -0800",
-      "news": [
-        {
-          "title": "작년 정부 부채 1400조 원 돌파‥GDP 대비 53%",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/10001571_36932.html"
-        },
-        {
-          "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218058600011"
-        },
-        {
-          "title": "나랏빚 1년 새 156조 불었다 … 역대 최대 증가폭, 부채비율 53.3% '사상 최고'",
-          "source": "뉴데일리 경제",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850088.html"
-        }
-      ]
-    },
-    {
-      "title": "이규한",
-      "approx_traffic": "1000+",
-      "published": "Thu, 17 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "47세 이규한, 솔비 어머니와 첫 만남에 대뜸 \"책임지고 싶다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GNQWENLBGVRTONBUG5RDGZDGGQ/"
-        },
-        {
-          "title": "솔비 “♥이규한, 돌아가신 父가 보내준 사람”..숨소리마저 비슷 (‘끼리끼리2’)",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261217142224756"
-        },
-        {
-          "title": "4월 결혼 솔비 \"이규한과 돌아가신 아빠와 너무 닮았다\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914209"
-        }
-      ]
-    },
-    {
-      "title": "중동신도시",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 20:30:00 -0800",
-      "news": [
-        {
-          "title": "[부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다",
-          "source": "비즈한국",
-          "url": "https://bizhankook.com/articles/bucheon-new-apartments-future.html"
-        },
-        {
-          "title": "[1기 신도시, 다시 뛴다 | 중동] 중동신도시 내년 초까지 6곳 특별구역 지정… 2만570세대 규모",
-          "source": "한국주택경제신문",
-          "url": "https://www.arunews.com/news/articleView.html?idxno=70893"
-        },
-        {
-          "title": "상동 한아름마을 통합재건축…예비사업시행자 지정 신청",
-          "source": "부천신문",
-          "url": "https://www.bucheonnews.net/news/articleView.html?idxno=50376"
-        }
-      ]
-    },
-    {
-      "title": "리노베이션",
-      "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 20:20:00 -0800",
-      "news": [
-        {
-          "title": "Columbus city leaders host hearing on courthouse renovations, workers demand accountability",
-          "source": "10TV",
-          "url": "https://www.10tv.com/article/news/local/columbus-city-council-host-hearing-courthouse-renovations/530-f8909281-9c45-4971-acbc-bdd4ffdff0ad"
-        },
-        {
-          "title": "Inside Franklin County's aging courthouse: $260M renovation receives pushback",
-          "source": "WSYX",
-          "url": "https://abc6onyourside.com/news/local/inside-franklin-countys-aging-courthouse-260m-renovation-receives-pushback-municipal-building-emergency-maintenance-domestic-relations-juvenile-court-columbus-city-council-tiara-ross-mayor-andrew-ginther"
-        },
-        {
-          "title": "Columbus facing pushback on courthouse plans",
-          "source": "NBC4 WCMH-TV",
-          "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-facing-pushback-on-courthouse-plans/"
-        }
-      ]
-    },
-    {
-      "title": "농협은행",
+      "title": "xsmb",
       "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 20:20:00 -0800",
+      "published": "Fri, 18 Dec 2026 03:30:00 -0800",
       "news": [
         {
-          "title": "농협은행, 취약계층 지원 성금 5000만 원 기탁",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20128348"
-        },
-        {
-          "title": "추운 겨울 이웃에게 전하는 따뜻한 마음… NH농협은행 대전본부 5000만원 기부",
-          "source": "충청시사신문",
-          "url": "https://www.csnnews.co.kr/news/articleView.html?idxno=35271"
-        },
-        {
-          "title": "[포토] NH농협은행 대전본부, 대전시에 취약계층 지원 성금 기탁",
-          "source": "충남일보",
-          "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=927741"
+          "title": "Kết quả xổ số miền Bắc hôm nay ngày 18/12/2026: XSMB thứ Sáu 18/12",
+          "source": "Báo VietNamNet",
+          "url": "https://vietnamnet.vn/ket-qua-xo-so-mien-bac-hom-nay-ngay-18-12-2026-2586375.html"
         }
       ]
     },
     {
-      "title": "이재명",
+      "title": "평창군",
       "approx_traffic": "500+",
-      "published": "Thu, 17 Dec 2026 20:10:00 -0800",
+      "published": "Fri, 18 Dec 2026 03:20:00 -0800",
       "news": [
         {
-          "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/"
-        },
-        {
-          "title": "박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 포착해나갈 것”",
+          "title": "폭설·강풍 고립 “못 움직여요” 8시간 만에 극적 구조···평창 선자령 등산객, 130ｍ 추락·신고 끝에",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612180834001"
+          "url": "https://www.khan.co.kr/article/202612181451001"
         },
         {
-          "title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261218/135224026/1"
+          "title": "대관령 선자령에서 어제 하루 등산객 20명 구조...극심한 추위 호소",
+          "source": "YTN 사이언스",
+          "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612181634470422"
+        },
+        {
+          "title": "폭설·강풍에 선자령 조난 속출…폭설 예보 주말 비상",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8742808"
         }
       ]
     },
     {
-      "title": "kbo",
+      "title": "김도현",
       "approx_traffic": "200+",
-      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
+      "published": "Fri, 18 Dec 2026 03:20:00 -0800",
       "news": [
         {
-          "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
-          "source": "MLB Trade Rumors",
-          "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html"
+          "title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612150800012247"
         },
         {
-          "title": "MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/english/sports-en/2026/12/18/WJWJZOGZRRGJJKBDOFY5DAXMW4/"
+          "title": "손우현, JTBC ‘신의 구슬’ 한담으로 완성한 색다른 변신!",
+          "source": "인천타임스",
+          "url": "https://incheontimes.co.kr/article/iTa8T4_f"
         },
         {
-          "title": "Hilliard and Daniel re-sign with KT after career turnarounds in Korea",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/18/LGG5AFM62VENNDEOIK6FDYXRHQ/"
+          "title": "[단독]황찬성, 윤계상 만난다…SBS '피라밋' 합류",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024533"
         }
       ]
     },
     {
-      "title": "인천광역시",
+      "title": "키키",
       "approx_traffic": "100+",
-      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
+      "published": "Fri, 18 Dec 2026 03:00:00 -0800",
       "news": [
         {
-          "title": "인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증",
-          "source": "뉴스타운",
-          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726106"
+          "title": "키키, '美 빌보드→英 NME' 글로벌 평단 호평 릴레이",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/music/2026/12/18/GBSDCODDGRSDMOBVHFTDIMLCGA/"
         },
         {
-          "title": "인천시, 침수·보행안전·의료공백에 기술 입힌다…‘군·구 맞춤형 스마트서비스’ 확대",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/region/article/all/20261218/135224003/1"
+          "title": "아이브, 앨범부터 월드투어까지…美 연말 결산 휩쓸었다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12237741"
+        },
+        {
+          "title": "키키, 해외 유수 매체 연말결산서 집중 조명….\"올해 최고의 K팝\" 호평 릴레이",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025813"
         }
       ]
     },
     {
-      "title": "차정원",
+      "title": "치지직",
       "approx_traffic": "2000+",
-      "published": "Thu, 17 Dec 2026 20:00:00 -0800",
+      "published": "Fri, 18 Dec 2026 02:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "설현",
+      "approx_traffic": "100+",
+      "published": "Fri, 18 Dec 2026 02:50:00 -0800",
       "news": [
         {
-          "title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261218/135223653/1"
+          "title": "설현 “현장 대본은 거의 백지”…‘천천히 강렬하게’ 준비한 자신만의 방식",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261218/135224008/2"
         },
         {
-          "title": "[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外",
+          "title": "김설현 \"송혜교·공유와 '언니오빠' 호칭…두 번째 만남에 말 놔\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6391544"
+        },
+        {
+          "title": "'천천히 강렬하게' 김설현이 연기하는 민희... 실제 모델은 누구?",
+          "source": "Daum",
+          "url": "https://v.daum.net/v/q7wGN8PKN6"
+        }
+      ]
+    },
+    {
+      "title": "배우자",
+      "approx_traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 02:30:00 -0800",
+      "news": [
+        {
+          "title": "키? 재산? 나이?…’희망 배우자 스펙’ 1순위 물어보니",
           "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1"
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261218165751FbJ"
         },
         {
-          "title": "[엔터, 지금 뉴시스]차정원 결혼 소감, 빠니보틀 프러포즈…핑크빛 연말",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914768"
+          "title": "“연봉 8천·자산 4억은 있어야”…요즘 남녀 결혼 조건 봤더니 [잇슈#태그]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741555"
+        },
+        {
+          "title": "\"키 178㎝, 연봉 8000만원, 자산 4억, 사무직\"…미혼 여성이 꼽은 '신랑감'",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/society/general-society/6389543"
+        }
+      ]
+    },
+    {
+      "title": "사업",
+      "approx_traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 02:30:00 -0800",
+      "news": [
+        {
+          "title": "신고 포상금 26배 폭증 포상 예산만 578억?",
+          "source": "데일리연합",
+          "url": "https://www.dailyan.com/news/article.html?no=787425"
+        },
+        {
+          "title": "엘니뇨·치안 문제 해결 K-AI 기술력의 시험대",
+          "source": "데일리연합",
+          "url": "https://dailyan.com/news/article.html?no=787942"
+        },
+        {
+          "title": "이번 주 7DAY | 코스피 4,900·세르비아 폭발·일본 금리 1.5%, 일주일 60초 정리 (12/12~12/18)",
+          "source": "데일리연합",
+          "url": "https://dailyan.com/news/article.html?no=787925"
+        }
+      ]
+    },
+    {
+      "title": "로벤",
+      "approx_traffic": "500+",
+      "published": "Fri, 18 Dec 2026 02:30:00 -0800",
+      "news": []
+    },
+    {
+      "title": "kbs",
+      "approx_traffic": "200+",
+      "published": "Fri, 18 Dec 2026 02:00:00 -0800",
+      "news": [
+        {
+          "title": "Seven Candidates Vie for 2026 KBS Entertainment Awards Grand Prize",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/18/M4EROXHVKND25KHXLJNXUVBL6U/"
+        },
+        {
+          "title": "Kim Sook, Kim Jong-min, Shin Dong-yup and Jun Hyun-moo to Face Off... Seven Nominees for the Grand Prize at the KBS Entertainment Awards Confirmed",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/broadcasting-service/12237447"
+        },
+        {
+          "title": "KBS names 7 grand prize nominees, with Park Seo-jin included and Yoo Jae-seok absent",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/18/4BL7UGUPIVEH7FRJZZ7KBUCAZM/"
         }
       ]
     }
