@@ -1,194 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-19T13:12:14+00:00",
+  "fetched_at": "2026-12-19T17:38:41+00:00",
   "items": [
     {
-      "title": "이정재",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 04:00:00 -0800",
-      "news": [
-        {
-          "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121904017"
-        },
-        {
-          "title": "이정재, 박살난 피부 상태 공개… “참담한 심정” [DA피플]",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261219/135229696/1"
-        },
-        {
-          "title": "\"참담한 심정\" 이정재, 10년만 결별 후폭풍..나연에게도 오지랖? 연예계 '얼굴' 걱정 [Oh!쎈 이슈]",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/MRRTGZRUGI2DEYRUHE4TQYRYGE/"
-        }
-      ]
-    },
-    {
-      "title": "소득세",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 03:50:00 -0800",
-      "news": [
-        {
-          "title": "감사원 \"종합소득세, 꼭 법정기간에 신고안해도…사전예약 가능\"",
-          "source": "세무사신문",
-          "url": "https://webzine.kacta.or.kr/news/articleView.html?idxno=26593"
-        },
-        {
-          "title": "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택",
-          "source": "조세일보",
-          "url": "https://m.joseilbo.com/news/view.htm?newsid=581844"
-        },
-        {
-          "title": "세무서 안 가도 된다…프리랜서·노인 종소세 '예약신고' 도입",
-          "source": "SBS Biz",
-          "url": "https://biz.sbs.co.kr/article/20000352977"
-        }
-      ]
-    },
-    {
-      "title": "브렌트퍼드 대 뉴캐슬",
-      "approx_traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": [
-        {
-          "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899"
-        },
-        {
-          "title": "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2026-12-19/202612190100113240008713"
-        },
-        {
-          "title": "브렌트포드 대 뉴캐슬: 프리미어 리그 4위권 경쟁이 더욱 치열해지고 있다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/brentford-vs-newcastle-cuoc-dua-vao-top-4-ngoai-hang-anh-nong-len"
-        }
-      ]
-    },
-    {
-      "title": "weather tomorrow",
+      "title": "리버풀 대 토트넘",
       "approx_traffic": "5000+",
-      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
+      "published": "Sat, 19 Dec 2026 08:30:00 -0800",
       "news": [
         {
-          "title": "Licensable video: US: Snowplows Clear Snowy Snoqualmie Pass Ahead of First Major Winter Storm",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/us-snowplows-clear-snowy-snoqualmie-pass-ahead-of-first-major-winter-storm/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTg0NzQ"
+          "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853358"
         },
         {
-          "title": "A category 3 atmospheric river is forecast to hit the Northwest before Christmas",
-          "source": "qz.com",
-          "url": "https://qz.com/things-to-know-about-atmospheric-rivers-as-a-category-3-storm-nears"
-        },
-        {
-          "title": "Communities along Columbia River in WA, OR prepare for possible snowfall",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/videos/communities-along-columbia-river-wa-015346634.html"
+          "title": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513"
         }
       ]
     },
     {
-      "title": "погода завтра",
+      "title": "레버쿠젠 대 아인트라흐트",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 07:10:00 -0800",
+      "news": [
+        {
+          "title": "European football: Afonso Moreira sends Bayer Leverkusen top – for now",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
+        },
+        {
+          "title": "Preview: Bayer Leverkusen vs Eintracht Frankfurt - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html"
+        },
+        {
+          "title": "European Football Predictions This Weekend: December 19-20",
+          "source": "VSiN",
+          "url": "https://vsin.com/soccer/european-football-predictions-this-weekend-december-19-20/"
+        }
+      ]
+    },
+    {
+      "title": "남현희",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
+          "source": "TV조선뉴스",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html"
+        },
+        {
+          "title": "아버지는 수백억 자산가, 딸은 재벌 혼외자...판박이 사기극 [이슈톺]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0134_202612181441564590"
+        },
+        {
+          "title": "\"현, 한 번만\"·\"나 좀 사기꾼 같은데\"…전청조 발언 재조명",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612175382H"
+        }
+      ]
+    },
+    {
+      "title": "엄지성",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:30:00 -0800",
+      "news": [
+        {
+          "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219061800007"
+        },
+        {
+          "title": "‘2경기 연속골’ 엄지성, 프레스턴전 선제골…스완지 1-1 무승부",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853365"
+        },
+        {
+          "title": "스완지시티 엄지성 연속골, 시즌 두자릿수 공격P(6골4도움)",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261219074018743"
+        }
+      ]
+    },
+    {
+      "title": "리즈 유나이티드 대 풀럼",
       "approx_traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
-      "news": []
-    },
-    {
-      "title": "xsmb",
-      "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "XSMB 20/12. Kết quả xổ số miền Bắc hôm nay ngày 20/12/2026. XSMB chủ Nhật ngày 20/12",
-          "source": "Bnews.vn",
-          "url": "https://bnews.vn/xsmb-20-12-ket-qua-xo-so-mien-bac-hom-nay-ngay-20-12-2026-xsmb-chu-nhat-ngay-20-12/467795.html"
-        }
-      ]
-    },
-    {
-      "title": "띠",
-      "approx_traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
-      "news": [
-        {
-          "title": "2027년 좋은 띠",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/moneys/cheonmyeonggak/contents/261212062557166rm"
+          "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau"
         },
         {
-          "title": "정미년, 기회를 잡는 일주는 따로 있다",
-          "source": "브런치",
-          "url": "https://brunch.co.kr/@stardino/22"
+          "title": "레알 마드리드 망치더니…프리미어리그서도 맨유급 강등권, 부임 5개월 만에 ‘경질 직전’",
+          "source": "포포투",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102501"
+        },
+        {
+          "title": "풀럼 감독 아르벨로아는 17위인데, 경질론은 첼시 알론소를 향한다",
+          "source": "Martin Cid Magazine",
+          "url": "https://ko.martincid.com/analysis/%ED%92%80%EB%9F%BC-%EA%B0%90%EB%8F%85-%EC%95%84%EB%A5%B4%EB%B2%A8%EB%A1%9C%EC%95%84%EB%8A%94-17%EC%9C%84%EC%9D%B8%EB%8D%B0-%EA%B2%BD%EC%A7%88%EB%A1%A0%EC%9D%80-%EC%B2%BC%EC%8B%9C/"
         }
       ]
     },
     {
-      "title": "thời tiết ngày mai",
+      "title": "노리치 시티 대 울브스",
+      "approx_traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Norwich City 3-1 Wolves: Nine-man Canaries win in support of Clement",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt"
+        },
+        {
+          "title": "Preview: Norwich City vs Wolverhampton Wanderers - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/wolves/preview/norwich-vs-wolves-prediction-team-news-lineups_611345.html"
+        },
+        {
+          "title": "Norwich vs. Wolves Lineups, Live Streaming, How & Where to Watch EFL Championship on TV",
+          "source": "Athlon Sports",
+          "url": "https://athlonsports.com/soccer/norwich-vs-wolves-lineups-live-streaming-how-where-watch-efl-championship"
+        }
+      ]
+    },
+    {
+      "title": "이영애",
       "approx_traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "Miền Bắc chuyển rét, Nam Bộ vẫn nắng nóng là do đâu?",
-          "source": "HTV",
-          "url": "https://htv.vn/mien-bac-chuyen-ret-nam-bo-van-nang-nong-la-do-dau-222261219124302641.htm"
+          "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/"
         },
         {
-          "title": "Cảnh báo vùng biển Hải Phòng có gió giật cấp 9, sóng cao tới 4 m, biển động mạnh",
-          "source": "dangcongsan.vn",
-          "url": "https://dangcongsan.vn/haiphong/tin-tuc-hoat-dong/canh-bao-vung-bien-hai-phong-co-gio-giat-cap-9-song-cao-toi-4-m-bien-dong-manh.html"
+          "title": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1"
         },
         {
-          "title": "Hà Nội rét buốt 10-13 độ C, người dân đốt lửa sưởi ấm",
-          "source": "Tuổi Trẻ",
-          "url": "https://tuoitre.vn/ha-noi-ret-buot-10-13-do-c-nguoi-dan-dot-lua-suoi-am-100261219140205313.htm"
+          "title": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915881"
         }
       ]
     },
     {
-      "title": "cuaca besok",
-      "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "title": "듄: 파트 3",
+      "approx_traffic": "100+",
+      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "BMKG Keluarkan Peringatan Dini Cuaca Jakarta",
-          "source": "RM.ID",
-          "url": "https://rm.id/lihat-foto/megapolitan/339718/bmkg-keluarkan-peringatan-dini-cuaca-jakarta"
+          "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612191602001"
         },
         {
-          "title": "Tujuh Belas Provinsi Siaga Hujan Lebat",
-          "source": "Kantor Berita Kemanusiaan",
-          "url": "https://www.kbknews.id/tujuh-belas-provinsi-siaga-hujan-lebat/"
+          "title": "中서 '듄3' 시사회 돌연 취소…달라이 라마 관련 언급 때문 추정",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219039800083"
         },
         {
-          "title": "Prakiraan Cuaca Jabodetabek, Bogor dan Depok Hujan Petir Hari Ini",
-          "source": "news.okezone.com",
-          "url": "https://news.okezone.com/read/2026/12/19/338/3260676/prakiraan-cuaca-jabodetabek-bogor-dan-depok-hujan-petir-hari-ini"
+          "title": "조용한 ‘듄친자’들? ‘듄3’ 이틀간 18만…피날레에도 전작만 못한 화력",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261218/135223739/1"
         }
       ]
     },
     {
-      "title": "중동호흡기증후군",
-      "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
+      "title": "맨 시티 대 헐 시티",
+      "approx_traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 06:10:00 -0800",
       "news": [
         {
-          "title": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html"
+          "title": "Premier League LIVE: Match stats, score updates & live text commentary from across the Premier League",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
         },
         {
-          "title": "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01843366645680160"
+          "title": "Erling Haaland scores twice to beat Hull, Man City pressurise leaders Arsenal",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal"
         },
         {
-          "title": "11년 전 공포에 떨었었는데 “한국인은 잊지 못해”…中서 다시 발생한 ‘메르스’",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20128752"
+          "title": "Licensable picture: UK: Premier League: Manchester City v Hull City",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/uk-premier-league-manchester-city-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDMFJUMUo"
+        }
+      ]
+    },
+    {
+      "title": "아우크스부르크 대 파더보른",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 06:10:00 -0800",
+      "news": [
+        {
+          "title": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqy4jzjz3xrmt"
+        },
+        {
+          "title": "Preview: Augsburg vs SC Paderborn - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-sc-paderborn-prediction-team-news-lineups_611420.html"
+        },
+        {
+          "title": "Augsburg-Paderborn, Saturday: Augsburg arrive with two absentees",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/augsburg-paderborn-saturday-augsburg-arrive-with-two-2a6740"
         }
       ]
     }
