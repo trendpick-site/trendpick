@@ -1,220 +1,199 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-18T21:54:23+00:00",
+  "fetched_at": "2026-12-19T01:14:31+00:00",
   "items": [
     {
-      "title": "한파",
+      "title": "설인아",
       "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 12:30:00 -0800",
+      "published": "Fri, 18 Dec 2026 16:10:00 -0800",
       "news": [
         {
-          "title": "[오늘 날씨] 주말 아침 전국 영하권…밤부터 제주 눈·비",
+          "title": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261218500315"
+        },
+        {
+          "title": "'무쇠소녀단3' 설인아→연우, 독한 훈련에 첫 쇼트트랙 계주 완주…시청률 자체 최저 2.3% [종합]",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/12/19/2026121817350399651"
+          "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121808417243411"
         },
         {
-          "title": "내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218152251II0"
-        },
-        {
-          "title": "산림청 \"눈 많이 온 강원 산간, 산림 피해 없어\"…헬기로 예찰",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218137900063"
-        }
-      ]
-    },
-    {
-      "title": "마우리시오 포체티노",
-      "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 11:50:00 -0800",
-      "news": [
-        {
-          "title": "\"강등권? 맨유는 맨유! 우리 구단 진짜 매력적\" 포체티노의 '근자감'...\"맨유의 가치는 돈으로 못 매겨\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/19/202612182318777188O"
-        },
-        {
-          "title": "\"제발 우리 강등당하자\" 맨유 현지팬들 입에서 나온 충격 발언...'19위 추락' 맨유, 52년 만에 강등 위기→구단주 퇴진이 먼저다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/18/HBTGCZRWMIYTONRZMI2TEODDGI/"
-        },
-        {
-          "title": "‘충격 발언!’→“맨유, 브루노 페르난데스 방출해라” 선배 애슐리 영의 주장 “브루노 팔고 모건 깁스화이트 영입...",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612180909003"
-        }
-      ]
-    },
-    {
-      "title": "트럼프",
-      "approx_traffic": "500+",
-      "published": "Fri, 18 Dec 2026 11:00:00 -0800",
-      "news": [
-        {
-          "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261218/135228866/2"
-        },
-        {
-          "title": "美마러라고서 한미정상회담 시작…李대통령-트럼프 네번째 대좌",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219005800001"
-        },
-        {
-          "title": "침실만 58개 초호화…트럼프 안방서 \"국민 체감 성과\" 노린다",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12333737"
-        }
-      ]
-    },
-    {
-      "title": "바이에른 대 베르더",
-      "approx_traffic": "5000+",
-      "published": "Fri, 18 Dec 2026 10:40:00 -0800",
-      "news": [
-        {
-          "title": "윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발",
+          "title": "설인아, 코너링 난관에 눈물…곽윤기에 \"방법 알려줘!\"",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/sports/overseas-soccer/6390741"
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6390814"
+        }
+      ]
+    },
+    {
+      "title": "전북특별자치도교육청",
+      "approx_traffic": "200+",
+      "published": "Fri, 18 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "[인사] 대구시교육청",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500168"
         },
         {
-          "title": "김민재 평점, 10점 만점에 8.2점! ‘수비스탯 1위, 경합승리 1위’ 압도적 존재감으로 퓔크루크 지웠다",
-          "source": "풋볼리스트",
-          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218080"
+          "title": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217134000062"
         },
         {
-          "title": "'무패무승승패패, 파티가 웬 말' 김민재, 크리스마스 파티 68분 만에 귀가...獨 언론은 \"대형 실수부터 바로잡아라\"",
+          "title": "전북교육청 행정국장에 김형대 부이사관…지방공무원 인사 단행",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/jeonbuk/6392046"
+        }
+      ]
+    },
+    {
+      "title": "박기량",
+      "approx_traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:50:00 -0800",
+      "news": [
+        {
+          "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/16/202612161448778111O"
-        }
-      ]
-    },
-    {
-      "title": "프로시노네 대 라치오",
-      "approx_traffic": "200+",
-      "published": "Fri, 18 Dec 2026 10:20:00 -0800",
-      "news": [
-        {
-          "title": "프로시노네 vs 라치오 경기 예측: 원정팀이 우위를 유지할 수 있을까요?",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-frosinone-vs-lazio-doi-khach-tiep-tuc-duy-tri-uu-the"
+          "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O"
         },
         {
-          "title": "라치오, 프로시노네에 6-2 대승…리그 선두 질주",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1177333"
-        }
-      ]
-    },
-    {
-      "title": "황인범",
-      "approx_traffic": "500+",
-      "published": "Fri, 18 Dec 2026 07:50:00 -0800",
-      "news": [
-        {
-          "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html"
-        },
-        {
-          "title": "황인범, 50일만에 선발출전 ‘풀타임 2도움’…포르투 8강행 견인",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261218/135223937/1"
-        },
-        {
-          "title": "2도움으로 포르투갈컵 8강 견인…황인범 맹활약",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900150"
-        }
-      ]
-    },
-    {
-      "title": "앤트로픽 주가",
-      "approx_traffic": "500+",
-      "published": "Fri, 18 Dec 2026 07:40:00 -0800",
-      "news": [
-        {
-          "title": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853075"
-        },
-        {
-          "title": "Anthropic 주가, 오늘 왜 급등했나?",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/stock-market-news/article-93CH-2214776"
-        },
-        {
-          "title": "앤트로픽, 상장 한달만에 나스닥100 입성…JP모건 \"25조원 매수 수요\"",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04523126645679832"
-        }
-      ]
-    },
-    {
-      "title": "아들",
-      "approx_traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 07:20:00 -0800",
-      "news": [
-        {
-          "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12237420"
-        },
-        {
-          "title": "전인화 아들 유지상 “식당·상하차 알바까지”…부모 이름 숨기고 홀로선 이유",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261218/135223802/2"
-        },
-        {
-          "title": "전인화, 유동근 반찬 투정 고쳤다 \"3일 동안 요리 파업\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914581"
-        }
-      ]
-    },
-    {
-      "title": "김포시",
-      "approx_traffic": "200+",
-      "published": "Fri, 18 Dec 2026 07:10:00 -0800",
-      "news": [
-        {
-          "title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+          "title": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
           "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/JCEHIEDBPFARDKFVPVFDST3RBQ/"
+          "url": "https://biz.chosun.com/sports/sports_general/2026/12/17/MUZDCOJQGQZDSMTBGAYTQNJYHA/"
         },
         {
-          "title": "4억 쓰려다 41억?…김포 아파트 경매서 ‘0’ 하나에 3천만원 날릴 위기",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261218580339"
-        },
-        {
-          "title": "[자막뉴스] '0' 하나 더 써서 6억짜릴 41억에 낙찰…\"수천만 원 보증금 날릴 판\" 황당 사연",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899242"
+          "title": "`빨래판 복근` 박기량 치어리더, 자기관리 끝판왕 [치얼UP영상]",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026121611303792453"
         }
       ]
     },
     {
-      "title": "gta",
-      "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 06:30:00 -0800",
+      "title": "함양울산고속도로",
+      "approx_traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
       "news": [
         {
-          "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
-          "source": "Smithsonian Magazine",
-          "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/"
+          "title": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
+          "source": "대한경제",
+          "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915"
         },
         {
-          "title": "GTA VI Ad at France’s National Library and BnF Archive",
-          "source": "NeoTeo",
-          "url": "https://www.neoteo.com/en/gta-vi-ad-covers-four-towers-at-frances-national-library"
+          "title": "KCC건설, 함양울산道 지선 2공구 수주 유력… 코오롱글로벌 제쳐",
+          "source": "MTN 머니투데이방송",
+          "url": "https://news.mtn.co.kr/article/2026121813290246009"
         },
         {
-          "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-          "source": "Insider Gaming",
-          "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/"
+          "title": "함양울산道 지선 2공구 설계심의 돌입… 평가위원 18명 공개",
+          "source": "MTN 머니투데이방송",
+          "url": "https://news.mtn.co.kr/article/2026121511194557244"
+        }
+      ]
+    },
+    {
+      "title": "대구광역시",
+      "approx_traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "news": []
+    },
+    {
+      "title": "버스",
+      "approx_traffic": "500+",
+      "published": "Fri, 18 Dec 2026 15:20:00 -0800",
+      "news": [
+        {
+          "title": "성주군, 대중교통 요금인하와 전기저상버스 도입으로 이용객 급증",
+          "source": "뉴데일리 대구경북",
+          "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/18/2026121850172.html"
+        },
+        {
+          "title": "성주 농어촌버스 하루 이용객 32% 증가…내년 실시간 위치정보 제공",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04086886645679832&mediaCodeNo=257"
+        },
+        {
+          "title": "성주군, 전기저상버스 도입 확대…내년 실시간 버스정보 제공",
+          "source": "데일리한국",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1436938"
+        }
+      ]
+    },
+    {
+      "title": "정치",
+      "approx_traffic": "200+",
+      "published": "Fri, 18 Dec 2026 15:10:00 -0800",
+      "news": [
+        {
+          "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743180"
+        },
+        {
+          "title": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11639868"
+        },
+        {
+          "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/"
+        }
+      ]
+    },
+    {
+      "title": "kt",
+      "approx_traffic": "100+",
+      "published": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "news": [
+        {
+          "title": "베테랑 내야수 김상수, KT 잔류 확정... 최대 18억원",
+          "source": "금강일보",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199267"
+        }
+      ]
+    },
+    {
+      "title": "2025 kbs 연예대상",
+      "approx_traffic": "1000+",
+      "published": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "news": [
+        {
+          "title": "김숙·김종민·신동엽·전현무 맞붙는다…‘KBS 연예대상’ 대상 후보 7인 확정",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12237447"
+        },
+        {
+          "title": "유재석 없는데 박서진 있다..영예의 'KBS 연예대상' 후보 7인",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MZQTINLBGBSDSZJVGU2DANTEMY/"
+        },
+        {
+          "title": "KBS 연예대상 40주년, 대상 트로피 향방은… 김영희, 첫 대상 도전",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026121810120005411"
+        }
+      ]
+    },
+    {
+      "title": "이현중",
+      "approx_traffic": "500+",
+      "published": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "news": [
+        {
+          "title": "‘3점슛 45.6%’ 이현중, NBA 윈터 쇼케이스 출격…하승진 이후 22년 만의 도전",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853119"
+        },
+        {
+          "title": "이현중의 진심 \"병역 혜택 없어도 금메달 따고 싶었다\"... 오직 대한민국 위해 뛰었다, 마줄스 감독을 위해서도",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/19/2026121908353738443"
+        },
+        {
+          "title": "\"이현중, NBA 뛸 능력 충분하다\"…마줄스 감독의 '강렬한 전망'",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898693"
         }
       ]
     }
