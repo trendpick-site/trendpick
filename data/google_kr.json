@@ -1,209 +1,194 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-19T06:57:32+00:00",
+  "fetched_at": "2026-12-19T13:12:14+00:00",
   "items": [
     {
-      "title": "정년",
-      "approx_traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "title": "이정재",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 04:00:00 -0800",
       "news": [
         {
-          "title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
-          "source": "부산일보",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026121610341002607"
+          "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121904017"
         },
         {
-          "title": "더 일하고 싶은 부모·취업 걱정되는 자녀…정년 연장의 딜레마",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/12/19/2026121709100044570"
+          "title": "이정재, 박살난 피부 상태 공개… “참담한 심정” [DA피플]",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261219/135229696/1"
         },
         {
-          "title": "김영훈 노동 장관 “정년연장 안 하면 결국 미래세대 부담”",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261217506053"
+          "title": "\"참담한 심정\" 이정재, 10년만 결별 후폭풍..나연에게도 오지랖? 연예계 '얼굴' 걱정 [Oh!쎈 이슈]",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/MRRTGZRUGI2DEYRUHE4TQYRYGE/"
         }
       ]
     },
     {
-      "title": "kbl",
-      "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 21:50:00 -0800",
+      "title": "소득세",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 03:50:00 -0800",
+      "news": [
+        {
+          "title": "감사원 \"종합소득세, 꼭 법정기간에 신고안해도…사전예약 가능\"",
+          "source": "세무사신문",
+          "url": "https://webzine.kacta.or.kr/news/articleView.html?idxno=26593"
+        },
+        {
+          "title": "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택",
+          "source": "조세일보",
+          "url": "https://m.joseilbo.com/news/view.htm?newsid=581844"
+        },
+        {
+          "title": "세무서 안 가도 된다…프리랜서·노인 종소세 '예약신고' 도입",
+          "source": "SBS Biz",
+          "url": "https://biz.sbs.co.kr/article/20000352977"
+        }
+      ]
+    },
+    {
+      "title": "브렌트퍼드 대 뉴캐슬",
+      "approx_traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899"
+        },
+        {
+          "title": "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-19/202612190100113240008713"
+        },
+        {
+          "title": "브렌트포드 대 뉴캐슬: 프리미어 리그 4위권 경쟁이 더욱 치열해지고 있다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/brentford-vs-newcastle-cuoc-dua-vao-top-4-ngoai-hang-anh-nong-len"
+        }
+      ]
+    },
+    {
+      "title": "weather tomorrow",
+      "approx_traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Licensable video: US: Snowplows Clear Snowy Snoqualmie Pass Ahead of First Major Winter Storm",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/us-snowplows-clear-snowy-snoqualmie-pass-ahead-of-first-major-winter-storm/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTg0NzQ"
+        },
+        {
+          "title": "A category 3 atmospheric river is forecast to hit the Northwest before Christmas",
+          "source": "qz.com",
+          "url": "https://qz.com/things-to-know-about-atmospheric-rivers-as-a-category-3-storm-nears"
+        },
+        {
+          "title": "Communities along Columbia River in WA, OR prepare for possible snowfall",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/videos/communities-along-columbia-river-wa-015346634.html"
+        }
+      ]
+    },
+    {
+      "title": "погода завтра",
+      "approx_traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
       "news": []
     },
     {
-      "title": "헌법재판소",
-      "approx_traffic": "200+",
-      "published": "Fri, 18 Dec 2026 21:40:00 -0800",
-      "news": [
-        {
-          "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612191410001"
-        },
-        {
-          "title": "김상환 헌재소장 “헌법은 민주공화국 받치는 주춧돌”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743252"
-        },
-        {
-          "title": "토크콘서트 인사말 하는 정근식 서울시교육감",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261219_0021573729"
-        }
-      ]
-    },
-    {
-      "title": "양산 도시철도",
-      "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 21:40:00 -0800",
-      "news": [
-        {
-          "title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218100700052"
-        },
-        {
-          "title": "양산선 개통 맞춰 사송 버스 5개 노선 개편…순환버스 운행 중단",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261218.99099006192"
-        },
-        {
-          "title": "양산시, 도시철도 개통 맞춰 시내버스 노선 개편",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914927"
-        }
-      ]
-    },
-    {
-      "title": "두산 베어스",
+      "title": "xsmb",
       "approx_traffic": "500+",
-      "published": "Fri, 18 Dec 2026 21:30:00 -0800",
+      "published": "Sat, 19 Dec 2026 03:40:00 -0800",
       "news": [
         {
-          "title": "프로야구 두산, 프랜차이즈 정수빈과 재계약…4년 최대 44억원",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8742703"
-        },
-        {
-          "title": "한화 제안 거절! 또 의리 지켰더니 56억+44억 대박 터졌다…'22년' 종신 베어스맨의 진심 \"남은 인생 갈아넣어 우승하겠다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/19/HA2TMYRVMIYDOMRVHEYTGYRXMY/"
-        },
-        {
-          "title": "FA 4년 계약 정수빈, ‘불혹’까지 두산에서 뛴다",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261218/135225623/1"
+          "title": "XSMB 20/12. Kết quả xổ số miền Bắc hôm nay ngày 20/12/2026. XSMB chủ Nhật ngày 20/12",
+          "source": "Bnews.vn",
+          "url": "https://bnews.vn/xsmb-20-12-ket-qua-xo-so-mien-bac-hom-nay-ngay-20-12-2026-xsmb-chu-nhat-ngay-20-12/467795.html"
         }
       ]
     },
     {
-      "title": "오은영",
+      "title": "띠",
       "approx_traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 21:10:00 -0800",
+      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
       "news": [
         {
-          "title": "오은영, 19㎏ 감량 성공…운동 싫어하는 그가 바꾼 식습관은?[셀럽웰빙]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578"
+          "title": "2027년 좋은 띠",
+          "source": "네이버 프리미엄콘텐츠",
+          "url": "https://contents.premium.naver.com/moneys/cheonmyeonggak/contents/261212062557166rm"
         },
         {
-          "title": "오은영 맞아? 19kg 빼고 확 달라졌다…\"부한 옷 입었는데도 확 날씬\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-18/202612180100109430008404"
-        },
-        {
-          "title": "'19kg 감량' 오은영, 눈부신 비주얼",
-          "source": "bnt뉴스",
-          "url": "https://www.bntnews.co.kr/article/view/bnt202612190047"
+          "title": "정미년, 기회를 잡는 일주는 따로 있다",
+          "source": "브런치",
+          "url": "https://brunch.co.kr/@stardino/22"
         }
       ]
     },
     {
-      "title": "부산 kcc 대 울산 현대모비스",
-      "approx_traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "title": "thời tiết ngày mai",
+      "approx_traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
       "news": [
         {
-          "title": "[프로농구 부산전적] 현대모비스 96-80 KCC",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219048200007"
+          "title": "Miền Bắc chuyển rét, Nam Bộ vẫn nắng nóng là do đâu?",
+          "source": "HTV",
+          "url": "https://htv.vn/mien-bac-chuyen-ret-nam-bo-van-nang-nong-la-do-dau-222261219124302641.htm"
         },
         {
-          "title": "미중 담판 앞둔 시진핑…다자 경제외교로 탈중국 견제",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261215211617aYW"
+          "title": "Cảnh báo vùng biển Hải Phòng có gió giật cấp 9, sóng cao tới 4 m, biển động mạnh",
+          "source": "dangcongsan.vn",
+          "url": "https://dangcongsan.vn/haiphong/tin-tuc-hoat-dong/canh-bao-vung-bien-hai-phong-co-gio-giat-cap-9-song-cao-toi-4-m-bien-dong-manh.html"
         },
         {
-          "title": "G20 정상회의 계기로 회담하는 영-중 정상",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISI20261215_0002319563"
+          "title": "Hà Nội rét buốt 10-13 độ C, người dân đốt lửa sưởi ấm",
+          "source": "Tuổi Trẻ",
+          "url": "https://tuoitre.vn/ha-noi-ret-buot-10-13-do-c-nguoi-dan-dot-lua-suoi-am-100261219140205313.htm"
         }
       ]
     },
     {
-      "title": "다크 웹",
-      "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "title": "cuaca besok",
+      "approx_traffic": "500+",
+      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
       "news": [
         {
-          "title": "‘통신3사 정보 유출’ KBS 보도에…과기부 “주의 당부”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8742756"
+          "title": "BMKG Keluarkan Peringatan Dini Cuaca Jakarta",
+          "source": "RM.ID",
+          "url": "https://rm.id/lihat-foto/megapolitan/339718/bmkg-keluarkan-peringatan-dini-cuaca-jakarta"
         },
         {
-          "title": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물 올라와...진위 확인 필요",
-          "source": "데일리시큐",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210333"
+          "title": "Tujuh Belas Provinsi Siaga Hujan Lebat",
+          "source": "Kantor Berita Kemanusiaan",
+          "url": "https://www.kbknews.id/tujuh-belas-provinsi-siaga-hujan-lebat/"
         },
         {
-          "title": "[이슈&논란] 400달러에 팔린다는 롯데택배 배송정보, 회사는 ‘허위’ 근거는 '비공개'…롯데온 714만명 유출 직후 '시험대'",
-          "source": "뉴스스페이스",
-          "url": "https://newsspace.kr/news/article.html?no=17482"
+          "title": "Prakiraan Cuaca Jabodetabek, Bogor dan Depok Hujan Petir Hari Ini",
+          "source": "news.okezone.com",
+          "url": "https://news.okezone.com/read/2026/12/19/338/3260676/prakiraan-cuaca-jabodetabek-bogor-dan-depok-hujan-petir-hari-ini"
         }
       ]
     },
     {
-      "title": "donald trump",
-      "approx_traffic": "100+",
-      "published": "Fri, 18 Dec 2026 20:50:00 -0800",
+      "title": "중동호흡기증후군",
+      "approx_traffic": "500+",
+      "published": "Sat, 19 Dec 2026 03:30:00 -0800",
       "news": [
         {
-          "title": "Epstein files bill becomes law after Congress overrides Trump veto",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+          "title": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html"
         },
         {
-          "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html"
+          "title": "원인불명 폐렴 3명, 알고 보니 메르스…中서 11년 만에 확진·1명 사망",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01843366645680160"
         },
         {
-          "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
-          "source": "PBS",
-          "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto"
-        }
-      ]
-    },
-    {
-      "title": "임영웅",
-      "approx_traffic": "1000+",
-      "published": "Fri, 18 Dec 2026 20:40:00 -0800",
-      "news": [
-        {
-          "title": "'사랑은 늘 도망가'로 문 연다…임영웅, '킬링보이스' 예고",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261219000010"
-        },
-        {
-          "title": "임영웅, 남친룩 입고 '사랑은 늘 도망가' 열창...'킬링보이스' 역대급 귀호강",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/GUYTEY3CGY4TOYLDGA4TQYTFMU/"
-        },
-        {
-          "title": "임영웅, 딩고 ‘킬링보이스’로 역대급 감성 라이브 선보인다",
-          "source": "아시아뉴스통신",
-          "url": "https://www.anewsa.com/detail.php?number=3230216"
+          "title": "11년 전 공포에 떨었었는데 “한국인은 잊지 못해”…中서 다시 발생한 ‘메르스’",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20128752"
         }
       ]
     }
