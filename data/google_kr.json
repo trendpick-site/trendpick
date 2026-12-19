@@ -1,22 +1,149 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-19T17:38:41+00:00",
+  "fetched_at": "2026-12-19T20:30:50+00:00",
   "items": [
     {
+      "title": "바르셀로나 대 레알 소시에다드",
+      "approx_traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "news": [
+        {
+          "title": "바르셀로나 vs 레알 소시에다드 경기 예측: 홈팀이 연승 행진을 이어갈 수 있을까?",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-barcelona-vs-real-sociedad-chu-nha-noi-dai-mach-thang-hoa"
+        },
+        {
+          "title": "진정한 남자의 팀으로 우뚝!' 52경기 연속 '無 무승부' FC바르셀로나, 134년 만에 유럽 5대 리그 신기록 경신",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%82%E1%85%A1%E1%86%B7%E1%84%8C%E1%85%A1%E1%84%8B%E1%85%B4-%E1%84%90%E1%85%B5%E1%86%B7%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%8B%E1%85%AE%E1%84%84%E1%85%AE%E1%86%A8--52%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8-%E7%84%A1-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%87%E1%85%AE-fc%E1%84%87%E1%85%A1%E1%84%85%E1%85%B3%E1%84%89%E1%85%A6%E1%86%AF%E1%84%85%E1%85%A9%E1%84%82%E1%85%A1-134%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-5%E1%84%83%E1%85%A2-%E1%84%85%E1%85%B5%E1%84%80%E1%85%B3-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%B5%E1%84%85%E1%85%A9%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%89%E1%85%B5%E1%86%AB/blt63a20467a60a3e22"
+        },
+        {
+          "title": "이강인 첫 시즌 우승 완전히 물 건너갔나...'ATM와 승점 14점 차' 바르셀로나 사령탑 \"정말 잘하고 있지만, 아직 결정된 것 없다\" 방심도 안 한다",
+          "source": "인터풋볼",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700574"
+        }
+      ]
+    },
+    {
+      "title": "ลิเวอร์พูล พบ สเปอร์ส",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 10:10:00 -0800",
+      "news": [
+        {
+          "title": "การทำนายผลการแข่งขันระหว่างลิเวอร์พูลกับท็อตแนม: คำสาป 15 ปีที่แอนฟิลด์",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/th/nhan-dinh-liverpool-vs-tottenham-loi-nguyen-15-nam-o-anfield"
+        },
+        {
+          "title": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 20 ธ.ค.69",
+          "source": "thansettakij",
+          "url": "https://www.thansettakij.com/sport/676224"
+        },
+        {
+          "title": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+          "source": "สยามรัฐ",
+          "url": "https://siamrath.co.th/sports/342702"
+        }
+      ]
+    },
+    {
+      "title": "liverpool vs spurs",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "news": [
+        {
+          "title": "Liverpool 2-1 Tottenham LIVE: Reaction as Cody Gakpo double helps Liverpool beat Tottenham",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
+        },
+        {
+          "title": "Andoni Iraola gets major Liverpool call right as Anfield record must come next - 5 talking points",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/talking-points-tottenham-iraola-anfield-35079327"
+        },
+        {
+          "title": "Kudus assist not enough as Spurs lose 2-1 to Liverpool",
+          "source": "Citi Sports Online",
+          "url": "https://citisportsonline.com/2026/12/kudus-assist-not-enough-as-spurs-lose-2-1-to-liverpool/"
+        }
+      ]
+    },
+    {
+      "title": "티비",
+      "approx_traffic": "100+",
+      "published": "Sat, 19 Dec 2026 09:10:00 -0800",
+      "news": [
+        {
+          "title": "2026년형 가성비 TV 추천: 가격별 최적의 선택지 가이드",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1179324"
+        }
+      ]
+    },
+    {
       "title": "리버풀 대 토트넘",
-      "approx_traffic": "5000+",
+      "approx_traffic": "20000+",
       "published": "Sat, 19 Dec 2026 08:30:00 -0800",
       "news": [
         {
-          "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+          "title": "‘각포 멀티골’ 리버풀, 토트넘 2-1 제압…승점 29·3위 도약",
           "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853358"
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853386"
         },
         {
-          "title": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
+          "title": "[PL·리뷰] ‘이변은 없었다!’ 토트넘, 2연패 기록···학포 멀티골→리버풀 홈에서 스퍼스에 2-0 승",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612200448003"
+        },
+        {
+          "title": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853334"
+        }
+      ]
+    },
+    {
+      "title": "밀란 대 코모",
+      "approx_traffic": "500+",
+      "published": "Sat, 19 Dec 2026 08:30:00 -0800",
+      "news": [
+        {
+          "title": "AC밀란-코모&AS로마-유벤투스, 세리에A 16라운드 연속 생중계",
+          "source": "싱글리스트",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=790759"
+        },
+        {
+          "title": "‘41세’ 호날두랑 동갑인데 아직도 빅리그 정상급 미드필더...자신보다 젊은 상대 감독도 인정! “모드리치 나이는 안 중요해, 반드시 막아야”",
           "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513"
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102519"
+        },
+        {
+          "title": "AC밀란, 코모와 1-1 무승부…풀리식 선제골 지켜내지 못해",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1179535"
+        }
+      ]
+    },
+    {
+      "title": "브렌트퍼드 fc 대 뉴캐슬",
+      "approx_traffic": "500+",
+      "published": "Sat, 19 Dec 2026 08:30:00 -0800",
+      "news": [
+        {
+          "title": "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/19/GNQWMNJSGZSGMN3CMQ4GEZJRMU/"
+        },
+        {
+          "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899"
+        },
+        {
+          "title": "한국 축구 진짜 큰일났다! EPL 0분 대망신 위기! 김지수, 수비수 줄부상인데 미드필더에 밀려…감독은 \"지금 경기력 만족\"",
+          "source": "엑스포츠뉴스",
+          "url": "https://www.xportsnews.com/article/2228817"
         }
       ]
     },
@@ -26,19 +153,19 @@
       "published": "Sat, 19 Dec 2026 07:10:00 -0800",
       "news": [
         {
-          "title": "European football: Afonso Moreira sends Bayer Leverkusen top – for now",
+          "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
           "source": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
+        },
+        {
+          "title": "Bayer Leverkusen moves atop the Bundesliga",
+          "source": "WRAL",
+          "url": "https://www.wral.com/news/ap/ceaf1-bayer-leverkusen-moves-atop-the-bundesliga/"
         },
         {
           "title": "Preview: Bayer Leverkusen vs Eintracht Frankfurt - prediction, team news, lineups",
           "source": "Sports Mole",
           "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html"
-        },
-        {
-          "title": "European Football Predictions This Weekend: December 19-20",
-          "source": "VSiN",
-          "url": "https://vsin.com/soccer/european-football-predictions-this-weekend-december-19-20/"
         }
       ]
     },
@@ -83,138 +210,6 @@
           "title": "스완지시티 엄지성 연속골, 시즌 두자릿수 공격P(6골4도움)",
           "source": "미주중앙일보",
           "url": "https://www.koreadaily.com/article/20261219074018743"
-        }
-      ]
-    },
-    {
-      "title": "리즈 유나이티드 대 풀럼",
-      "approx_traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "news": [
-        {
-          "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau"
-        },
-        {
-          "title": "레알 마드리드 망치더니…프리미어리그서도 맨유급 강등권, 부임 5개월 만에 ‘경질 직전’",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102501"
-        },
-        {
-          "title": "풀럼 감독 아르벨로아는 17위인데, 경질론은 첼시 알론소를 향한다",
-          "source": "Martin Cid Magazine",
-          "url": "https://ko.martincid.com/analysis/%ED%92%80%EB%9F%BC-%EA%B0%90%EB%8F%85-%EC%95%84%EB%A5%B4%EB%B2%A8%EB%A1%9C%EC%95%84%EB%8A%94-17%EC%9C%84%EC%9D%B8%EB%8D%B0-%EA%B2%BD%EC%A7%88%EB%A1%A0%EC%9D%80-%EC%B2%BC%EC%8B%9C/"
-        }
-      ]
-    },
-    {
-      "title": "노리치 시티 대 울브스",
-      "approx_traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "news": [
-        {
-          "title": "Norwich City 3-1 Wolves: Nine-man Canaries win in support of Clement",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt"
-        },
-        {
-          "title": "Preview: Norwich City vs Wolverhampton Wanderers - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/wolves/preview/norwich-vs-wolves-prediction-team-news-lineups_611345.html"
-        },
-        {
-          "title": "Norwich vs. Wolves Lineups, Live Streaming, How & Where to Watch EFL Championship on TV",
-          "source": "Athlon Sports",
-          "url": "https://athlonsports.com/soccer/norwich-vs-wolves-lineups-live-streaming-how-where-watch-efl-championship"
-        }
-      ]
-    },
-    {
-      "title": "이영애",
-      "approx_traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "news": [
-        {
-          "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/"
-        },
-        {
-          "title": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1"
-        },
-        {
-          "title": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915881"
-        }
-      ]
-    },
-    {
-      "title": "듄: 파트 3",
-      "approx_traffic": "100+",
-      "published": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "news": [
-        {
-          "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612191602001"
-        },
-        {
-          "title": "中서 '듄3' 시사회 돌연 취소…달라이 라마 관련 언급 때문 추정",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219039800083"
-        },
-        {
-          "title": "조용한 ‘듄친자’들? ‘듄3’ 이틀간 18만…피날레에도 전작만 못한 화력",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261218/135223739/1"
-        }
-      ]
-    },
-    {
-      "title": "맨 시티 대 헐 시티",
-      "approx_traffic": "5000+",
-      "published": "Sat, 19 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "Premier League LIVE: Match stats, score updates & live text commentary from across the Premier League",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
-        },
-        {
-          "title": "Erling Haaland scores twice to beat Hull, Man City pressurise leaders Arsenal",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50827833/erling-haaland-man-city-hull-arsenal"
-        },
-        {
-          "title": "Licensable picture: UK: Premier League: Manchester City v Hull City",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/uk-premier-league-manchester-city-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDMFJUMUo"
-        }
-      ]
-    },
-    {
-      "title": "아우크스부르크 대 파더보른",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 06:10:00 -0800",
-      "news": [
-        {
-          "title": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqy4jzjz3xrmt"
-        },
-        {
-          "title": "Preview: Augsburg vs SC Paderborn - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/augsburg/preview/augsburg-vs-sc-paderborn-prediction-team-news-lineups_611420.html"
-        },
-        {
-          "title": "Augsburg-Paderborn, Saturday: Augsburg arrive with two absentees",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/augsburg-paderborn-saturday-augsburg-arrive-with-two-2a6740"
         }
       ]
     }
