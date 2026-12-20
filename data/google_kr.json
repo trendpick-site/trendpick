@@ -1,220 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-20T02:22:00+00:00",
+  "fetched_at": "2026-12-20T08:44:10+00:00",
   "items": [
     {
-      "title": "중간고사",
-      "approx_traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
-      "news": [
-        {
-          "title": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261220/135230562/1"
-        },
-        {
-          "title": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/society/12238495"
-        },
-        {
-          "title": "[사건현장] 'AI 함정 문제'로 커닝 잡았다?…학교 측 \"사실 아냐\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/MYH20261217011900038"
-        }
-      ]
-    },
-    {
-      "title": "산타랠리",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 17:10:00 -0800",
-      "news": [
-        {
-          "title": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261220005900009"
-        },
-        {
-          "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
-          "source": "에너지경제신문",
-          "url": "https://www.ekn.kr/web/view.php?key=20261219027145669"
-        },
-        {
-          "title": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915902"
-        }
-      ]
-    },
-    {
-      "title": "스포츠조선",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 17:00:00 -0800",
-      "news": [
-        {
-          "title": "'결혼' 맹승지♥︎피부과 의사, 남매처럼 닮았네 \"많이 들어\"..하관운명설",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3DQNRXGQ2TCZJXGFSTOZBYGU/"
-        },
-        {
-          "title": "의사♥40세 개그우먼, 결혼한다..'하관운명설' 반응 폭발 \"닮았나요?\"",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/entertainment/2026-12-19/202612190100109810008429"
-        },
-        {
-          "title": "‘연하 의사♥’ 맹승지, 결혼도 전에 얼굴이 판박이…남매라 해도 믿겠네",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612191134003"
-        }
-      ]
-    },
-    {
-      "title": "김예건",
-      "approx_traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 16:30:00 -0800",
-      "news": [
-        {
-          "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20261218000183"
-        },
-        {
-          "title": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
-          "source": "엑스포츠뉴스",
-          "url": "https://www.xportsnews.com/article/2230425"
-        },
-        {
-          "title": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-          "source": "인터풋볼",
-          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968"
-        }
-      ]
-    },
-    {
-      "title": "박지성",
-      "approx_traffic": "100+",
-      "published": "Sat, 19 Dec 2026 16:20:00 -0800",
-      "news": [
-        {
-          "title": "\"박지성, 한국식 좀비인가\"…아르헨서 뭉친 3총사에 열광",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901226"
-        },
-        {
-          "title": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853135"
-        },
-        {
-          "title": "'대한민국 축구 역사에 이런 조합이 있었나' 박지성이 뿌리고 메시가 마무리한다...亞 유일 초대받은 해버지, 생애 최초 '축구의 신'과 한솥밥",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DQYJXMJSTCM3CGAZDINBVHA/"
-        }
-      ]
-    },
-    {
-      "title": "윤석화",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "윤석화, 오늘 1주기…\"일주일을 살더라도 나답게\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261219_0003915811"
-        },
-        {
-          "title": "'1세대 연극 배우' 윤석화, 뇌종양으로 사망한지 벌써 1년…그리운 이름",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6392255"
-        },
-        {
-          "title": "“한 시대의 공연계를 이끈 예술가”…故 윤석화, 오늘 1주기",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12238249"
-        }
-      ]
-    },
-    {
-      "title": "아틀레티코 마드리드",
+      "title": "고양 소노 대 서울 sk",
       "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 16:00:00 -0800",
+      "published": "Sat, 19 Dec 2026 23:30:00 -0800",
       "news": [
         {
-          "title": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/"
-        },
-        {
-          "title": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
+          "title": "[포토] '좀더 빠르게' 전희철 감독",
           "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O"
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122016455652215"
         },
         {
-          "title": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612200606003"
+          "title": "[포토] '슈팅훈련하는' 소노 오브라이언트",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015102073204"
+        },
+        {
+          "title": "3점슛 성공률 12% 그친 SK…전희철 감독 “넣는 것보다 막는 게 승산 있어” [쿠키 현장]",
+          "source": "쿠키뉴스",
+          "url": "https://www.kukinews.com/article/view/kuk202612200031"
         }
       ]
     },
     {
-      "title": "키움 히어로즈",
-      "approx_traffic": "5000+",
-      "published": "Sat, 19 Dec 2026 15:50:00 -0800",
+      "title": "비트코인",
+      "approx_traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 23:10:00 -0800",
       "news": [
         {
-          "title": "55억원에 응원가까지…FA 시장 외면했던 키움, 김호령 간절히 원했",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01384166645680488&mediaCodeNo=257"
+          "title": "‘폭락’ 비트코인 어쩌나…미실현 손실 538조원",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11639873"
         },
         {
-          "title": "'44억과 67억 사이' 34세 중견수 기준선은 나왔다…'C등급 매력까지' KIA 잔류? 전격 이적?",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/20/GM2WINZRGAZDCMRYMVSTCN3GGY/"
+          "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20128852"
         },
         {
-          "title": "키움, FA 외야수 김호령 잡았다…4년 총액 55억 원 계약",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261220/135231094/1"
+          "title": "기대 낮춘 산타랠리…이더만 반짝 강세",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01387446645680488"
         }
       ]
     },
     {
-      "title": "lg에너지솔루션",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 15:50:00 -0800",
+      "title": "추방",
+      "approx_traffic": "500+",
+      "published": "Sat, 19 Dec 2026 23:00:00 -0800",
       "news": [
         {
-          "title": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1"
+          "title": "美, 영주권 미취득 소말리아 난민 추방 추진",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html"
         },
         {
-          "title": "김동명 LG에너지솔루션 사장, 이스즈 배터리 계약 3806억 공개",
-          "source": "CEO저널",
-          "url": "https://www.ceojhn.com/news/articleView.html?idxno=11649"
-        }
-      ]
-    },
-    {
-      "title": "김길리",
-      "approx_traffic": "100+",
-      "published": "Sat, 19 Dec 2026 15:40:00 -0800",
-      "news": [
+          "title": "미, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220161632APb"
+        },
         {
-          "title": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
+          "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219057800007"
+          "url": "https://www.yna.co.kr/view/AKR20261220035800009"
+        }
+      ]
+    },
+    {
+      "title": "kbo 리그",
+      "approx_traffic": "5000+",
+      "published": "Sat, 19 Dec 2026 22:50:00 -0800",
+      "news": [
+        {
+          "title": "내년 프로야구 3월 20일 개막…“역대 가장 이른 시작”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743028"
         },
         {
-          "title": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
-          "source": "기호일보",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638"
+          "title": "2027 프로야구 역대 가장 빠른 3월20일 개막…KT·SSG 안방서 ‘플레이볼’",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261220580120"
         },
         {
-          "title": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853398"
+          "title": "2027 KBO 정규시즌, 역대 가장 이른 3월 20일 개막…잠실 주경기장 첫 경기는 한화-LG전",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/sports/article/all/20261220/135232744/1"
+        }
+      ]
+    },
+    {
+      "title": "실업",
+      "approx_traffic": "1000+",
+      "published": "Sat, 19 Dec 2026 22:40:00 -0800",
+      "news": [
+        {
+          "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219052600002"
+        },
+        {
+          "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389"
+        },
+        {
+          "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261220580159"
+        }
+      ]
+    },
+    {
+      "title": "포항시",
+      "approx_traffic": "500+",
+      "published": "Sat, 19 Dec 2026 22:20:00 -0800",
+      "news": [
+        {
+          "title": "구미시, 경북도 투자유치대상 6년 연속 수상",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916296"
+        },
+        {
+          "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
+          "source": "아주경제",
+          "url": "https://www.ajunews.com/view/20261220005059569"
+        },
+        {
+          "title": "포항시, 경북도 투자유치대상 3개 부문 석권…미래 신산업 중심지 부상",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2663064"
+        }
+      ]
+    },
+    {
+      "title": "강원 fc",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520"
+        },
+        {
+          "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/"
+        },
+        {
+          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950"
+        }
+      ]
+    },
+    {
+      "title": "황우여",
+      "approx_traffic": "2000+",
+      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2"
+        },
+        {
+          "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304"
+        },
+        {
+          "title": "국힘 전직 당대표들 \"분열로는 李정권 폭주 못막아\"...사당화 종식·대통합 강조",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/20/ZG44E4LSEFDUDOWJFUKA3BTVQM/"
+        }
+      ]
+    },
+    {
+      "title": "규제 완화",
+      "approx_traffic": "200+",
+      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1220715"
+        },
+        {
+          "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
+          "source": "대한경제",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881"
+        },
+        {
+          "title": "롯데렌터카, 신차 장기렌트 계약 기간 '최장 6년'으로 확대",
+          "source": "파이낸셜뉴스",
+          "url": "https://www.fnnews.com/news/202612170921192424"
+        }
+      ]
+    },
+    {
+      "title": "jersey vs italy",
+      "approx_traffic": "100+",
+      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
+      "news": [
+        {
+          "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114"
+        },
+        {
+          "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+          "source": "Cricketnmore",
+          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1"
+        },
+        {
+          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/live-score/cricket/italy-jersey-live-cricket-scorecard-276114"
         }
       ]
     }
