@@ -1,225 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-20T08:44:10+00:00",
+  "fetched_at": "2026-12-20T15:13:06+00:00",
   "items": [
     {
-      "title": "고양 소노 대 서울 sk",
+      "title": "이병태",
       "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 23:30:00 -0800",
+      "published": "Sun, 20 Dec 2026 06:00:00 -0800",
       "news": [
         {
-          "title": "[포토] '좀더 빠르게' 전희철 감독",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122016455652215"
-        },
-        {
-          "title": "[포토] '슈팅훈련하는' 소노 오브라이언트",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015102073204"
-        },
-        {
-          "title": "3점슛 성공률 12% 그친 SK…전희철 감독 “넣는 것보다 막는 게 승산 있어” [쿠키 현장]",
-          "source": "쿠키뉴스",
-          "url": "https://www.kukinews.com/article/view/kuk202612200031"
-        }
-      ]
-    },
-    {
-      "title": "비트코인",
-      "approx_traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 23:10:00 -0800",
-      "news": [
-        {
-          "title": "‘폭락’ 비트코인 어쩌나…미실현 손실 538조원",
+          "title": "이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”",
           "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11639873"
+          "url": "https://www.munhwa.com/article/11639903"
         },
         {
-          "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20128852"
+          "title": "김웅 “김어준, 돈 많이 벌었으니 은퇴해도 돼···뛰어넘는 경쟁자들 속속 등장”",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612192132001"
         },
         {
-          "title": "기대 낮춘 산타랠리…이더만 반짝 강세",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01387446645680488"
-        }
-      ]
-    },
-    {
-      "title": "추방",
-      "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 23:00:00 -0800",
-      "news": [
-        {
-          "title": "美, 영주권 미취득 소말리아 난민 추방 추진",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html"
-        },
-        {
-          "title": "미, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220161632APb"
-        },
-        {
-          "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261220035800009"
-        }
-      ]
-    },
-    {
-      "title": "kbo 리그",
-      "approx_traffic": "5000+",
-      "published": "Sat, 19 Dec 2026 22:50:00 -0800",
-      "news": [
-        {
-          "title": "내년 프로야구 3월 20일 개막…“역대 가장 이른 시작”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743028"
-        },
-        {
-          "title": "2027 프로야구 역대 가장 빠른 3월20일 개막…KT·SSG 안방서 ‘플레이볼’",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261220580120"
-        },
-        {
-          "title": "2027 KBO 정규시즌, 역대 가장 이른 3월 20일 개막…잠실 주경기장 첫 경기는 한화-LG전",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/sports/article/all/20261220/135232744/1"
-        }
-      ]
-    },
-    {
-      "title": "실업",
-      "approx_traffic": "1000+",
-      "published": "Sat, 19 Dec 2026 22:40:00 -0800",
-      "news": [
-        {
-          "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219052600002"
-        },
-        {
-          "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389"
-        },
-        {
-          "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261220580159"
-        }
-      ]
-    },
-    {
-      "title": "포항시",
-      "approx_traffic": "500+",
-      "published": "Sat, 19 Dec 2026 22:20:00 -0800",
-      "news": [
-        {
-          "title": "구미시, 경북도 투자유치대상 6년 연속 수상",
+          "title": "고대생 2166명 '탄핵 규탄'…이병태 \"이재명 정권은 사실상 끝났다\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261220_0003916296"
-        },
-        {
-          "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
-          "source": "아주경제",
-          "url": "https://www.ajunews.com/view/20261220005059569"
-        },
-        {
-          "title": "포항시, 경북도 투자유치대상 3개 부문 석권…미래 신산업 중심지 부상",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2663064"
+          "url": "https://www.newsis.com/view/NISX20261219_0003915890"
         }
       ]
     },
     {
-      "title": "강원 fc",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 22:00:00 -0800",
+      "title": "피의자",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 06:00:00 -0800",
       "news": [
         {
-          "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+          "title": "특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피의자 조사",
           "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549"
         },
         {
-          "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/"
+          "title": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218157551004"
         },
         {
-          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950"
+          "title": "선관위 특검, 내일 허철훈 前사무총장 '공추비 의혹' 2차 조사",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916426"
         }
       ]
     },
     {
-      "title": "황우여",
-      "approx_traffic": "2000+",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
-      "news": [
-        {
-          "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2"
-        },
-        {
-          "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304"
-        },
-        {
-          "title": "국힘 전직 당대표들 \"분열로는 李정권 폭주 못막아\"...사당화 종식·대통합 강조",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/20/ZG44E4LSEFDUDOWJFUKA3BTVQM/"
-        }
-      ]
-    },
-    {
-      "title": "규제 완화",
-      "approx_traffic": "200+",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
-      "news": [
-        {
-          "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1220715"
-        },
-        {
-          "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
-          "source": "대한경제",
-          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881"
-        },
-        {
-          "title": "롯데렌터카, 신차 장기렌트 계약 기간 '최장 6년'으로 확대",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612170921192424"
-        }
-      ]
-    },
-    {
-      "title": "jersey vs italy",
+      "title": "dk",
       "approx_traffic": "100+",
-      "published": "Sat, 19 Dec 2026 21:50:00 -0800",
+      "published": "Sun, 20 Dec 2026 05:50:00 -0800",
       "news": [
         {
-          "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
-          "source": "NDTV Sports",
-          "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114"
+          "title": "Sonia Gandhi is like a ‘Rajmata’; harassment of such a leader does not befit democracy, says Karnataka Chief Minister D.K. Shivakumar",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/sonia-gandhi-is-like-a-rajmata-harassment-of-such-a-leader-does-not-befit-democracy-says-karnataka-chief-minister-dk-shivakumar/article71838001.ece"
         },
         {
-          "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
-          "source": "Cricketnmore",
-          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1"
+          "title": "1984 Riots \"Absolutely Wrong, Should Never Have Happened\": Priyanka Gandhi",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/india-news/1984-riots-absolutely-wrong-should-never-have-happened-priyanka-gandhi-12490068"
         },
         {
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/live-score/cricket/italy-jersey-live-cricket-scorecard-276114"
+          "title": "Voter before citizen? Delhi court orders FIR over Sonia Gandhi’s alleged 1980 electoral roll entry",
+          "source": "ThePrint",
+          "url": "https://theprint.in/judiciary/voter-before-citizen-delhi-court-orders-fir-over-sonia-gandhis-alleged-1980-electoral-roll-entry/3131328/"
+        }
+      ]
+    },
+    {
+      "title": "맨유 아스날",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 05:40:00 -0800",
+      "news": [
+        {
+          "title": "\"맨유가 강등당할 것 같냐고? NO\" 19위 추락한 라이벌 감싼 아르테타...\"내 눈에도, 코치들 눈에도 보였다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/"
+        },
+        {
+          "title": "\"아스널이 두려워할 만한 선수다\"…맨체스터 유나이티드 금쪽이가 강등권 탈출 이끌까? 英 매체 핵심 선수로 지목",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026121915452046055"
+        },
+        {
+          "title": "맨유, 아스날전 앞두고 팬들의 주의를 돌리다",
+          "source": "Laodong.vn",
+          "url": "https://ko.laodong.vn/bong-da-quoc-te/man-united-danh-lac-huong-nguoi-ham-mo-truoc-tran-gap-arsenal-1820057.ldo"
+        }
+      ]
+    },
+    {
+      "title": "브라이턴 대 입스위치",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "Brighton & Hove Albion vs Ipswich Town: Premier League preview, team news, stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6m2ld1481k7t"
+        },
+        {
+          "title": "Brighton vs Ipswich LIVE! Premier League match updates, news, score and how to watch and stream",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13610656/brighton-vs-ipswich-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream"
+        },
+        {
+          "title": "Preview: Brighton & Hove Albion vs. Ipswich Town - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/top-four-race/preview/brighton-vs-ipswich-prediction-team-news-lineups_611498.html"
+        }
+      ]
+    },
+    {
+      "title": "레이더",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "中 견제하는 日, 1250km 밖 외딴섬에 레이더 기지 짓는다",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1"
+        },
+        {
+          "title": "日, 오가사와라 지치지마 레이더 배치 타당성 조사",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1181217"
+        },
+        {
+          "title": "11층 높이 레이더 타워, 러 저고도 드론 잡는 '홀름' 공개",
+          "source": "데일리방산",
+          "url": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3580"
+        }
+      ]
+    },
+    {
+      "title": "파리바게뜨",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
+      "news": [
+        {
+          "title": "파리바게뜨, 19일 전 품목 10% 할인…20일엔 무료 선물 증정",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261219080031449"
+        },
+        {
+          "title": "파리바게뜨 ‘베리밤’, 홀리데이 케이크 사전예약 판매량 30% 차지",
+          "source": "메트로신문",
+          "url": "https://www.metroseoul.co.kr/article/20261220500263"
+        },
+        {
+          "title": "\"딸기 듬뿍 케이크 통했다\" 파리바게뜨 '베리밤', 예약 비중 30% 차지",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261218_0003915098"
+        }
+      ]
+    },
+    {
+      "title": "선덜랜드 대 크리스털 팰리스",
+      "approx_traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "토트넘 출신 작심 발언, 프리미어리그 향해 정면 항의…\"이건 재앙, 작은 구단들만 피해\" 프랭크 감독, 자료 6장 꺼냈다",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881"
+        },
+        {
+          "title": "토트넘서 못한 우승까지 단 두 걸음…팰리스 이끌고 준결승 오른 프랑크의 결연한 각오 \"승리 위해 전력 다할 것\"",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add"
+        },
+        {
+          "title": "‘팀버 결승골’ 크리스털 팰리스, 선덜랜드 꺾고 리그컵 4강",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2662117"
+        }
+      ]
+    },
+    {
+      "title": "노팅엄 포레스트 대 에버턴",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 리드를 유지할 수 있을까?",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the"
+        },
+        {
+          "title": "경기 프리뷰: 노팅엄 대 에버턴, 12월 20일 21시: 원정 경기의 부담감.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-nottingham-vs-everton-21h00-ngay-20-12-noi-lo-xa-nha"
+        }
+      ]
+    },
+    {
+      "title": "배달",
+      "approx_traffic": "500+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "news": [
+        {
+          "title": "배달 오토바이 막아선 ‘천룡인 아파트’···5년째 반복된 출입 갈등, 인권위 판단 달라질까",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612201519001"
+        },
+        {
+          "title": "“걸어서 15분 걸리는데”…라이더 배려없는 ‘갑질’ 청담르엘에 플랫폼 반응은",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/economy/12238394"
+        },
+        {
+          "title": "'배달 오토바이 금지' 아파트 갈등…로봇·픽업존 해법 찾는다",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219054900030"
         }
       ]
     }
