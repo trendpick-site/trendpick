@@ -1,177 +1,188 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-20T22:49:24+00:00",
+  "fetched_at": "2026-12-21T02:00:18+00:00",
   "items": [
     {
-      "title": "삼성e&a",
-      "approx_traffic": "500+",
-      "published": "Sun, 20 Dec 2026 13:30:00 -0800",
-      "news": [
-        {
-          "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122010427"
-        },
-        {
-          "title": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413"
-        },
-        {
-          "title": "\"삼성E&A, 그룹사 발주에 내년 매출 13조 추정\" 유안타證",
-          "source": "파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612201435109724"
-        }
-      ]
-    },
-    {
-      "title": "배당",
-      "approx_traffic": "10000+",
-      "published": "Sun, 20 Dec 2026 13:20:00 -0800",
-      "news": [
-        {
-          "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/stock/12238646"
-        },
-        {
-          "title": "늘어난 실적에 배당도 커진다...연말 배당투자 기대감 '솔솔'",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122011381416603"
-        },
-        {
-          "title": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122011931"
-        }
-      ]
-    },
-    {
-      "title": "klasemen arsenal vs manchester united f.c.",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 13:20:00 -0800",
-      "news": []
-    },
-    {
-      "title": "사랑이 온다",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 13:20:00 -0800",
-      "news": [
-        {
-          "title": "장재인, '사랑이 온다' OST 신곡 '눈빛' 발매…작사에도 참여",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853383"
-        },
-        {
-          "title": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257"
-        },
-        {
-          "title": "장재인, ‘사랑이 온다’ OST ‘눈빛’ 녹음실 비하인드 공개",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612201159003"
-        }
-      ]
-    },
-    {
-      "title": "자산",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 13:10:00 -0800",
-      "news": [
-        {
-          "title": "예보, ‘캄코시티’ 자산 14년만에 매각… 2132억 회수",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261221/135234999/2"
-        },
-        {
-          "title": "14년 악몽 이제 끝나나…3만6천명 부산저축銀 피해자, 추가 배당 길 열려",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1220771"
-        },
-        {
-          "title": "예보 ‘캄코시티’ 2132억 매각…與 “피해자 배당 서둘러야”",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261221.22004006629"
-        }
-      ]
-    },
-    {
-      "title": "마이클 조던",
+      "title": "조원태",
       "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 13:10:00 -0800",
+      "published": "Sun, 20 Dec 2026 16:50:00 -0800",
       "news": [
         {
-          "title": "“100만달러에 팔렸으면”…9세 소년의 조던 카드, 28년 뒤 555만달러에 낙찰",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/world/12238814"
+          "title": "370억 빌려 한진칼 최대주주 되찾은 조원태 : '3%룰'에 호반 이사회 진입 문 넓어졌다",
+          "source": "허프포스트코리아",
+          "url": "https://www.huffingtonpost.kr/article/263060"
         },
         {
-          "title": "9살 꼬마가 뽑은 마이클 조던 카드, 경매서 75억원에 팔려",
-          "source": "서울신문",
-          "url": "https://www.seoul.co.kr/news/international/2026/12/20/20261220500058"
-        },
-        {
-          "title": "조던 유니폼 조각 든 카드 한 장이 75억원…5년 새 두 배",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01922086645680488"
+          "title": "[초점] 산업은행 한진칼 지분 유지…'산은그룹' 출구 고민",
+          "source": "자본시장뉴스",
+          "url": "https://www.jabon.co.kr/news/articleView.html?idxno=10239"
         }
       ]
     },
     {
-      "title": "환희",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 13:00:00 -0800",
+      "title": "제네시스 gv90",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 16:40:00 -0800",
       "news": [
         {
-          "title": "환희, 곧 아빠 되나…무속인 \"딸의 기운이 있다\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261220_0003916319"
-        },
-        {
-          "title": "‘살림남’ 환희, 母 홀로 건강검진 소식에 서운함 토로…“청력 많이 망가져”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135230217/1"
-        },
-        {
-          "title": "45세 환희, 드디어 내년 결혼하나 “자식 운 있어”(‘살림남2’)",
+          "title": "국산 최고가 ‘회장님 車’ GV90 네오룬 타보니… 달리는 집무실 겸 일등석",
           "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GUYDONRWGA3DGM3CGE2WKYLCMY/"
+          "url": "https://www.chosun.com/economy/auto/2026/12/21/GLGALPBTTFBT5OEPVMZCEFNFQY/"
+        },
+        {
+          "title": "[시승기] 거대한 달항아리의 환대…제네시스 GV90 네오룬",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218001100003"
+        },
+        {
+          "title": "11년 전 정의선의 승부수, 현대차가 여기까지 왔다",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295955"
         }
       ]
     },
     {
-      "title": "해운대구",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 13:00:00 -0800",
-      "news": []
-    },
-    {
-      "title": "한남더힐아파트",
-      "approx_traffic": "100+",
-      "published": "Sun, 20 Dec 2026 13:00:00 -0800",
-      "news": []
-    },
-    {
-      "title": "로베르트 레반도프스키",
-      "approx_traffic": "200+",
-      "published": "Sun, 20 Dec 2026 12:50:00 -0800",
+      "title": "이진우",
+      "approx_traffic": "20000+",
+      "published": "Sun, 20 Dec 2026 16:30:00 -0800",
       "news": [
         {
-          "title": "레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612191141003"
+          "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920"
         },
         {
-          "title": "손흥민과 달라도 너무 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
-          "source": "포포투",
-          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485"
+          "title": "그것이 알고싶다 1516회 다시보기 : 비상한 천재의 추락 - 리트 만점자 AI 부정행위 의혹",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/culture/unansweredquestions/vod/55075/22000641411"
         },
         {
-          "title": "'민재야 내가 갈게'…'폴란드 레전드 ST' 뮌헨 복귀 가능성 시사! 'SON 절친' 부상 공백 메울까, \"나를 필요로 하면 기꺼이 도울 것\"",
-          "source": "네이트",
-          "url": "https://m.news.nate.com/view/20261218n23624"
+          "title": "리트냥이, 저서도 AI로 딸칵?…교수 “사용 확률 96%, 매우 높아”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/society/12238858"
+        }
+      ]
+    },
+    {
+      "title": "총학생회",
+      "approx_traffic": "2000+",
+      "published": "Sun, 20 Dec 2026 16:20:00 -0800",
+      "news": [
+        {
+          "title": "김상욱 \"조희대 탄핵, 정치도구로 쓰면 안 돼‥진영 싸움 무기 전락\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10002011_36911.html"
+        },
+        {
+          "title": "[전격시사] 김우영 더불어민주당 의원 - “사법부, 계엄 당시 헌법 수호위해 뭘 했나 질문해야…헌법 위 군림기관 없어” ‘조희대 탄핵’, 시국선언 확산",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743974"
+        },
+        {
+          "title": "“5000명 서강대교 건너 국회로” ⋯대학생 ‘탄핵 규탄’ 총궐기",
+          "source": "국민일보",
+          "url": "https://www.kmib.co.kr/article/20261221500036"
+        }
+      ]
+    },
+    {
+      "title": "한국산업인력공단",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:10:00 -0800",
+      "news": [
+        {
+          "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
+        },
+        {
+          "title": "산업인력공단 사이트도 해킹‥8만839명 개인정보 유출",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001935_36918.html"
+        },
+        {
+          "title": "국가직무능력표준·직무능력은행 회원 8만여명 휴대전화번호 등 유출",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/society/labor/1292866.html"
+        }
+      ]
+    },
+    {
+      "title": "인벤",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:10:00 -0800",
+      "news": []
+    },
+    {
+      "title": "인터엑스",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221033100008"
+        },
+        {
+          "title": "\"AI보다 샐러드가 낫다고?\"…공모주에 5.8조 몰린 뜻밖의 회사",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01328406645680816"
+        },
+        {
+          "title": "[특징주] 인터엑스, 코스닥 상장 첫날 공모가 대비 182% 급등",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/SA27G4O23RCWNBJWD7UHDTDQ3Q/"
+        }
+      ]
+    },
+    {
+      "title": "안랩",
+      "approx_traffic": "100+",
+      "published": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "news": [
+        {
+          "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1220864"
+        },
+        {
+          "title": "쉴 새 없는 AI 해킹에…보안株 안랩 10% 급등 ‘불기둥’ [줍줍리포트]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20129033"
+        },
+        {
+          "title": "석 달 만에 주가 7배 뛰었다…연말 증시 달군 '이 종목'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122119586"
+        }
+      ]
+    },
+    {
+      "title": "민생지원금",
+      "approx_traffic": "1000+",
+      "published": "Sun, 20 Dec 2026 15:50:00 -0800",
+      "news": []
+    },
+    {
+      "title": "중국",
+      "approx_traffic": "200+",
+      "published": "Sun, 20 Dec 2026 15:50:00 -0800",
+      "news": [
+        {
+          "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220031200083"
+        },
+        {
+          "title": "“중국과의 협력 피할 수 없어”…치열한 미·중 기술 경쟁, 한국 ‘어찌할꼬’",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/international/china/1292822.html"
+        },
+        {
+          "title": "미중 정상 ‘G20 빈손 회담’ 나흘 만에… 중국 주도 AI 국제기구 가동 ‘세 과시’",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/21/20261221030001"
         }
       ]
     }
