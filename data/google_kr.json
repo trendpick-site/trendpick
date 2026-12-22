@@ -1,225 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-22T15:50:36+00:00",
+  "fetched_at": "2026-12-22T21:25:43+00:00",
   "items": [
     {
-      "title": "두번째 시그널",
-      "approx_traffic": "100+",
-      "published": "Tue, 22 Dec 2026 06:30:00 -0800",
+      "title": "스페이스x 주가",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 12:20:00 -0800",
       "news": [
         {
-          "title": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12240448"
+          "title": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685"
         },
         {
-          "title": "이제훈의 가치…'두번째 시그널' 박해영의 '분노와 오열'",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261222000140"
+          "title": "머스크, 美아동 920만명에 스페이스X 2주씩 선물",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/People/article/all/20261223/135251042/2"
         },
         {
-          "title": "'두번째 시그널' 김혜수·이제훈, 안재홍과 조우진의 연결고리 포착",
-          "source": "국제뉴스",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788969"
+          "title": "머스크, 성탄 선물로 26조원 ‘스페이스X 주식’ 쐈다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612222000005"
         }
       ]
     },
     {
-      "title": "이차 전지",
+      "title": "중앙일보",
       "approx_traffic": "100+",
-      "published": "Tue, 22 Dec 2026 06:20:00 -0800",
+      "published": "Tue, 22 Dec 2026 12:10:00 -0800",
       "news": [
         {
-          "title": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222088300053"
+          "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2"
         },
         {
-          "title": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261221000347"
+          "title": "[M&A 캘린더][12월 21~25일] 중앙일보, 23일 5200억원 투자금 납입 예정 : 네이버 블로그",
+          "source": "Naver Blog",
+          "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224526246491&redirect=Dlog"
         },
         {
-          "title": "이철우 지사 \"내년 정책 화두는 AI·민생·세계화\"",
+          "title": "공정위, 다우키움·CJ의 중앙일보 인수 승인…\"경쟁제한성 없어\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261222_0003919562"
+          "url": "https://www.newsis.com/view/NISX20261222_0003919712"
         }
       ]
     },
     {
-      "title": "강원랜드",
+      "title": "인테르 대 라치오",
+      "approx_traffic": "500+",
+      "published": "Tue, 22 Dec 2026 12:00:00 -0800",
+      "news": [
+        {
+          "title": "세리에A 구단 가치 변동: 라치오 9440만 유로 급증, 유벤투스·인테르나치오날레 하락",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100101447"
+        },
+        {
+          "title": "인터 밀란과 라치오, 22일 산시로서 수페르코파 이탈리아나 격돌",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1184958"
+        },
+        {
+          "title": "세리에A: 라우타로 마르티네스, 라치오전서 수페르코파 이탈리아나 단독 최다 득점 기록 노린다",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100101555"
+        }
+      ]
+    },
+    {
+      "title": "황성빈",
+      "approx_traffic": "500+",
+      "published": "Tue, 22 Dec 2026 11:50:00 -0800",
+      "news": [
+        {
+          "title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822"
+        },
+        {
+          "title": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
+          "source": "일간스포츠",
+          "url": "https://isplus.com/article/view/isp202612220057"
+        },
+        {
+          "title": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/baseball/2403352.htm"
+        }
+      ]
+    },
+    {
+      "title": "x",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:30:00 -0800",
+      "news": [
+        {
+          "title": "X Is Down for Everyone",
+          "source": "Lifehacker",
+          "url": "https://lifehacker.com/tech/x-is-down-for-everyone"
+        },
+        {
+          "title": "X is down for thousands of users",
+          "source": "SFGATE",
+          "url": "https://www.sfgate.com/tech/article/x-down-22593787.php"
+        },
+        {
+          "title": "Is X Down? Outage Reports Briefly Surge Tuesday",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/"
+        }
+      ]
+    },
+    {
+      "title": "정청래",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 11:20:00 -0800",
+      "news": [
+        {
+          "title": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082"
+        },
+        {
+          "title": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261222000979"
+        },
+        {
+          "title": "정청래, ‘당원권 2년 정지’ 최민희와 사찰행···“마음 다잡고 왔다”",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612221622001"
+        }
+      ]
+    },
+    {
+      "title": "서영교",
       "approx_traffic": "100+",
-      "published": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "published": "Tue, 22 Dec 2026 09:40:00 -0800",
       "news": [
         {
-          "title": "\"오사카 리조트 개장시 강원랜드 44만명 이탈…규제 개선 필요\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222090600030"
+          "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12334289"
         },
         {
-          "title": "김도균 강원랜드 대표 \"K카지노, 국가 전략산업으로 육성해야\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/culture/2026/12/22/2026122210564250526"
+          "title": "국회측, 대법관 증인 신청… 曺측 “헌법-법률 정면 위반”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261223/135251243/2"
         },
         {
-          "title": "日 오사카 IR 개장 4년도 안 남아…GKL·강원랜드, 공동 대응 나서나",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261222_0003919763"
-        }
-      ]
-    },
-    {
-      "title": "자동차",
-      "approx_traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 06:00:00 -0800",
-      "news": [
-        {
-          "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222149400003"
-        },
-        {
-          "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
-          "source": "다나와 자동차",
-          "url": "https://auto.danawa.com/news/6091097"
-        },
-        {
-          "title": "‘2026 자동차인’에 박민우·정대진·양일영·정찬희",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/economy/car/1293229.html"
-        }
-      ]
-    },
-    {
-      "title": "지휘관",
-      "approx_traffic": "100+",
-      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
-      "news": [
-        {
-          "title": "[기고] \"부하 지적하기 겁납니다\"… 흔들리는 軍 지휘권 바로 세워야",
+          "title": "조희대측, 답변서에 고서 인용... \"당 태종은 분노 참고 법 따랐다\"",
           "source": "조선일보",
-          "url": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/"
-        },
-        {
-          "title": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222175700079"
-        },
-        {
-          "title": "악시오스 기자 \"미군, 21일 이라크서 이란 측 겨냥 공습 단행\"",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450682"
+          "url": "https://www.chosun.com/national/court_law/2026/12/22/6WVSFHGAFJBSRJK3KRW4BRIVGE/"
         }
       ]
     },
     {
-      "title": "hlb이노베이션",
+      "title": "푸바오",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 09:20:00 -0800",
+      "news": [
+        {
+          "title": "중국 돌아간 ‘푸바오’ 동생들 영상 공개…“식욕 늘고 경계심 줄어”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8745885"
+        },
+        {
+          "title": "중국 돌아간 '푸바오' 동생 판다들 영상 공개…\"새로운 환경 적응\"",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905576"
+        },
+        {
+          "title": "중국 간 루이·후이바오 일주일…“식욕 되찾고 적응 중”",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261222070345000"
+        }
+      ]
+    },
+    {
+      "title": "국내총생산",
+      "approx_traffic": "500+",
+      "published": "Tue, 22 Dec 2026 07:40:00 -0800",
+      "news": [
+        {
+          "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257"
+        },
+        {
+          "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612222243001"
+        },
+        {
+          "title": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919910"
+        }
+      ]
+    },
+    {
+      "title": "일본 지진",
       "approx_traffic": "100+",
-      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
+      "published": "Tue, 22 Dec 2026 07:30:00 -0800",
       "news": [
         {
-          "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427"
+          "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612211501011"
         },
         {
-          "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20129515"
+          "title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12240835"
         },
         {
-          "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612224492i"
-        }
-      ]
-    },
-    {
-      "title": "sri lanka vs india",
-      "approx_traffic": "2000+",
-      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
-      "news": [
-        {
-          "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview"
-        },
-        {
-          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international"
-        },
-        {
-          "title": "Axar Patel’s 4/26 restricts Sri Lanka to 168/8 in first T20I",
-          "source": "The News Mill",
-          "url": "https://thenewsmill.com/2026/12/axar-patels-4-26-restricts-sri-lanka-to-168-8-in-first-t20i/"
-        }
-      ]
-    },
-    {
-      "title": "송지효",
-      "approx_traffic": "200+",
-      "published": "Tue, 22 Dec 2026 04:40:00 -0800",
-      "news": [
-        {
-          "title": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612221535003"
-        },
-        {
-          "title": "송지효 전 소속사 대표 체납액 2억9400만원…정산금 9억8400만원 판결",
-          "source": "www.diarypoint.com",
-          "url": "https://www.diarypoint.com/news/articleView.html?idxno=8444"
-        },
-        {
-          "title": "`송지효 정산금 미지급` 前 소속사 대표, 국세 2억9400만원 체납자 명단에…[MD이슈]",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2026122215542016326"
-        }
-      ]
-    },
-    {
-      "title": "정유미",
-      "approx_traffic": "200+",
-      "published": "Tue, 22 Dec 2026 04:30:00 -0800",
-      "news": [
-        {
-          "title": "유인영, 첫 손님 ‘강타♥’ 정유미에 긴장 “오자마자 욕할 것 같아”",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261221/135243004/1"
-        },
-        {
-          "title": "유인영 크리스마스 홈파티, 고속터미널서 트리 용품 쇼핑부터 무알콜 칵테일 제조까지",
-          "source": "팸타임스 FAM Times",
-          "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707369"
-        },
-        {
-          "title": "'7년째 공개 열애' 강타·정유미, 결혼설 제기… 왼손 약지 반지 포착",
-          "source": "한국일보",
-          "url": "https://www.hankookilbo.com/news/article/A2026121613240000946"
-        }
-      ]
-    },
-    {
-      "title": "부천 하나은행",
-      "approx_traffic": "200+",
-      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
-      "news": [
-        {
-          "title": "[엠빅뉴스] 입국 사흘 만의 데뷔전! 강렬했던 델라로사!!",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/original/mbig/10002398_29041.html"
-        },
-        {
-          "title": "새 얼굴 델라로사 12점 6리바운드…여자농구 신한은행 단독 선두",
+          "title": "규모 7.4 지진 후 '주의' 발령 홋카이도…휴대용 난로 판매 5배↑(종합)",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221166100007"
-        },
-        {
-          "title": "'25점차 대패' 이상범 감독 쓴소리 \"2점 성공률 30%대, 이러면 시즌 내내 힘들어→부상 복귀도 무소용\" [부천 현장]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/21/2026122121321947327"
+          "url": "https://www.yna.co.kr/view/AKR20261221080551009"
         }
       ]
     }
