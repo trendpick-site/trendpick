@@ -1,220 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-22T07:56:36+00:00",
+  "fetched_at": "2026-12-22T15:50:36+00:00",
   "items": [
     {
-      "title": "이승환",
-      "approx_traffic": "1000+",
-      "published": "Mon, 21 Dec 2026 22:40:00 -0800",
-      "news": [
-        {
-          "title": "이승환, \"이혼이나 당하고\" 글 올린 윤서인 상대 손배소 패소",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222120700004"
-        },
-        {
-          "title": "이승환, “이혼이나 당하고” 윤서인에 5000만원 손배소 냈지만 패소",
-          "source": "주간조선",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60978"
-        },
-        {
-          "title": "가수 이승환, “이혼이나 당하고” 글 올린 윤서인 상대 손배소 1심 패소",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612221502001"
-        }
-      ]
-    },
-    {
-      "title": "여자 야구",
+      "title": "두번째 시그널",
       "approx_traffic": "100+",
-      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
+      "published": "Tue, 22 Dec 2026 06:30:00 -0800",
       "news": [
         {
-          "title": "꿈 찾아 미국으로… 방망이가 불타오르네",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/22/VYSGFHG65JDGBOMHYMGGHLX5K4/"
+          "title": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12240448"
         },
         {
-          "title": "박주아 美 여자야구 첫 시즌 타율 4할…재계약 완료",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1186443"
+          "title": "이제훈의 가치…'두번째 시그널' 박해영의 '분노와 오열'",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261222000140"
         },
         {
-          "title": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122211594597679"
+          "title": "'두번째 시그널' 김혜수·이제훈, 안재홍과 조우진의 연결고리 포착",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788969"
         }
       ]
     },
     {
-      "title": "lig 디펜스&에어로스페이스",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "한 달여 만에 29만→45만원…70% 폭락에 던진 개미들 '통곡' [종목+]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122245926"
-        },
-        {
-          "title": "특징주, LIG디펜스앤에어로스페이스-우주항공산업(누리호/인공위성 등) 테마 상승세에 10.51% ↑",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1221700"
-        },
-        {
-          "title": "방산 호황 탄 한화에어로스페이스, 연초 최대 5000억 조달",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/Read?newsId=03335766645680816"
-        }
-      ]
-    },
-    {
-      "title": "삼성 엑시노스",
+      "title": "이차 전지",
       "approx_traffic": "100+",
-      "published": "Mon, 21 Dec 2026 22:10:00 -0800",
+      "published": "Tue, 22 Dec 2026 06:20:00 -0800",
       "news": [
         {
-          "title": "갤럭시S27 시리즈 중 가장 인기 끌 모델은?…울트라 압도적 1위",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261222083634"
-        },
-        {
-          "title": "삼성전자, 2세대 2나노 `엑시노스 2700` 공식 공개… SbS 패키징으로 발열 잡았다",
-          "source": "디지털데일리",
-          "url": "https://www.ddaily.co.kr/page/view/2026122215245914221"
-        },
-        {
-          "title": "갤럭시S28 엑시노스 전환에 힘 실리나…차세대 스냅드래곤 메모리 성능 후퇴설",
-          "source": "케이벤치",
-          "url": "https://kbench.com/?q=node/284342"
-        }
-      ]
-    },
-    {
-      "title": "종합병원",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 22:10:00 -0800",
-      "news": [
-        {
-          "title": "강원 상급종합병원 소요병상 감축⋯강원의료 사막지대 되나",
-          "source": "강원일보",
-          "url": "https://www.kwnews.co.kr/article/20261221501089"
-        },
-        {
-          "title": "6기 상종 결과 나오면 소송전?…병원계 '폭풍전야'",
-          "source": "청년의사",
-          "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045674"
-        },
-        {
-          "title": "아주대·가천대·인하대, ‘빅5’보다 높은 평가… 상급종합병원 판도 바뀌나",
-          "source": "헬스조선",
-          "url": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801313.html"
-        }
-      ]
-    },
-    {
-      "title": "공원",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "구로구, 새해 첫날 매봉산서 해맞이 행사",
+          "title": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222021000004"
+          "url": "https://www.yna.co.kr/view/AKR20261222088300053"
         },
         {
-          "title": "붉은 양의 해…서울서 새해 첫 일출 어디서 볼까",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612221401001"
+          "title": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261221000347"
         },
         {
-          "title": "[패트롤] 세종시-공주시-충남역사문화연구원",
-          "source": "에너지경제신문",
-          "url": "https://m.ekn.kr/view.php?key=20261221022146021"
-        }
-      ]
-    },
-    {
-      "title": "공공기관",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 22:00:00 -0800",
-      "news": [
-        {
-          "title": "公기관 이전 발표·북항 돔 실사…23일 ‘운명의 날’",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.22001007083"
-        },
-        {
-          "title": "시민단체 \"공공기관 지방이전, 균형발전의 촉매 돼야\"",
+          "title": "이철우 지사 \"내년 정책 화두는 AI·민생·세계화\"",
           "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261222_0003919356"
-        },
-        {
-          "title": "[2027 경제정책] 2차 공공기관 이전 본격화…지방주도 성장 가속",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221120100003"
+          "url": "https://www.newsis.com/view/NISX20261222_0003919562"
         }
       ]
     },
     {
-      "title": "장동혁",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 21:40:00 -0800",
+      "title": "강원랜드",
+      "approx_traffic": "100+",
+      "published": "Tue, 22 Dec 2026 06:10:00 -0800",
       "news": [
         {
-          "title": "국힘 원로들 “통합하라” “철없는 발언” 지적에도 꿈쩍않은 장동혁…얼굴 붉히며 끝나",
+          "title": "\"오사카 리조트 개장시 강원랜드 44만명 이탈…규제 개선 필요\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222090600030"
+        },
+        {
+          "title": "김도균 강원랜드 대표 \"K카지노, 국가 전략산업으로 육성해야\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/culture/2026/12/22/2026122210564250526"
+        },
+        {
+          "title": "日 오사카 IR 개장 4년도 안 남아…GKL·강원랜드, 공동 대응 나서나",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919763"
+        }
+      ]
+    },
+    {
+      "title": "자동차",
+      "approx_traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 06:00:00 -0800",
+      "news": [
+        {
+          "title": "2026 자동차인 혁신상에 현대차그룹 박민우 사장",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222149400003"
+        },
+        {
+          "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+          "source": "다나와 자동차",
+          "url": "https://auto.danawa.com/news/6091097"
+        },
+        {
+          "title": "‘2026 자동차인’에 박민우·정대진·양일영·정찬희",
           "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1293160.html"
-        },
-        {
-          "title": "김무성·이재오 ‘대통합’ 촉구…장동혁 “싸움 동력 떨어뜨려” 신경전",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/"
-        },
-        {
-          "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없다\"‥보수 통합 촉구",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10002306_36911.html"
+          "url": "https://www.hani.co.kr/arti/economy/car/1293229.html"
         }
       ]
     },
     {
-      "title": "다산정약용함",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "title": "지휘관",
+      "approx_traffic": "100+",
+      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
       "news": [
         {
-          "title": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
+          "title": "[기고] \"부하 지적하기 겁납니다\"… 흔들리는 軍 지휘권 바로 세워야",
           "source": "조선일보",
-          "url": "https://www.chosun.com/economy/industry-company/2026/12/22/GUKBX43HZFATHJZVSTU7NHTM6Q/"
+          "url": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/"
         },
         {
-          "title": "[영상] 미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도",
+          "title": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222149600704"
+          "url": "https://www.yna.co.kr/view/AKR20261222175700079"
         },
         {
-          "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1"
+          "title": "악시오스 기자 \"미군, 21일 이라크서 이란 측 겨냥 공습 단행\"",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450682"
         }
       ]
     },
     {
-      "title": "김민우",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 21:20:00 -0800",
+      "title": "hlb이노베이션",
+      "approx_traffic": "100+",
+      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
       "news": [
         {
-          "title": "한화가 기다리는 김민우 “한 이닝, 아니 공 한 개라도 던지고 싶다”",
-          "source": "중앙일보",
-          "url": "https://www.joongang.co.kr/article/25489558"
+          "title": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427"
         },
         {
-          "title": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261221070234680"
+          "title": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20129515"
+        },
+        {
+          "title": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612224492i"
+        }
+      ]
+    },
+    {
+      "title": "sri lanka vs india",
+      "approx_traffic": "2000+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "news": [
+        {
+          "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international"
+        },
+        {
+          "title": "Axar Patel’s 4/26 restricts Sri Lanka to 168/8 in first T20I",
+          "source": "The News Mill",
+          "url": "https://thenewsmill.com/2026/12/axar-patels-4-26-restricts-sri-lanka-to-168-8-in-first-t20i/"
+        }
+      ]
+    },
+    {
+      "title": "송지효",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:40:00 -0800",
+      "news": [
+        {
+          "title": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612221535003"
+        },
+        {
+          "title": "송지효 전 소속사 대표 체납액 2억9400만원…정산금 9억8400만원 판결",
+          "source": "www.diarypoint.com",
+          "url": "https://www.diarypoint.com/news/articleView.html?idxno=8444"
+        },
+        {
+          "title": "`송지효 정산금 미지급` 前 소속사 대표, 국세 2억9400만원 체납자 명단에…[MD이슈]",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2026122215542016326"
+        }
+      ]
+    },
+    {
+      "title": "정유미",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:30:00 -0800",
+      "news": [
+        {
+          "title": "유인영, 첫 손님 ‘강타♥’ 정유미에 긴장 “오자마자 욕할 것 같아”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261221/135243004/1"
+        },
+        {
+          "title": "유인영 크리스마스 홈파티, 고속터미널서 트리 용품 쇼핑부터 무알콜 칵테일 제조까지",
+          "source": "팸타임스 FAM Times",
+          "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707369"
+        },
+        {
+          "title": "'7년째 공개 열애' 강타·정유미, 결혼설 제기… 왼손 약지 반지 포착",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026121613240000946"
+        }
+      ]
+    },
+    {
+      "title": "부천 하나은행",
+      "approx_traffic": "200+",
+      "published": "Tue, 22 Dec 2026 04:10:00 -0800",
+      "news": [
+        {
+          "title": "[엠빅뉴스] 입국 사흘 만의 데뷔전! 강렬했던 델라로사!!",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/original/mbig/10002398_29041.html"
+        },
+        {
+          "title": "새 얼굴 델라로사 12점 6리바운드…여자농구 신한은행 단독 선두",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221166100007"
+        },
+        {
+          "title": "'25점차 대패' 이상범 감독 쓴소리 \"2점 성공률 30%대, 이러면 시즌 내내 힘들어→부상 복귀도 무소용\" [부천 현장]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/21/2026122121321947327"
         }
       ]
     }
