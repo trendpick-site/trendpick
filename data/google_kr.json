@@ -1,220 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2026-12-22T01:21:58+00:00",
+  "fetched_at": "2026-12-22T07:56:36+00:00",
   "items": [
     {
-      "title": "샬럿 대 필라데피아",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 16:10:00 -0800",
+      "title": "이승환",
+      "approx_traffic": "1000+",
+      "published": "Mon, 21 Dec 2026 22:40:00 -0800",
       "news": [
         {
-          "title": "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week"
-        },
-        {
-          "title": "Joel Embiid to miss Monday’s game with ankle injury, will be re-evaluated in a week",
-          "source": "Inquirer.com",
-          "url": "https://www.inquirer.com/sixers/joel-embiid-injury-report-ankle-re-evaluated-week-20261220.html"
-        },
-        {
-          "title": "76ers C Joel Embiid reportedly out at least 1 week with ankle injury, won't play vs. Lakers on Christmas",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/76ers-c-joel-embiid-reportedly-out-at-least-1-week-with-ankle-injury-wont-play-vs-lakers-on-christmas-221414480.html"
-        }
-      ]
-    },
-    {
-      "title": "fc 파말리카오 대 fc 포르투",
-      "approx_traffic": "100+",
-      "published": "Mon, 21 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "Licensable picture: Lawmakers depart Congress after final House vote of the year in Washington",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/lawmakers-depart-congress-after-final-house-vote-of-the-year-in-washington/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk5DUEFYOVdHOA"
-        },
-        {
-          "title": "Licensable picture: Protest to demand an end to ICE enforcement operations at airports, in San Francisco",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/protest-to-demand-an-end-to-ice-enforcement-operations-at-airports-in-san-francisco/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFENFVXSg"
-        },
-        {
-          "title": "Licensable picture: SpaceX launches the 16th flight of its Starship spacecraft at their launch complex in Starbase",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/spacex-launches-the-16th-flight-of-its-starship-spacecraft-at-their-launch-complex-in-starbase/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxDUEFHMVo1OQ"
-        }
-      ]
-    },
-    {
-      "title": "동지날",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 16:10:00 -0800",
-      "news": [
-        {
-          "title": "동지 하루 앞둔 삼광사, 팥죽 나눔 준비",
+          "title": "이승환, \"이혼이나 당하고\" 글 올린 윤서인 상대 손배소 패소",
           "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/PYH20261221164600051"
+          "url": "https://www.yna.co.kr/view/AKR20261222120700004"
         },
         {
-          "title": "[포토뉴스]불심으로 빚는 ‘동지 팥죽’ 새알심",
+          "title": "이승환, “이혼이나 당하고” 윤서인에 5000만원 손배소 냈지만 패소",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60978"
+        },
+        {
+          "title": "가수 이승환, “이혼이나 당하고” 글 올린 윤서인 상대 손배소 1심 패소",
           "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/20261221204500A"
-        },
-        {
-          "title": "오늘은 중동지, 팥죽·팥떡 먹는 이유",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2663681"
+          "url": "https://www.khan.co.kr/article/202612221502001"
         }
       ]
     },
     {
-      "title": "애덤 백",
-      "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 16:00:00 -0800",
-      "news": [
-        {
-          "title": "'사토시로 지목됐던' 애덤 백 \"사토시 110만개 비트코인 옮길 것\"",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04621526645680816&mediaCodeNo=257"
-        },
-        {
-          "title": "코브라, 사토시 비트코인(BTC) 110만개 이동이 최선이라며…동결·재산권 논쟁 재점화",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853421"
-        },
-        {
-          "title": "비트코인의 양자 보험, 가입은 자유지만 청구서는 함께 받는다",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://contents.premium.naver.com/joosikstudy/coinschool/contents/261222083326861fs"
-        }
-      ]
-    },
-    {
-      "title": "아리엘 후라도",
+      "title": "여자 야구",
       "approx_traffic": "100+",
-      "published": "Mon, 21 Dec 2026 15:40:00 -0800",
+      "published": "Mon, 21 Dec 2026 22:20:00 -0800",
       "news": [
         {
-          "title": "'쉽지 않다'던 후라도·디아즈 재계약, 삼성은 어떻게 붙잡았나",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/sports/baseball/6393388"
-        },
-        {
-          "title": "6700만 원에 프로 데뷔→팔꿈치 수술→한국서 67억 벌었다…美 매체가 주목한 후라도의 인생 역전",
+          "title": "꿈 찾아 미국으로… 방망이가 불타오르네",
           "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/20/GVTDANDGGQZDIYTCMFRTGYZYGA/"
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/22/VYSGFHG65JDGBOMHYMGGHLX5K4/"
         },
         {
-          "title": "삼성, 우승 주역 후라도·디아즈 모두 붙잡았다… 2027시즌 동행 확정",
-          "source": "금강일보",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200247"
+          "title": "박주아 美 여자야구 첫 시즌 타율 4할…재계약 완료",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1186443"
+        },
+        {
+          "title": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122211594597679"
         }
       ]
     },
     {
-      "title": "에일리",
-      "approx_traffic": "5000+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
-      "news": [
-        {
-          "title": "에일리·최시훈, 결혼 1년8개월 만에 파경…“서로의 앞날 응원”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261222/135243862/1"
-        },
-        {
-          "title": "에일리, '솔로지옥' 최시훈과 결혼 2년여 만에 이혼 \"합의하에 마무리\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6394489"
-        }
-      ]
-    },
-    {
-      "title": "군산시",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
-      "news": [
-        {
-          "title": "군산항, 해상풍력 기자재 수송 기지로…1천200억원 민간 투자",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221099400055"
-        },
-        {
-          "title": "정부, 해상풍력 경쟁력 강화 전략 마련…비용절감·공급망 육성 추진",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261222_0003918595"
-        },
-        {
-          "title": "불어난 사업비에 전력망 병목…12차 전기본까지 ‘흔들’",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20129376"
-        }
-      ]
-    },
-    {
-      "title": "수도권 광역급행철도",
-      "approx_traffic": "500+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
-      "news": [
-        {
-          "title": "성동구 \"GTX-C노선 왕십리역 대합실 지하화해야\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261221051500004"
-        },
-        {
-          "title": "GTX-C 왕십리역 대합실 갈등…권익위, 조정 추진",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261221_0003917828"
-        },
-        {
-          "title": "유보화 성동구청장 “GTX-C 왕십리역 대합실 지하화해야” [메트로]",
-          "source": "이투데이",
-          "url": "https://www.etoday.co.kr/news/view/2663375"
-        }
-      ]
-    },
-    {
-      "title": "랜스 헨릭슨",
+      "title": "lig 디펜스&에어로스페이스",
       "approx_traffic": "200+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
+      "published": "Mon, 21 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261222005300075"
+          "title": "한 달여 만에 29만→45만원…70% 폭락에 던진 개미들 '통곡' [종목+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122245926"
         },
         {
-          "title": "’에이리언’·’터미네이터’…다작 할리우드 배우 랜스 헨릭슨 별세",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261222084240Up0"
+          "title": "특징주, LIG디펜스앤에어로스페이스-우주항공산업(누리호/인공위성 등) 테마 상승세에 10.51% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1221700"
         },
         {
-          "title": "‘에이리언 2’·‘밀레니엄’ 랜스 헨릭슨 별세…향년 86세",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261222/135243978/1"
+          "title": "방산 호황 탄 한화에어로스페이스, 연초 최대 5000억 조달",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/Read?newsId=03335766645680816"
         }
       ]
     },
     {
-      "title": "골프장",
+      "title": "삼성 엑시노스",
       "approx_traffic": "100+",
-      "published": "Mon, 21 Dec 2026 15:30:00 -0800",
+      "published": "Mon, 21 Dec 2026 22:10:00 -0800",
       "news": [
         {
-          "title": "해남군 화원면 파크골프장 개장… 지역민 여가·화합의 장 활짝",
-          "source": "서울뉴스통신",
-          "url": "https://www.snakorea.com/news/articleView.html?idxno=1073692"
+          "title": "갤럭시S27 시리즈 중 가장 인기 끌 모델은?…울트라 압도적 1위",
+          "source": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261222083634"
         },
         {
-          "title": "대상에 일동레이크·파인비치…절경이 빚어낸 ‘코스의 품격’",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20129452"
+          "title": "삼성전자, 2세대 2나노 `엑시노스 2700` 공식 공개… SbS 패키징으로 발열 잡았다",
+          "source": "디지털데일리",
+          "url": "https://www.ddaily.co.kr/page/view/2026122215245914221"
         },
         {
-          "title": "롯데리조트, 새해 맞이 객실 최대 28% 할인 '럭키 뉴 이어' 실시",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261222000082"
+          "title": "갤럭시S28 엑시노스 전환에 힘 실리나…차세대 스냅드래곤 메모리 성능 후퇴설",
+          "source": "케이벤치",
+          "url": "https://kbench.com/?q=node/284342"
+        }
+      ]
+    },
+    {
+      "title": "종합병원",
+      "approx_traffic": "500+",
+      "published": "Mon, 21 Dec 2026 22:10:00 -0800",
+      "news": [
+        {
+          "title": "강원 상급종합병원 소요병상 감축⋯강원의료 사막지대 되나",
+          "source": "강원일보",
+          "url": "https://www.kwnews.co.kr/article/20261221501089"
+        },
+        {
+          "title": "6기 상종 결과 나오면 소송전?…병원계 '폭풍전야'",
+          "source": "청년의사",
+          "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045674"
+        },
+        {
+          "title": "아주대·가천대·인하대, ‘빅5’보다 높은 평가… 상급종합병원 판도 바뀌나",
+          "source": "헬스조선",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801313.html"
+        }
+      ]
+    },
+    {
+      "title": "공원",
+      "approx_traffic": "200+",
+      "published": "Mon, 21 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "구로구, 새해 첫날 매봉산서 해맞이 행사",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222021000004"
+        },
+        {
+          "title": "붉은 양의 해…서울서 새해 첫 일출 어디서 볼까",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612221401001"
+        },
+        {
+          "title": "[패트롤] 세종시-공주시-충남역사문화연구원",
+          "source": "에너지경제신문",
+          "url": "https://m.ekn.kr/view.php?key=20261221022146021"
+        }
+      ]
+    },
+    {
+      "title": "공공기관",
+      "approx_traffic": "200+",
+      "published": "Mon, 21 Dec 2026 22:00:00 -0800",
+      "news": [
+        {
+          "title": "公기관 이전 발표·북항 돔 실사…23일 ‘운명의 날’",
+          "source": "국제신문",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.22001007083"
+        },
+        {
+          "title": "시민단체 \"공공기관 지방이전, 균형발전의 촉매 돼야\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919356"
+        },
+        {
+          "title": "[2027 경제정책] 2차 공공기관 이전 본격화…지방주도 성장 가속",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221120100003"
+        }
+      ]
+    },
+    {
+      "title": "장동혁",
+      "approx_traffic": "500+",
+      "published": "Mon, 21 Dec 2026 21:40:00 -0800",
+      "news": [
+        {
+          "title": "국힘 원로들 “통합하라” “철없는 발언” 지적에도 꿈쩍않은 장동혁…얼굴 붉히며 끝나",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/politics/politics_general/1293160.html"
+        },
+        {
+          "title": "김무성·이재오 ‘대통합’ 촉구…장동혁 “싸움 동력 떨어뜨려” 신경전",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/"
+        },
+        {
+          "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없다\"‥보수 통합 촉구",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10002306_36911.html"
+        }
+      ]
+    },
+    {
+      "title": "다산정약용함",
+      "approx_traffic": "200+",
+      "published": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "news": [
+        {
+          "title": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/industry-company/2026/12/22/GUKBX43HZFATHJZVSTU7NHTM6Q/"
+        },
+        {
+          "title": "[영상] 미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222149600704"
+        },
+        {
+          "title": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1"
+        }
+      ]
+    },
+    {
+      "title": "김민우",
+      "approx_traffic": "200+",
+      "published": "Mon, 21 Dec 2026 21:20:00 -0800",
+      "news": [
+        {
+          "title": "한화가 기다리는 김민우 “한 이닝, 아니 공 한 개라도 던지고 싶다”",
+          "source": "중앙일보",
+          "url": "https://www.joongang.co.kr/article/25489558"
+        },
+        {
+          "title": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
+          "source": "미주중앙일보",
+          "url": "https://www.koreadaily.com/article/20261221070234680"
         }
       ]
     }
