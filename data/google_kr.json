@@ -1,220 +1,225 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2027-01-02T13:44:53+00:00",
+  "fetched_at": "2027-01-02T19:24:03+00:00",
   "items": [
     {
-      "title": "lotto",
-      "approx_traffic": "100+",
-      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
+      "title": "브라이턴 & 호브 앨비언 fc 대 맨유",
+      "approx_traffic": "5000+",
+      "published": "Sat, 2 Jan 2027 09:20:00 -0800",
       "news": [
         {
-          "title": "10 winners each claim 3.17 billion won in Korea Lotto draw",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-society/2027/01/02/J2LFDC3R6FFVREP6SY2QPWKGCQ/"
-        },
-        {
-          "title": "‘₩3.17 Billion Jackpot’: 10 Lotto 6/45 First-Prize Winners Emerge at Once; 76 Second-Prize Winners Get ₩69.54 Million Each",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/en/society/12248061"
-        },
-        {
-          "title": "New Year's First Lotto Draw Has 10 First-Prize Tickets, Each Worth $2.38M",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/en/national/1000025285"
-        }
-      ]
-    },
-    {
-      "title": "맨유 브라이튼",
-      "approx_traffic": "1000+",
-      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
-      "news": [
-        {
-          "title": "[오피셜]맨체스터 유나이티드 또또 최악의 '공식발표' 나왔다! 줄줄이 부상 OUT→안드레이 산투스 경고 누적 이탈 '한숨'",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2027-01-01/202701010100005130000223"
-        },
-        {
-          "title": "`두 얼굴의` 맨유, 아직 안심하긴 이르다! EPL 원정 첫 승 도전…`3위` 브라이턴 넘을까",
-          "source": "마이데일리",
-          "url": "https://mydaily.co.kr/page/view/2027010115230753118"
-        },
-        {
-          "title": "브루노 페르난데스, 브라이튼전 16경기 6골 4도움",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/article/100115857"
-        }
-      ]
-    },
-    {
-      "title": "박하선",
-      "approx_traffic": "200+",
-      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
-      "news": [
-        {
-          "title": "박하선, 스태프에 '샤넬' 뿌렸다..\"샤넬은 나눠야지\" 통큰 선물 플렉스",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GMZDQNRSMU4TEZLEGUYDMYZRHE/"
-        },
-        {
-          "title": "‘명품 사랑’ 박하선, 스태프에 통 큰 샤넬 선물…얼마인지 보니?",
-          "source": "스포츠서울",
-          "url": "https://www.sportsseoul.com/news/read/1660112"
-        },
-        {
-          "title": "박하선, 스태프들에 연말 선물 제대로 쐈다…“샤넬은 나눠야지” [IS하이컷]",
-          "source": "일간스포츠",
-          "url": "https://isplus.com/article/view/isp202701010047"
-        }
-      ]
-    },
-    {
-      "title": "이낙연",
-      "approx_traffic": "100+",
-      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
-      "news": [
-        {
-          "title": "이낙연 \"한준호 임명·박상용 면직은 李 공소취소 빌드업\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2027/01/02/KWM5LQTCIFFERN4MKQKIYQGM7Y/"
-        },
-        {
-          "title": "제3지대서 유튜브 키운 이낙연, 시사 대담 진행자로…4일 저녁 법률방송 첫 방영",
-          "source": "www.dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12103470"
-        },
-        {
-          "title": "이낙연 전 국무총리 방송 진행…“호남 민심이 바뀌고 있다”",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1223467"
-        }
-      ]
-    },
-    {
-      "title": "쿠팡 플레이",
-      "approx_traffic": "100+",
-      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
-      "news": [
-        {
-          "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270102019500005"
-        },
-        {
-          "title": "25년 만에 드라마로 돌아온 해리포터, HBO에 '마법' 부렸다",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/world/2027/01/01/2026123114034546968"
-        }
-      ]
-    },
-    {
-      "title": "라요 대 아틀레티코",
-      "approx_traffic": "10000+",
-      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
-      "news": [
-        {
-          "title": "'이강인 새해 첫 골 미뤄질까?' 아틀레티코, 이강인 선발 제외...바예카노전 벤치서 대기한다 [공식발표]",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/sports/football/2027/01/02/HFQTQMDBGAZGCNRXMIZDIMJUMY/"
-        },
-        {
-          "title": "이강인부터 손흥민까지…정미년 주목할 스타는[2027 한국축구②]",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261231_0003931221"
-        },
-        {
-          "title": "‘새해 첫 골 정조준!’ 이강인, 라요전 선발 출격 유력…시메오네 감독 신뢰 이어간다",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/sports/2027/01/02/202701021741774214O"
-        }
-      ]
-    },
-    {
-      "title": "로또1257",
-      "approx_traffic": "1000+",
-      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
-      "news": [
-        {
-          "title": "[속보] 올해 첫 로또 1등 31억7천원씩…대박 명당 10곳 공개",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20270102580119"
-        },
-        {
-          "title": "1257회 로또 1등 10명…당첨금 각 31억7천만원(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270102069800002"
-        },
-        {
-          "title": "로또 1등 당첨번호 ‘3, 6, 15, 25, 35, 42’…보너스 ‘21’",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202701022102001"
-        }
-      ]
-    },
-    {
-      "title": "brighton đấu với man utd",
-      "approx_traffic": "500+",
-      "published": "Sat, 2 Jan 2027 03:50:00 -0800",
-      "news": [
-        {
-          "title": "Ngoại hạng Anh: Bruno Fernandes có 6 bàn và 4 kiến tạo trong 16 trận gặp Brighton",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/vi/article/100115857"
-        },
-        {
-          "title": "Brighton 1-0 Man United: De Cuyper gieo sầu cho Quỷ đỏ",
-          "source": "yeuthethao.net.vn",
-          "url": "https://yeuthethao.net.vn/brighton-1-0-man-united-de-cuyper-gieo-sau-cho-quy-do-d908570.html"
-        },
-        {
-          "title": "Pochettino cảnh báo MU trước chuyến làm khách Brighton",
-          "source": "Bongda24h",
-          "url": "https://bongda24h.vn/bong-da-anh/pochettino-canh-bao-mu-truoc-chuyen-lam-khach-brighton-172-468577.html"
-        }
-      ]
-    },
-    {
-      "title": "brighton vs man utd",
-      "approx_traffic": "2000+",
-      "published": "Sat, 2 Jan 2027 03:40:00 -0800",
-      "news": [
-        {
-          "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "title": "Match Summary",
           "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+          "url": "https://www.bbc.com/sport/football/live/cr62p8ldl0ypt"
         },
         {
-          "title": "Preview: Brighton & Hove Albion vs Manchester United - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html"
+          "title": "Manchester United back to losing with frenetic defeat at Brighton",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/soccer/epl/2027/01/02/manchester-united-brighton-premier-league-standings/93454659007/"
         },
         {
-          "title": "EPL Streams!Soccer:Man United vs Brighton Live STreams Free On January, 02, 2027",
-          "source": "Steady",
-          "url": "https://steady.page/en/manutnow/posts/805941b8-996d-432d-b533-613e7d86a939"
+          "title": "Brighton vs Man Utd LIVE! Premier League score updates, news, prediction and line-ups",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13610875/brighton-vs-man-utd-live-premier-league-score-updates-news-prediction-and-line-ups"
         }
       ]
     },
     {
-      "title": "ไบรตัน พบ แมนยู",
-      "approx_traffic": "1000+",
-      "published": "Sat, 2 Jan 2027 03:40:00 -0800",
+      "title": "리버풀",
+      "approx_traffic": "200+",
+      "published": "Sat, 2 Jan 2027 08:50:00 -0800",
       "news": [
         {
-          "title": "กำลังถ่ายทอดสด:ระหว่าง${teamA}และ${teamB}",
-          "source": "AllFootball",
-          "url": "https://www.allfootballapp.com/th/articles/6411688-teama-teamb"
-        },
-        {
-          "title": "พรีเมียร์ลีก: กุนซือไบรท์ตันชี้แมนฯ ยูไนเต็ดไม่ควรอยู่อันดับ 15 ผลงานและข้อมูลดีกว่านั้น",
+          "title": "프리미어리그: 1.76m 마크 알리스터, 이번 시즌 EPL 헤더 3골…홀란드에 이어 2위",
           "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100114318"
+          "url": "https://m.dongqiudi.com/ko/article/100116584"
         },
         {
-          "title": "ผู้จัดการทีม โปเช็ตติโน่ ตั้งเป้าที่จะช่วยให้แมนฯ ยูไนเต็ด ล้างอาถรรพ์เกมเยือนให้ได้",
+          "title": "리버풀은 극적인 역전승을 거두며 램파드 감독의 팀을 꺾었다.",
           "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/th/hlv-pochettino-dat-muc-tieu-giup-man-utd-pha-dop-san-khach"
+          "url": "https://www.vietnam.vn/ko/liverpool-nguoc-dong-nghet-tho-thang-doi-bong-cua-lampard"
+        },
+        {
+          "title": "버질 반 다이크: 홈 성적 불만족, 새해 첫 승리 갈망",
+          "source": "AllFootball",
+          "url": "https://www.allfootballapp.com/ko/articles/6404803"
+        }
+      ]
+    },
+    {
+      "title": "세리에 a",
+      "approx_traffic": "200+",
+      "published": "Sat, 2 Jan 2027 07:50:00 -0800",
+      "news": [
+        {
+          "title": "토리노, 베네치아에 2-1 승리…세리에A 17라운드",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1223712"
+        },
+        {
+          "title": "토리노 2-1 베네치아: 패터슨 부상 교체, 유벤투스 더비 앞두고 단순 타박상 가능성",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100116480"
+        },
+        {
+          "title": "조반니 시메오네, 베네치아전 3경기 5골",
+          "source": "AllFootball",
+          "url": "https://www.allfootballapp.com/ko/articles/6416390-3-5"
+        }
+      ]
+    },
+    {
+      "title": "thứ hạng của brighton gặp man utd",
+      "approx_traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 07:00:00 -0800",
+      "news": [
+        {
+          "title": "Dorgu kiến tạo lần đầu từ tháng 11, Man United hòa Brighton 3-3 tại Amex",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/vi/news/577856"
+        },
+        {
+          "title": "Bruno Fernandes nhận điểm 2 trong ngày MU thảm bại",
+          "source": "Thể Thao 247",
+          "url": "https://thethao247.vn/426-bruno-fernandes-nhan-diem-2-trong-ngay-mu-tham-bai-c8-d454823.html"
+        },
+        {
+          "title": "Bryan Mbeumo không nghĩ MU chơi tệ trước Brighton",
+          "source": "Bongda24h",
+          "url": "https://bongda24h.vn/ngoai-hang-anh/bryan-mbeumo-khong-nghi-mu-choi-te-truoc-brighton-557-468605.html"
+        }
+      ]
+    },
+    {
+      "title": "liverpool vs coventry",
+      "approx_traffic": "500+",
+      "published": "Sat, 2 Jan 2027 06:50:00 -0800",
+      "news": [
+        {
+          "title": "Mac Allister scores stoppage-time winner as Liverpool beat Coventry",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm0eegnjp1jyt"
+        },
+        {
+          "title": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more"
+        },
+        {
+          "title": "Virgil Van Dijk eyes Carabao Cup semi-final as defender nears return",
+          "source": "The Times",
+          "url": "https://www.thetimes.com/sport/football/article/virgil-van-dijk-miss-three-liverpool-games-knee-injury-recovery-9nfl5l3g8"
+        }
+      ]
+    },
+    {
+      "title": "가오슝",
+      "approx_traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:40:00 -0800",
+      "news": [
+        {
+          "title": "'전참시' 리센느, 한 끼 110만 원 플렉스…가오슝 울린 '야호'",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856967"
+        },
+        {
+          "title": "‘전참시’ 박주현, 눈 뜨자마자 남동생들 풀가동…‘서열 1위’ K-장녀 일상",
+          "source": "MBC",
+          "url": "https://m.imbc.com/enews/view/530213"
+        },
+        {
+          "title": "'선글라스 무대' 리센느 원이, 다래끼 5개 났는데도 겸손했다 \"선배님들이 괜찮다고 해\"('전참시')",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/GMYGENTBMVRTGMRXME3TSNRXGU/"
+        }
+      ]
+    },
+    {
+      "title": "arsenal vs ipswich town",
+      "approx_traffic": "500+",
+      "published": "Sat, 2 Jan 2027 06:30:00 -0800",
+      "news": [
+        {
+          "title": "Arsenal 2-0 Ipswich Town, Liverpool 2-1 Coventry City, and more: Premier League – as it happened",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2027/jan/02/arsenal-ipswich-town-liverpool-coventry-city-premier-league-live"
+        },
+        {
+          "title": "Declan Rice: England midfielder is Arsenal's 'thermostat', says boss Mikel Arteta",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo"
+        },
+        {
+          "title": "Arsenal captain Ødegaard reveals touching reason behind his goal celebration",
+          "source": "Just Arsenal News",
+          "url": "https://www.justarsenal.com/arsenal-captain-odegaard-reveals-touching-reason-behind-his-goal-celebration/428921"
+        }
+      ]
+    },
+    {
+      "title": "선덜랜드 대 헐 시티",
+      "approx_traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 06:20:00 -0800",
+      "news": [
+        {
+          "title": "선덜랜드, 헐 시티에 0-1 패배…아자이 결승골",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1223737"
+        },
+        {
+          "title": "경기 프리뷰: 선덜랜드 vs 헐 시티, 1월 2일 22시: 고통스러운 추락에서 재기하다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-sunderland-vs-hull-city-22h00-ngay-2-1-dung-day-sau-cu-nga-dau"
+        },
+        {
+          "title": "선덜랜드 대 헐 시티 – 경기 하이라이트 | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/live/4558772"
+        }
+      ]
+    },
+    {
+      "title": "아야세 하루카 결혼",
+      "approx_traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:20:00 -0800",
+      "news": [
+        {
+          "title": "日 톱배우 아야세 하루카, 11세 연하 아이돌 제시와 결혼 [공식]",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20270102/135305211/1"
+        },
+        {
+          "title": "'4살차' 박보영♥공명 같은 날, 日에선 11살차 부부 탄생..톱배우·아이돌 결혼 [Oh! 재팬]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MEZTIYJVMZSTGMBTHEZTIYTEME/"
+        },
+        {
+          "title": "박보영♥공명 열애에 日 ‘건어물녀’도 결혼…아야세 하루카, 11살 연하 품었다",
+          "source": "스포츠서울",
+          "url": "https://www.sportsseoul.com/news/read/1660188"
+        }
+      ]
+    },
+    {
+      "title": "라치오",
+      "approx_traffic": "200+",
+      "published": "Sat, 2 Jan 2027 06:20:00 -0800",
+      "news": [
+        {
+          "title": "Fiorentina vs Lazio Confirmed Lineups",
+          "source": "WhoScored.com",
+          "url": "https://www.whoscored.com/news/iIyI1yCNjk-aHnoPEHBzsA/show/cng112-20270102-fiorentina-vs-lazio-confirmed-lineup-1798895594"
+        },
+        {
+          "title": "Licensable picture: ACF Fiorentina v SS Lazio - Serie A 2026-27",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/acf-fiorentina-v-ss-lazio-serie-a-2026-27/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMU5VUlBITzAwMEROTjJUOA"
+        },
+        {
+          "title": "Dodo booked for ugly challenge on Zaccagni in Florence",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/dodo-booked-for-ugly-challenge-on-zaccagni-in-florence-0e26d1"
         }
       ]
     }
