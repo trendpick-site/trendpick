@@ -1,193 +1,220 @@
 {
   "source": "Google Trends Trending Now RSS",
   "region": "KR",
-  "fetched_at": "2027-01-02T06:11:29+00:00",
+  "fetched_at": "2027-01-02T13:44:53+00:00",
   "items": [
     {
-      "title": "대구 한국가스공사 대 수원 kt",
-      "approx_traffic": "1000+",
-      "published": "Fri, 1 Jan 2027 20:50:00 -0800",
-      "news": []
-    },
-    {
-      "title": "고양 소노 대 부산 kcc",
-      "approx_traffic": "1000+",
-      "published": "Fri, 1 Jan 2027 20:40:00 -0800",
-      "news": [
-        {
-          "title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
-          "source": "바스켓코리아",
-          "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396"
-        },
-        {
-          "title": "[AI프리뷰] 2일 KBL 고양 소노-부산 KCC전...소노, KCC 상대 홈 4연승 도전",
-          "source": "뉴스핌",
-          "url": "https://www.newspim.com/news/view/20270101000163"
-        },
-        {
-          "title": "‘이재도 복귀’ 소노 vs ‘허훈 3주 부상’ KCC…사령탑은 입 모아 “부상 선수 더 안 나왔으면” [SS고양in]",
-          "source": "스포츠서울",
-          "url": "https://www.sportsseoul.com/news/read/1660174"
-        }
-      ]
-    },
-    {
-      "title": "한화솔루션",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
-      "news": []
-    },
-    {
-      "title": "청년",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 19:10:00 -0800",
-      "news": [
-        {
-          "title": "진주시, 청년특화주택 공모 선정…청년 공공임대주택 124호 건립",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261231103900052"
-        },
-        {
-          "title": "여주시-LH, 2028년 착공…고령자 100호·청년 200호 특화주택 조성",
-          "source": "인천일보",
-          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340587"
-        },
-        {
-          "title": "진주 신진주역세권에 청년 공공임대주택 124호 건립",
-          "source": "국제신문",
-          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.99099000012"
-        }
-      ]
-    },
-    {
-      "title": "최정훈",
-      "approx_traffic": "10000+",
-      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
-      "news": [
-        {
-          "title": "사고 낸 이서진, 한지민 앞 무릎 꿇고 ‘사죄’..뒷목까지 잡혔다 “경고음 무시” (‘그사친’)",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20270101160724047"
-        },
-        {
-          "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2027/01/02/2027010207102727780"
-        },
-        {
-          "title": "‘그냥사람친구’, 벨기에 초콜릿 건 사진 콘테스트",
-          "source": "비즈엔터",
-          "url": "https://enter.etoday.co.kr/news/view/307485"
-        }
-      ]
-    },
-    {
-      "title": "정전",
+      "title": "lotto",
       "approx_traffic": "100+",
-      "published": "Fri, 1 Jan 2027 18:50:00 -0800",
+      "published": "Sat, 2 Jan 2027 04:40:00 -0800",
       "news": [
         {
-          "title": "인천 논현동 일대 정전…5천여세대 한때 불편",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20270102041000065"
+          "title": "10 winners each claim 3.17 billion won in Korea Lotto draw",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-society/2027/01/02/J2LFDC3R6FFVREP6SY2QPWKGCQ/"
         },
         {
-          "title": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8754447"
+          "title": "‘₩3.17 Billion Jackpot’: 10 Lotto 6/45 First-Prize Winners Emerge at Once; 76 Second-Prize Winners Get ₩69.54 Million Each",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/society/12248061"
         },
         {
-          "title": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20270102580064"
-        }
-      ]
-    },
-    {
-      "title": "moab",
-      "approx_traffic": "1000+",
-      "published": "Fri, 1 Jan 2027 18:40:00 -0800",
-      "news": [
-        {
-          "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes"
-        },
-        {
-          "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes?post-id=cmydrulh4007v3b6tvu4x2sh7&t=1798855974537"
-        },
-        {
-          "title": "Live updates: US and Israel launch fresh strikes against Iran as unpopular war intensifies",
-          "source": "AP News",
-          "url": "https://apnews.com/live/iran-trump-strikes-israel-attack-01-01-2027"
-        }
-      ]
-    },
-    {
-      "title": "국채",
-      "approx_traffic": "200+",
-      "published": "Fri, 1 Jan 2027 18:30:00 -0800",
-      "news": [
-        {
-          "title": "이란 공격설·관세에 미국 국채금리 급등‥27년 만에 연말 최고치 전망",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html"
-        },
-        {
-          "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서학개미",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20270101000061"
-        },
-        {
-          "title": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20133451"
-        }
-      ]
-    },
-    {
-      "title": "불",
-      "approx_traffic": "2000+",
-      "published": "Fri, 1 Jan 2027 18:20:00 -0800",
-      "news": [
-        {
-          "title": "도박으로 1000만원 탕진 50대, 피시방 건물에 불내려다가 체포",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20270102/135305151/1"
-        },
-        {
-          "title": "도박으로 1천만원 탕진…PC방 불지르려 한 50대 검거",
-          "source": "연합뉴스TV",
-          "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102131252g5i"
-        },
-        {
-          "title": "도박판서 날린 1000만원에 앙심 품고 불 지르려 한 50대",
+          "title": "New Year's First Lotto Draw Has 10 First-Prize Tickets, Each Worth $2.38M",
           "source": "뉴스1",
-          "url": "https://www.news1.kr/local/gwangju-jeonnam/6405624"
+          "url": "https://www.news1.kr/en/national/1000025285"
         }
       ]
     },
     {
-      "title": "자산",
-      "approx_traffic": "5000+",
-      "published": "Fri, 1 Jan 2027 18:10:00 -0800",
+      "title": "맨유 브라이튼",
+      "approx_traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
       "news": [
         {
-          "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229182500008"
+          "title": "[오피셜]맨체스터 유나이티드 또또 최악의 '공식발표' 나왔다! 줄줄이 부상 OUT→안드레이 산투스 경고 누적 이탈 '한숨'",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2027-01-01/202701010100005130000223"
         },
         {
-          "title": "본궤도 오르는 토큰증권 사업… 1호 증권사 경쟁 가열",
-          "source": "MTN 머니투데이방송",
-          "url": "https://news.mtn.co.kr/video/2026123015482468291"
+          "title": "`두 얼굴의` 맨유, 아직 안심하긴 이르다! EPL 원정 첫 승 도전…`3위` 브라이턴 넘을까",
+          "source": "마이데일리",
+          "url": "https://mydaily.co.kr/page/view/2027010115230753118"
         },
         {
-          "title": "글로벌 1700억원 조달 시대…‘IP 금융’으로 STO 확장",
+          "title": "브루노 페르난데스, 브라이튼전 16경기 6골 4도움",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/ko/article/100115857"
+        }
+      ]
+    },
+    {
+      "title": "박하선",
+      "approx_traffic": "200+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "news": [
+        {
+          "title": "박하선, 스태프에 '샤넬' 뿌렸다..\"샤넬은 나눠야지\" 통큰 선물 플렉스",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GMZDQNRSMU4TEZLEGUYDMYZRHE/"
+        },
+        {
+          "title": "‘명품 사랑’ 박하선, 스태프에 통 큰 샤넬 선물…얼마인지 보니?",
+          "source": "스포츠서울",
+          "url": "https://www.sportsseoul.com/news/read/1660112"
+        },
+        {
+          "title": "박하선, 스태프들에 연말 선물 제대로 쐈다…“샤넬은 나눠야지” [IS하이컷]",
+          "source": "일간스포츠",
+          "url": "https://isplus.com/article/view/isp202701010047"
+        }
+      ]
+    },
+    {
+      "title": "이낙연",
+      "approx_traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "news": [
+        {
+          "title": "이낙연 \"한준호 임명·박상용 면직은 李 공소취소 빌드업\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2027/01/02/KWM5LQTCIFFERN4MKQKIYQGM7Y/"
+        },
+        {
+          "title": "제3지대서 유튜브 키운 이낙연, 시사 대담 진행자로…4일 저녁 법률방송 첫 방영",
           "source": "www.dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12103223"
+          "url": "https://www.dt.co.kr/article/12103470"
+        },
+        {
+          "title": "이낙연 전 국무총리 방송 진행…“호남 민심이 바뀌고 있다”",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1223467"
+        }
+      ]
+    },
+    {
+      "title": "쿠팡 플레이",
+      "approx_traffic": "100+",
+      "published": "Sat, 2 Jan 2027 04:30:00 -0800",
+      "news": [
+        {
+          "title": "책장 넘기듯 원작 따라간 TV판 '해리포터'…흑인 스네이프엔 갑론을박",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270102019500005"
+        },
+        {
+          "title": "25년 만에 드라마로 돌아온 해리포터, HBO에 '마법' 부렸다",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/world/2027/01/01/2026123114034546968"
+        }
+      ]
+    },
+    {
+      "title": "라요 대 아틀레티코",
+      "approx_traffic": "10000+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "news": [
+        {
+          "title": "'이강인 새해 첫 골 미뤄질까?' 아틀레티코, 이강인 선발 제외...바예카노전 벤치서 대기한다 [공식발표]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/sports/football/2027/01/02/HFQTQMDBGAZGCNRXMIZDIMJUMY/"
+        },
+        {
+          "title": "이강인부터 손흥민까지…정미년 주목할 스타는[2027 한국축구②]",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261231_0003931221"
+        },
+        {
+          "title": "‘새해 첫 골 정조준!’ 이강인, 라요전 선발 출격 유력…시메오네 감독 신뢰 이어간다",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2027/01/02/202701021741774214O"
+        }
+      ]
+    },
+    {
+      "title": "로또1257",
+      "approx_traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 04:10:00 -0800",
+      "news": [
+        {
+          "title": "[속보] 올해 첫 로또 1등 31억7천원씩…대박 명당 10곳 공개",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20270102580119"
+        },
+        {
+          "title": "1257회 로또 1등 10명…당첨금 각 31억7천만원(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270102069800002"
+        },
+        {
+          "title": "로또 1등 당첨번호 ‘3, 6, 15, 25, 35, 42’…보너스 ‘21’",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202701022102001"
+        }
+      ]
+    },
+    {
+      "title": "brighton đấu với man utd",
+      "approx_traffic": "500+",
+      "published": "Sat, 2 Jan 2027 03:50:00 -0800",
+      "news": [
+        {
+          "title": "Ngoại hạng Anh: Bruno Fernandes có 6 bàn và 4 kiến tạo trong 16 trận gặp Brighton",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/vi/article/100115857"
+        },
+        {
+          "title": "Brighton 1-0 Man United: De Cuyper gieo sầu cho Quỷ đỏ",
+          "source": "yeuthethao.net.vn",
+          "url": "https://yeuthethao.net.vn/brighton-1-0-man-united-de-cuyper-gieo-sau-cho-quy-do-d908570.html"
+        },
+        {
+          "title": "Pochettino cảnh báo MU trước chuyến làm khách Brighton",
+          "source": "Bongda24h",
+          "url": "https://bongda24h.vn/bong-da-anh/pochettino-canh-bao-mu-truoc-chuyen-lam-khach-brighton-172-468577.html"
+        }
+      ]
+    },
+    {
+      "title": "brighton vs man utd",
+      "approx_traffic": "2000+",
+      "published": "Sat, 2 Jan 2027 03:40:00 -0800",
+      "news": [
+        {
+          "title": "Brighton & Hove Albion vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cky99djwx4y1t"
+        },
+        {
+          "title": "Preview: Brighton & Hove Albion vs Manchester United - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/man-utd/preview/brighton-vs-man-utd-prediction-team-news-lineups_612221.html"
+        },
+        {
+          "title": "EPL Streams!Soccer:Man United vs Brighton Live STreams Free On January, 02, 2027",
+          "source": "Steady",
+          "url": "https://steady.page/en/manutnow/posts/805941b8-996d-432d-b533-613e7d86a939"
+        }
+      ]
+    },
+    {
+      "title": "ไบรตัน พบ แมนยู",
+      "approx_traffic": "1000+",
+      "published": "Sat, 2 Jan 2027 03:40:00 -0800",
+      "news": [
+        {
+          "title": "กำลังถ่ายทอดสด:ระหว่าง${teamA}และ${teamB}",
+          "source": "AllFootball",
+          "url": "https://www.allfootballapp.com/th/articles/6411688-teama-teamb"
+        },
+        {
+          "title": "พรีเมียร์ลีก: กุนซือไบรท์ตันชี้แมนฯ ยูไนเต็ดไม่ควรอยู่อันดับ 15 ผลงานและข้อมูลดีกว่านั้น",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/th/article/100114318"
+        },
+        {
+          "title": "ผู้จัดการทีม โปเช็ตติโน่ ตั้งเป้าที่จะช่วยให้แมนฯ ยูไนเต็ด ล้างอาถรรพ์เกมเยือนให้ได้",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/th/hlv-pochettino-dat-muc-tieu-giup-man-utd-pha-dop-san-khach"
         }
       ]
     }
